@@ -1,5 +1,5 @@
 """Update the existing goldi host with a verified image; preserve runtime configuration."""
-import hashlib,json,os,subprocess,sys,time,urllib.request,urllib.error
+import hashlib,json,os,subprocess,sys,tarfile,time,urllib.request,urllib.error
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -17,6 +17,10 @@ def main():
     expected=result['Image']
     if not result['Config']['Image'].startswith('goldi:'):raise SystemExit('Unexpected deployment target')
     image_id=subprocess.check_output(['docker','image','inspect',IMAGE,'--format','{{.Id}}'],text=True).strip()
+    image=json.loads(subprocess.check_output(['docker','image','inspect',IMAGE]))[0]
+    # Docker API versions expose image IDs differently and omit legacy default fields.
+    identity={k:image[k] for k in ['Os','Architecture','RootFS']}
+    identity['Config']={k:v for k,v in image['Config'].items() if v is not None and v is not False and v!=''}
     # Verify the actual built image, not just its build directory.
     inventory={}
     for folder in ['backend','frontend/dist']:
@@ -28,11 +32,16 @@ def main():
     stage=Path(os.environ['LOCALAPPDATA'])/'goldi-dev/goldi-v1-deploy'
     stage.mkdir(exist_ok=True)
     archive=stage/'goldi-v1-image.tar'
-    run(['docker','save','-o',str(archive),IMAGE])
+    if not archive.exists():run(['docker','save','-o',str(archive),IMAGE])
+    with tarfile.open(archive) as saved:
+        manifest=json.load(saved.extractfile('manifest.json'))[0]
+        assert hashlib.sha256(saved.extractfile(manifest['Config']).read()).hexdigest()==image_id.removeprefix('sha256:'),'Stale local transfer archive'
     archive_sha=hashlib.sha256(archive.read_bytes()).hexdigest()
     remote='/home/elena/goldi-v1-deploy'
     run(ssh+[f'mkdir -p {remote} && chmod 700 {remote}'])
-    run(['scp','-F',config,str(archive),host+':'+remote+'/image.tar'])
+    present=subprocess.run(ssh+['sha256sum '+remote+'/image.tar'],capture_output=True,text=True)
+    if not present.stdout.startswith(archive_sha+' '):
+        run(['scp','-F',config,str(archive),host+':'+remote+'/image.tar'])
     script=r'''
 import hashlib,json,os,subprocess,time,urllib.request
 from pathlib import Path
@@ -46,7 +55,10 @@ assert hashlib.sha256(archive.read_bytes()).hexdigest()==ARCHIVE_SHA,'Transfer c
 old=inspect('goldi-api');assert old['Image']==EXPECTED,'Production changed during preparation'
 assert old['Config']['Image'].startswith('goldi:')
 run(['docker','load','-i',str(archive)],stdout=subprocess.DEVNULL)
-assert inspect(IMAGE)['Id']==IMAGE_ID
+loaded=inspect(IMAGE)
+actual={k:loaded[k] for k in ['Os','Architecture','RootFS']}
+actual['Config']={k:v for k,v in loaded['Config'].items() if v is not None and v is not False and v!=''}
+assert actual==IDENTITY,'Loaded image layers or runtime configuration differ'
 backup=stage/('goldi-before-v1-'+time.strftime('%Y%m%dT%H%M%SZ')+'.dump')
 with backup.open('xb') as f:
  os.chmod(backup,0o600)
@@ -83,9 +95,9 @@ except Exception:
  run(['docker','rename',rollback,'goldi-api']);run(['docker','start','goldi-api'],stdout=subprocess.DEVNULL)
  raise
 archive.unlink()
-print(json.dumps({'image':IMAGE,'image_id':IMAGE_ID,'backup_verified':True,'rollback_container':rollback,'files_verified':len(INVENTORY)}))
+print(json.dumps({'image':IMAGE,'image_id':loaded['Id'],'local_image_config_id':IMAGE_ID,'image_layers_and_config_verified':True,'backup_verified':True,'rollback_container':rollback,'files_verified':len(INVENTORY)}))
 '''
-    preamble='\n'.join(k+'='+repr(v) for k,v in {'IMAGE':IMAGE,'IMAGE_ID':image_id,'EXPECTED':expected,'ARCHIVE_SHA':archive_sha,'CHECK':check,'INVENTORY':inventory}.items())
+    preamble='\n'.join(k+'='+repr(v) for k,v in {'IMAGE':IMAGE,'IMAGE_ID':image_id,'EXPECTED':expected,'ARCHIVE_SHA':archive_sha,'CHECK':check,'INVENTORY':inventory,'IDENTITY':identity}.items())
     deployed=json.loads(subprocess.check_output(ssh+['python3 -'],input=preamble+'\n'+script,text=True))
     base='https://goldi.fleeton.info/'
     # Check every publicly shipped static byte after the proxy and TLS endpoint.

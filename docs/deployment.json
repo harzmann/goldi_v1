@@ -1,0 +1,13 @@
+{
+  "image": "goldi:v1-1.0.0",
+  "image_id": "sha256:0020db29b6b56aaf7dc322a7503a1de90faf99f4343c09eda6fd0dc2457fd9c5",
+  "local_image_config_id": "sha256:db36b9f7543122d660011277c4ec334541531412e769e116ef3f6b309f9b4683",
+  "image_layers_and_config_verified": true,
+  "backup_verified": true,
+  "rollback_container": "goldi-api-before-v1-20261227T055524Z",
+  "files_verified": 48,
+  "public_files_verified": true,
+  "unauthenticated_api": 401,
+  "elena_http": 200,
+  "archive_sha256": "568cb9b3fe63818c7cc804a54c6f651498ef0597e7ab0a6d0ba9219feed57907"
+}

@@ -2,7 +2,7 @@ from pathlib import Path
 import json,urllib.request
 O=Path(__file__).resolve().parents[1]
 fragment=(O/'viewer/interactive.template.html').read_text(encoding='utf-8').replace('__SCENE__',(O/'viewer/scene.json').read_text(encoding='utf-8'))
-dst=Path('C:/Users/harzmann.EH-SYSTEMHAUS/.codex/visualizations/2026/12/24/01a2a8de-c2ee-7681-a382-43195ae2eb18/goldi-zentrale-g9.html')
+dst=O/'output/interactive-fragment.html'
 dst.parent.mkdir(parents=True,exist_ok=True);dst.write_text(fragment,encoding='utf-8')
 lib=O/'viewer/three-0.158.0.min.js'
 if not lib.exists():

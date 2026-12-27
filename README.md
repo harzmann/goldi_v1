@@ -13,6 +13,7 @@ Private Fahrzeugzentrale mit ESP32-S3, lokaler Weboberfläche und Webportal für
 - [Installation und Docker](docs/installation.md)
 - [Nutzung und Inbetriebnahme](docs/nutzung.md)
 - [Entwicklungsstand und Prüfgrenzen](docs/release-status.md)
+- [Prüf- und Deploymentnachweise](docs/goldi-v1-verification.md)
 
 ## Projektstruktur
 
