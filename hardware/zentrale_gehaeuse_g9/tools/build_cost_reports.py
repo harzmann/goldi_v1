@@ -1,0 +1,38 @@
+"""Summarize captured public supplier quotations; no ordering or PCB mutations."""
+from pathlib import Path
+import json,shutil
+import pymupdf
+from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,Table,TableStyle,Image
+from reportlab.lib.styles import getSampleStyleSheet,ParagraphStyle
+from reportlab.lib import colors
+from reportlab.lib.units import mm
+from reportlab.lib.pagesizes import A4
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+O=Path(__file__).resolve().parents[1];R=O/'release'
+pdfmetrics.registerFont(TTFont('Arial','C:/Windows/Fonts/arial.ttf'))
+pdfmetrics.registerFont(TTFont('ArialBold','C:/Windows/Fonts/arialbd.ttf'))
+pdfmetrics.registerFontFamily('Arial',normal='Arial',bold='ArialBold',italic='Arial',boldItalic='ArialBold')
+ss=getSampleStyleSheet()
+ss.add(ParagraphStyle(name='T',fontName='ArialBold',fontSize=19,leading=23,spaceAfter=12))
+ss.add(ParagraphStyle(name='B',fontName='Arial',fontSize=9,leading=12,spaceAfter=8))
+ss.add(ParagraphStyle(name='H',fontName='ArialBold',fontSize=11,leading=15,spaceBefore=10,spaceAfter=7))
+ss.add(ParagraphStyle(name='C',fontName='Arial',fontSize=8,leading=10))
+def p(t,style='B'):return Paragraph(t,ss[style])
+def table(rows,widths):
+ t=Table([[p(str(x),'C') for x in row] for row in rows],colWidths=[v*mm for v in widths],repeatRows=1,hAlign='LEFT')
+ t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),colors.HexColor('#eaf1f5')),('VALIGN',(0,0),(-1,-1),'TOP'),('TOPPADDING',(0,0),(-1,-1),7),('BOTTOMPADDING',(0,0),(-1,-1),7),('LINEBELOW',(0,0),(-1,0),.5,colors.gray)]));return t
+def foot(c,d):
+ c.setFont('Arial',7);c.setFillColor(colors.HexColor('#657789'));c.drawString(19*mm,12*mm,'GOLDI G9 / C8 | Kalkulation, kein Auftrag | 25.12.2026');c.drawRightString(191*mm,12*mm,str(d.page))
+def build(name,story):
+ path=R/name;SimpleDocTemplate(str(path),pagesize=A4,leftMargin=19*mm,rightMargin=19*mm,topMargin=18*mm,bottomMargin=21*mm).build(story,onFirstPage=foot,onLaterPages=foot)
+ doc=pymupdf.open(path);out=O/'output/pdf_review';out.mkdir(exist_ok=True)
+ for i,page in enumerate(doc):page.get_pixmap(matrix=pymupdf.Matrix(1.2,1.2)).save(out/(path.stem+f'_{i+1}.png'))
+ print(name,len(doc),'pages')
+q=json.loads((R/'JLC3DP_Angebote.json').read_text())
+story=[p('G9 | Resin-Druck und Schwarz','T'),p('Endgültige G9-Dateien, jeweils fünf Unterteile und fünf Oberteile. Beide STL-Dateien wurden nach der Verstärkung erneut hochgeladen und ohne Dünnwandwarnung angezeigt. Keine Risikoakzeptanz und keine Bestellung.'),table([['Material / Farbe','5 Unterteile','5 Oberteile','Gesamt','Je Gehäuse']]+[[x['material']+' / '+x['color'],f"{x['base_USD']:.2f}",f"{x['lid_USD']:.2f}",f"{x['total_USD']:.2f}",f"{x['per_complete_case_USD']:.2f}"] for x in q['quotes']],[60,27,27,26,32]),Spacer(1,8),p('Alle Beträge in USD, ohne Versand und Steuern. Standardfertigung 3 Tage, General Sanding, keine Gewindeeinsätze, Verpackung mit Anbieterlogo. Imagine Black ist ein angezeigter Aktionspreis und kann sich ändern. Die übrigen Preise sind ebenfalls bis zur Herstellerprüfung unverbindlich.'),p('Wandstärken und Prüfergebnis','H'),p('Wände/Boden/Dach nominell 2,5 mm; Zentrierführungen 2,0 mm; kräftigere Deckel-Schraubdome. Kabelbinder-Schlitze vollständig durchgehend. Die endgültigen Gmsh-STL sind geschlossen und konsistent orientiert, mit weniger als 0,1 Prozent Volumenabweichung gegenüber dem CAD-Körper. Die Prüfung umfasst beide Druckteile. Eine automatische DFM-Prüfung ersetzt keinen physischen Pass- und Belastungstest.'),Image(str(R/'JLC3DP_Nachweise/final_white_qty5.png'),width=140*mm,height=140*800/1450*mm),p('Schwarz oder selbst lackieren','H'),p('Schwarzes Resin ist möglich: Imagine Black wurde mit denselben endgültigen Dateien kalkuliert. Die erneut geprüfte schwarze Variante ist Imagine Black mit 84,60 USD für fünf komplette Gehäuse. Weißer 9600-Druck mit anschließendem eigenem schwarzen Lack ist eine mögliche Sparvariante; Lackiermaterial und Arbeit sind nicht eingepreist. Führungen, Schraubenbohrungen und Auflagen beim Lackieren freihalten.'),p('JLC3DP bewirbt Spritzlackierung für 9600-Resin. Ein Anbieterpreis für schwarze Lackierung wurde in dieser Revision nicht abgefragt. Standard-Resine sind für Innenräume vorgesehen. Temperatur und Schraubenhalt am Prototyp prüfen.'),p('Quellen: <link href="https://jlc3dp.com/3d-printing-quote" color="#237c99">JLC3DP-Kalkulator</link> und <link href="https://jlc3dp.com/news/jlc3dp-resin-spray-painting-service-now-online" color="#237c99">JLC3DP-Lackierservice</link>. Screenshots, Mengen und Dateihashes unter JLC3DP_Nachweise und JLC3DP_Angebote.json. Eine nicht für den Nutzer verifizierte Versandabschätzung wurde ausgeschlossen.','C')]
+build('G9_JLC3DP_Kostenpruefung.pdf',story)
+C=O.parent/'esp32_s3_akku_c8';m=json.loads((C/'release/JLCPCB_Economy_5_Kosten.json').read_text())
+story=[p('C8 unverändert | Bestückung mit KF141R','T'),p('J8: KEFA KF141R-2.54-12P, C475133. Fest verlötete Federklemme mit zwölf nach vorn öffnenden Kontakten. Für JLCPCB die kombinierten JLCPCB_BOM.csv und JLCPCB_CPL.csv verwenden: 91 SMT-Platzierungen plus J8 als THT. Die zwölf übrigen THT-Positionen bleiben DIY-Bestückung.'),table([['Posten für fünf Platinen','USD'],['Bisheriges SMT-/PCB-/Röntgenbudget','167,55–186,95'],['Fünf KF141R zu 1,0411 USD','5,21'],['THT-Lötarbeit: 3,58 + 60 × 0,0164','4,56'],['Reserve zusätzliche Typ-/Handhabungsgebühr','0,00–3,07'],['Neues Gesamtbudget','177,32–199,79']],[125,47]),Spacer(1,9),p('Fortgeschriebene C6-Katalogkalkulation, kein verbindliches Bestückungsangebot. Preise und Teilebestand wurden für C8 nicht erneut abgefragt. J8 ist für Economy und Standard / Wave Soldering gelistet; der C6-Katalogabzug meldete 100 Stück, nicht reserviert. Endgültige Zusatzgebühren, mögliche Vorrichtungen, Ersatzmengen und Bauteilorientierung im Anbieterangebot prüfen. Versand, Steuern, die zwölf DIY-THT-Positionen, ESP/OLED, Akku, NTC/Kabel, microSD und Gehäuse sind ausgeschlossen.'),p('Geometrie und Routing','H'),p('Körper 33,02 × 13,60 × 11,00 mm. Zwölf Pads mit X-Raster 2,54 mm, abwechselnd auf zwei Y-Reihen im Abstand 5,08 mm, Bohrungen Ø1,20 mm und Pads Ø1,90 mm. Pin 1 liegt bei PCB-X46,00/Y82,60 mm. Das Modell KF141V besitzt eine andere Bauform. J8 und der Akkuhalter bleiben wie C7. microSD ist um 180° gedreht an die obere Stirnseite zu USB-C Power und dem externen Akku verlegt. J2/J3, JP1 und vier kleine Bauteile sind dafür umplatziert. JP3 bleibt auf Y71,50 mm. Netzzuordnungen und Bauteiltypen bleiben unverändert.'),p('Die CPL benutzt den Körpermittelpunkt X61,56/Y86,38 mm in der PCB-Draufsicht, entsprechend JLC-Y3,62 mm bei Ursprung unten links. Die dokumentierte Footprint-Orientierung öffnet nach vorn. Pin-1-Lage und Orientierung im JLC-Bestückungsbild vor Fertigung kontrollieren.'),p('Prüfnachweise','H'),p('ERC 0, DRC 0, offene Verbindungen 0 und Schaltplanabweichungen 0. Alle 327 angeschlossenen Pin-/Netz-Zuordnungen stimmen überein. Neun neue/angepasste eingebettete Footprints einschließlich J8 sind gegen die lokale Bibliothek geprüft. Sämtliche Bauteile oben, zwei Kupferlagen und keine Via-Bohrung in SMD-Pads. C8 ist weiterhin ein noch nicht physisch erprobter Prototyp.'),p('Quellen: <link href="https://jlcpcb.com/partdetail/Cixi_KefaElec-KF141R_2_5412P/C475133" color="#237c99">KF141R / C475133</link> und <link href="https://jlcpcb.com/help/article/pcb-assembly-price" color="#237c99">JLC-Bestückungsgebühren</link>. Herstellerzeichnung und Live-Abzug liegen unter references/KF141R, Prüfberichte unter release.','C')]
+build('C8_JLCPCB_Kostenpruefung.pdf',story)
+# Case-only revision: preserve the already released C8 documents and archive.

@@ -1,0 +1,6 @@
+#pragma once
+constexpr const char* OTA_PUBLIC_KEY=R"KEY(-----BEGIN PUBLIC KEY-----
+MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE1zwZfwJZiaHbAwoEQQjIHh9BTqVP
+8Stare2ZtiHEp3L6eAJ5JXQT+OB7Ts5FFgui5V0MmAiJGSZDKnWLX8ss1A==
+-----END PUBLIC KEY-----
+)KEY";

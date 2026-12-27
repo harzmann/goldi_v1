@@ -1,0 +1,45 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>goldi_v1 · web-ui</title><style>body{font:17px/1.7 system-ui;max-width:1000px;margin:40px auto;padding:0 20px;background:#fff9ed;color:#29241c}a{color:#694000}pre{padding:1rem;background:#f1e7d3;overflow:auto}code{overflow-wrap:anywhere}table{border-collapse:collapse;display:block;overflow:auto}td,th{padding:8px;border:1px solid #aa9268}img{max-width:100%}</style><p><a href="./">Projektunterlagen</a> · <a href="https://github.com/harzmann/goldi_v1">Quellen (privat)</a></p><h1>Web-UI und Quellen</h1>
+<p>Das React-/TypeScript-Portal bietet Passwort und verpflichtende TOTP-Zweitbestätigung, Fahrzeugübersicht, Positionskarte und Tracking, Sensorhistorie, Energieanzeige, persönliche Widgets, Kunden-/Fahrzeugverwaltung, Bluetooth-Konfiguration und Zentralenwartung. Suche und kombinierbare Widgetfilter erleichtern größere Sensorlisten. Kunden- und Fahrzeugrechte werden zusätzlich in der API geprüft.</p>
+<table>
+<thead>
+<tr>
+<th>Teil</th>
+<th>Quelle</th>
+<th>Build</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Webportal</td>
+<td><code>frontend/src/main.tsx</code> und Komponenten</td>
+<td><code>npm run build</code> → <code>frontend/dist</code></td>
+</tr>
+<tr>
+<td>Lokale Zentrale</td>
+<td><code>frontend/src/device.tsx</code>, <code>firmware/central/local.cpp</code></td>
+<td><code>npm run build:device</code> → <code>frontend/device-dist</code></td>
+</tr>
+<tr>
+<td>Gestaltung</td>
+<td><code>frontend/src/style.css</code></td>
+<td>Vite</td>
+</tr>
+<tr>
+<td>API / Anmeldung</td>
+<td><code>backend/goldi/app.py</code>, <code>security.py</code></td>
+<td>Python / FastAPI</td>
+</tr>
+<tr>
+<td>Datenbank</td>
+<td><code>backend/goldi/models.py</code></td>
+<td>SQLAlchemy / PostgreSQL</td>
+</tr>
+<tr>
+<td>Geräte und Sensoren</td>
+<td><code>central_api.py</code>, <code>central_config.py</code>, <code>telemetry_api.py</code></td>
+<td>API im selben Container</td>
+</tr>
+</tbody>
+</table>
+<p>Die lokale Geräteoberfläche wird komprimiert in die Firmware eingebettet. Das Portal liefert der Python-Dienst aus. Der Docker-Container enthält Portal und Backend; ein Browser braucht keine Node-Installation.</p>
+<p><a href="installation.html">Installation</a>, <a href="nutzung.html">Nutzung</a>. Projektunterlagen sind im ausgelieferten Portal unter <code>/project/</code> erreichbar; Copyright und Nutzungsbedingungen sind im Portal-Fußbereich verlinkt. Die vollständigen Quellen liegen im privaten GitHub-Repository <code>harzmann/goldi_v1</code>.</p></html>

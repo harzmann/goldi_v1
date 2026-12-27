@@ -1,0 +1,8 @@
+[Unit]
+Description=goldi GPS-Server cache refresh
+After=docker.service
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/goldi/deploy/maintenance.py sync-cache
+TimeoutStartSec=900
+UMask=0077

@@ -1,0 +1,3571 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/work/goldi_c8/cad/esp32_akku_c8.kicad_sch</source>
+    <date>2026-12-25T09:47:25+0000</date>
+    <tool>Eeschema 9.0.2+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>ESP32-S3 / Akku / microSD / OLED</title>
+        <company/>
+        <rev>C8</rev>
+        <date/>
+        <source>esp32_akku_c8.kicad_sch</source>
+        <comment number="1" value="Verdrahtete Funktionsbloecke / A3 / Prototyp C8"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="BT1">
+      <value>CR1220 PRIMARY</value>
+      <footprint>C8:CR1220</footprint>
+      <fields>
+        <field name="Footprint">C8:CR1220</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="BT1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e367bbf8-23c7-5edd-a9dd-aefd6992e267</tstamps>
+    </comp>
+    <comp ref="BT2">
+      <value>BH-18650-PC-E</value>
+      <footprint>C8:HOLDER18650</footprint>
+      <fields>
+        <field name="Footprint">C8:HOLDER18650</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="BT2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>046b3d24-3bb3-5fbf-8c2c-852ac2c4ceb8</tstamps>
+    </comp>
+    <comp ref="C1">
+      <value>4.7u 25V</value>
+      <footprint>C8:C0805</footprint>
+      <fields>
+        <field name="Footprint">C8:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>82beb241-6a0c-594f-89d1-2f5ec28ac38a</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>10u 25V</value>
+      <footprint>C8:C0805</footprint>
+      <fields>
+        <field name="Footprint">C8:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7f9b4df0-d805-5875-a97d-78bea4ee9b12</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>22u 25V</value>
+      <footprint>C8:C1210</footprint>
+      <fields>
+        <field name="Footprint">C8:C1210</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2333e473-4c88-57a5-ab0e-a3aa8c4a35ec</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>10u 25V</value>
+      <footprint>C8:C0805</footprint>
+      <fields>
+        <field name="Footprint">C8:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8ed5a279-eb0a-51a7-bcdb-24fc42b948bc</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>100n 50V</value>
+      <footprint>C8:C0603</footprint>
+      <fields>
+        <field name="Footprint">C8:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C5" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62c2134e-a333-5c22-9ad2-013dbfc90740</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>22u 25V</value>
+      <footprint>C8:C1210</footprint>
+      <fields>
+        <field name="Footprint">C8:C1210</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C6" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d84ba988-a876-5ce3-a742-ac082aa9b83c</tstamps>
+    </comp>
+    <comp ref="C7">
+      <value>22u 25V</value>
+      <footprint>C8:C1210</footprint>
+      <fields>
+        <field name="Footprint">C8:C1210</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C7" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2958b7aa-e5e4-54f9-a57d-5646b46bc0b2</tstamps>
+    </comp>
+    <comp ref="C8">
+      <value>10u 25V</value>
+      <footprint>C8:C0805</footprint>
+      <fields>
+        <field name="Footprint">C8:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C8" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0c4c5b24-7c3e-52f9-818f-1b261d31bb11</tstamps>
+    </comp>
+    <comp ref="C9">
+      <value>100n 50V</value>
+      <footprint>C8:C0603</footprint>
+      <fields>
+        <field name="Footprint">C8:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C9" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dfcf912c-b38f-5385-8fbf-fb8b77efe6cd</tstamps>
+    </comp>
+    <comp ref="C10">
+      <value>22u 25V</value>
+      <footprint>C8:C1210</footprint>
+      <fields>
+        <field name="Footprint">C8:C1210</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C10" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a60fe0fb-71d5-5af0-b3d2-da71eafe0851</tstamps>
+    </comp>
+    <comp ref="C11">
+      <value>100n 50V</value>
+      <footprint>C8:C0603</footprint>
+      <fields>
+        <field name="Footprint">C8:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C11" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a77398d3-bd06-5bd1-adc5-2f4f7a6f5fdf</tstamps>
+    </comp>
+    <comp ref="C12">
+      <value>10u 25V</value>
+      <footprint>C8:C0805</footprint>
+      <fields>
+        <field name="Footprint">C8:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C12" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>18e17df4-50ef-5c26-b8b2-6b871cecb759</tstamps>
+    </comp>
+    <comp ref="C13">
+      <value>100n 50V</value>
+      <footprint>C8:C0603</footprint>
+      <fields>
+        <field name="Footprint">C8:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C13" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3e94cd5b-9461-5c4a-9f64-053df1e22c2f</tstamps>
+    </comp>
+    <comp ref="C14">
+      <value>100n 50V</value>
+      <footprint>C8:C0603</footprint>
+      <fields>
+        <field name="Footprint">C8:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C14" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a32ef08e-7719-537f-9aa3-67e2252f2bd1</tstamps>
+    </comp>
+    <comp ref="C15">
+      <value>100n 50V</value>
+      <footprint>C8:C0603</footprint>
+      <fields>
+        <field name="Footprint">C8:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C15" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eb6e2bef-82e3-521a-bd42-47d9e85845a2</tstamps>
+    </comp>
+    <comp ref="C16">
+      <value>100n 50V</value>
+      <footprint>C8:C0603</footprint>
+      <fields>
+        <field name="Footprint">C8:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C16" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bf804445-9b96-55cb-8a3a-4bb0e933ad99</tstamps>
+    </comp>
+    <comp ref="C17">
+      <value>22u 25V</value>
+      <footprint>C8:C1210</footprint>
+      <fields>
+        <field name="Footprint">C8:C1210</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C17" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e1a2fed3-793e-5029-afef-3eb795efd63b</tstamps>
+    </comp>
+    <comp ref="C18">
+      <value>10u 25V</value>
+      <footprint>C8:C0805</footprint>
+      <fields>
+        <field name="Footprint">C8:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C18" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8f798222-d5e8-578a-87b5-283cc9dce90a</tstamps>
+    </comp>
+    <comp ref="C19">
+      <value>10u 25V</value>
+      <footprint>C8:C0805</footprint>
+      <fields>
+        <field name="Footprint">C8:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C19" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d75f4578-8b5b-58d6-b30b-dfda7c697e22</tstamps>
+    </comp>
+    <comp ref="C20">
+      <value>100n 50V</value>
+      <footprint>C8:C0603</footprint>
+      <fields>
+        <field name="Footprint">C8:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C20" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dcca5299-8f9b-5c8c-9a56-83bf42b84797</tstamps>
+    </comp>
+    <comp ref="C21">
+      <value>100n 50V</value>
+      <footprint>C8:C0603</footprint>
+      <fields>
+        <field name="Footprint">C8:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C21" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>838118e6-187f-5ea0-9de0-d12f6de7aa52</tstamps>
+    </comp>
+    <comp ref="C22">
+      <value>100n 50V</value>
+      <footprint>C8:C0603</footprint>
+      <fields>
+        <field name="Footprint">C8:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="C22" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>52d68ac3-9cc2-5c1a-a30c-a29d379e6547</tstamps>
+    </comp>
+    <comp ref="D1">
+      <value>PESD5V0S1UL</value>
+      <footprint>C8:D1</footprint>
+      <fields>
+        <field name="Footprint">C8:D1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="D1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1cbcfd7b-95e4-5db6-85e6-2e3daf86ca70</tstamps>
+    </comp>
+    <comp ref="D2">
+      <value>BAT54C,215</value>
+      <footprint>C8:SOT23</footprint>
+      <fields>
+        <field name="Footprint">C8:SOT23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="D2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>70c36a59-a55a-5cdd-966e-e2bd02f17680</tstamps>
+    </comp>
+    <comp ref="D3">
+      <value>RED POWER</value>
+      <footprint>C8:LED0805</footprint>
+      <fields>
+        <field name="Footprint">C8:LED0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="D3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>023fffd3-b1d8-51b9-bbc4-c01bb1082d45</tstamps>
+    </comp>
+    <comp ref="D4">
+      <value>GREEN AKKU</value>
+      <footprint>C8:LED0805</footprint>
+      <fields>
+        <field name="Footprint">C8:LED0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="D4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>75aeb193-f049-537a-b6b4-02d9af831fb3</tstamps>
+    </comp>
+    <comp ref="D5">
+      <value>YELLOW LADEN</value>
+      <footprint>C8:LED0805</footprint>
+      <fields>
+        <field name="Footprint">C8:LED0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="D5" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>483ab632-20a9-569f-bcb7-a562b80ab81c</tstamps>
+    </comp>
+    <comp ref="D6">
+      <value>WHITE WLAN</value>
+      <footprint>C8:LED0805</footprint>
+      <fields>
+        <field name="Footprint">C8:LED0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="D6" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8adfb54d-8bef-56ca-a725-eca7b6ef1ac6</tstamps>
+    </comp>
+    <comp ref="D7">
+      <value>BLUE BT</value>
+      <footprint>C8:LED0805</footprint>
+      <fields>
+        <field name="Footprint">C8:LED0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="D7" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f42122b4-e5bc-54ac-9783-1946a41d5f0e</tstamps>
+    </comp>
+    <comp ref="F1">
+      <value>PTC 0.75A hold</value>
+      <footprint>C8:FUSE</footprint>
+      <fields>
+        <field name="Footprint">C8:FUSE</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="F1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b276d7f0-b660-5d43-8492-31cc26a1851e</tstamps>
+    </comp>
+    <comp ref="F2">
+      <value>PTC 1.5A hold</value>
+      <footprint>C8:FUSE</footprint>
+      <fields>
+        <field name="Footprint">C8:FUSE</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="F2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ae701a85-cfc6-5a6a-ace4-4615d071dd51</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>USB4085-GF-A</value>
+      <footprint>C8:USB</footprint>
+      <fields>
+        <field name="Footprint">C8:USB</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="J1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7e051b09-b83f-52de-b0be-a543337d65ac</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>PACK 1S PROTECTED</value>
+      <footprint>C8:JST_PH2</footprint>
+      <fields>
+        <field name="Footprint">C8:JST_PH2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="J2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8bfec59c-449f-520b-afc3-18856e4cb854</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>SM02B-SRSS-TB</value>
+      <footprint>C8:JST_SH2</footprint>
+      <fields>
+        <field name="Footprint">C8:JST_SH2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="J3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>81986e0c-f5fe-5f2c-81bd-9123259eb71d</tstamps>
+    </comp>
+    <comp ref="J4">
+      <value>ESP LEFT</value>
+      <footprint>C8:SOCKET22</footprint>
+      <fields>
+        <field name="Footprint">C8:SOCKET22</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="J4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>74d0fb1a-be0f-5daa-8f6c-ebb5bf3755c0</tstamps>
+    </comp>
+    <comp ref="J5">
+      <value>ESP RIGHT</value>
+      <footprint>C8:SOCKET22</footprint>
+      <fields>
+        <field name="Footprint">C8:SOCKET22</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="J5" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d41699dc-1c9e-5fe5-91ba-b5dab3e02e10</tstamps>
+    </comp>
+    <comp ref="J6">
+      <value>DM3AT-SF-PEJM5</value>
+      <footprint>C8:SD</footprint>
+      <fields>
+        <field name="Footprint">C8:SD</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="J6" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0b17284d-8d76-5d6f-a0a4-c00352ff041c</tstamps>
+    </comp>
+    <comp ref="J7">
+      <value>OLED Socket 1x4 H8.5</value>
+      <footprint>C8:OLED</footprint>
+      <fields>
+        <field name="Footprint">C8:OLED</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="J7" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1469c7c1-d656-5403-9e6f-0b2b2eb935f3</tstamps>
+    </comp>
+    <comp ref="J8">
+      <value>KF141R-2.54-12P</value>
+      <footprint>C8:KF141R_12</footprint>
+      <fields>
+        <field name="Footprint">C8:KF141R_12</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="J8" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>694fa7b0-e3d5-5641-a946-6a4b74bf60ce</tstamps>
+    </comp>
+    <comp ref="J9">
+      <value>SM02B-SRSS-TB</value>
+      <footprint>C8:JST_SH2</footprint>
+      <fields>
+        <field name="Footprint">C8:JST_SH2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="J9" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d347c426-796d-5f24-8286-b81baa0acd24</tstamps>
+    </comp>
+    <comp ref="JP1">
+      <value>100mA / 500mA</value>
+      <footprint>C8:JUMPER2</footprint>
+      <fields>
+        <field name="Footprint">C8:JUMPER2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="JP1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>75fef3d4-9b4d-51b8-bcb7-8805fbd05e7a</tstamps>
+    </comp>
+    <comp ref="JP2">
+      <value>OLED POLARITY 2x3</value>
+      <footprint>C8:JUMPER6</footprint>
+      <fields>
+        <field name="Footprint">C8:JUMPER6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="JP2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8b262358-186d-58a8-b5cc-aa96552c5aee</tstamps>
+    </comp>
+    <comp ref="JP3">
+      <value>BAT INT / EXT</value>
+      <footprint>C8:JUMPER6</footprint>
+      <fields>
+        <field name="Footprint">C8:JUMPER6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="JP3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57927419-0f84-5d87-81ef-0d5532122e9b</tstamps>
+    </comp>
+    <comp ref="L1">
+      <value>0.47u DFE201612E</value>
+      <footprint>C8:L1</footprint>
+      <fields>
+        <field name="Footprint">C8:L1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="L1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2b891bc9-c3cb-5f25-99d0-5763a0b65822</tstamps>
+    </comp>
+    <comp ref="Q1">
+      <value>2N7002</value>
+      <footprint>C8:SOT23</footprint>
+      <fields>
+        <field name="Footprint">C8:SOT23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="Q1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ab072e80-8561-58c3-b119-6f72e41d1ce2</tstamps>
+    </comp>
+    <comp ref="Q2">
+      <value>2N7002</value>
+      <footprint>C8:SOT23</footprint>
+      <fields>
+        <field name="Footprint">C8:SOT23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="Q2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dcb23e8b-e0bb-51aa-ab27-08a68ba259cf</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>5.1k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9c6938a9-2f5e-538b-85d9-aa20efa0e347</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>5.1k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1d73cc8e-b22d-5bed-b3f8-249fa06dc6d5</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>1.8k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>100284d6-072e-5b54-b14b-ed26705b5781</tstamps>
+    </comp>
+    <comp ref="R4">
+      <value>3.3k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>477c094d-14e6-5e0f-89dd-195e4b3865cf</tstamps>
+    </comp>
+    <comp ref="R5">
+      <value>68k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R5" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>995dc9fa-5f40-54a4-b1a2-d00b1e2d030d</tstamps>
+    </comp>
+    <comp ref="R6">
+      <value>100k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R6" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2c789d83-0a94-569e-a5fd-e0f7389ccb79</tstamps>
+    </comp>
+    <comp ref="R7">
+      <value>100k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R7" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e1c431a0-fe92-53c2-831c-5d12d0c30374</tstamps>
+    </comp>
+    <comp ref="R8">
+      <value>100k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R8" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e1047a69-d6f9-5827-966a-d9c68a2652ae</tstamps>
+    </comp>
+    <comp ref="R9">
+      <value>510k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R9" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>24c11954-33b4-55fc-8117-52e0821a0a25</tstamps>
+    </comp>
+    <comp ref="R10">
+      <value>56k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R10" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4f0be882-aa4e-5251-b22d-70d38b7b69b5</tstamps>
+    </comp>
+    <comp ref="R11">
+      <value>1M</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R11" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cdd05566-3b52-59de-97d3-f94d25e72311</tstamps>
+    </comp>
+    <comp ref="R12">
+      <value>100k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R12" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a67956c5-8703-5b83-9a64-8b222fd79d36</tstamps>
+    </comp>
+    <comp ref="R13">
+      <value>100k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R13" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c73540fe-a1df-55f2-8032-de2f6c1afbb2</tstamps>
+    </comp>
+    <comp ref="R14">
+      <value>4.7k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R14" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ccddd7ca-25d9-5f44-af4b-aa30f1b63f73</tstamps>
+    </comp>
+    <comp ref="R15">
+      <value>4.7k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R15" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7f10e5f9-3bde-594a-a3ca-4a9ed796709c</tstamps>
+    </comp>
+    <comp ref="R16">
+      <value>100k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R16" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>97238bcc-56a2-5a2e-9362-cccce04be712</tstamps>
+    </comp>
+    <comp ref="R17">
+      <value>47k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R17" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f08a2d7d-93bd-5211-8a0c-fa74395cac42</tstamps>
+    </comp>
+    <comp ref="R18">
+      <value>47k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R18" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ea00f5c7-91df-5e64-874d-51f39ec59736</tstamps>
+    </comp>
+    <comp ref="R19">
+      <value>47k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R19" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96016b01-7b49-5140-a074-08854e3e7bbb</tstamps>
+    </comp>
+    <comp ref="R20">
+      <value>47k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R20" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0afa40ad-7408-5aab-a82e-624900d33a3f</tstamps>
+    </comp>
+    <comp ref="R21">
+      <value>47k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R21" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e7ca43b9-51cf-5113-bf20-7e3b6dc75d95</tstamps>
+    </comp>
+    <comp ref="R22">
+      <value>33R</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R22" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f0bd5c3b-83b2-54f4-b528-e2a5f9d9dce6</tstamps>
+    </comp>
+    <comp ref="R23">
+      <value>33R</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R23" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4c5c9d10-684a-5ed3-8fea-e3cf45e503f2</tstamps>
+    </comp>
+    <comp ref="R24">
+      <value>33R</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R24" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c42687df-bb2e-5f4e-a1d0-a0efb4bf83c1</tstamps>
+    </comp>
+    <comp ref="R25">
+      <value>100k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R25" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2fe3aed1-55f6-5c60-99ed-6f4b7d8eb563</tstamps>
+    </comp>
+    <comp ref="R26">
+      <value>4.7k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R26" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d4f98012-a9b3-59d6-8973-a424f9c7d679</tstamps>
+    </comp>
+    <comp ref="R27">
+      <value>4.7k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R27" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6b0d792e-4fde-508e-9858-960b83988a72</tstamps>
+    </comp>
+    <comp ref="R28">
+      <value>100k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R28" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f6f1ec03-584d-5048-8d64-1e87d06458f3</tstamps>
+    </comp>
+    <comp ref="R29">
+      <value>10k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R29" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4588854d-e437-5efc-b6f0-e14d8d0bfbc3</tstamps>
+    </comp>
+    <comp ref="R30">
+      <value>1k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R30" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>33eae564-434c-53ec-8de8-3ecb1f9124cb</tstamps>
+    </comp>
+    <comp ref="R31">
+      <value>100k</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R31" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f47f3a5a-e7f9-5bb7-b6d6-ea88c96fe5b8</tstamps>
+    </comp>
+    <comp ref="R32">
+      <value>10k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R32" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>686b3a85-236f-5637-9038-6be853151c76</tstamps>
+    </comp>
+    <comp ref="R33">
+      <value>100k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R33" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>822d7847-4883-5395-a114-15f2da640ed9</tstamps>
+    </comp>
+    <comp ref="R34">
+      <value>10k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R34" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>824eeedc-a9be-5cf3-be4e-f1138ae6b821</tstamps>
+    </comp>
+    <comp ref="R35">
+      <value>24k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R35" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b37bdebe-e23e-5a1c-b57b-5fc67fbe7e79</tstamps>
+    </comp>
+    <comp ref="R36">
+      <value>39k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R36" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d78b8363-7344-5242-8e6d-2f39bbffa86d</tstamps>
+    </comp>
+    <comp ref="R37">
+      <value>22k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R37" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>95421709-dd1f-5d5a-81c4-2820b993239d</tstamps>
+    </comp>
+    <comp ref="R38">
+      <value>10k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R38" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2386c51c-76b4-5c4c-86c1-9e19043f3efd</tstamps>
+    </comp>
+    <comp ref="R39">
+      <value>1k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R39" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7df3bdf2-c175-5c4d-bd27-27c12f52aacf</tstamps>
+    </comp>
+    <comp ref="R40">
+      <value>1k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R40" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eff70437-75c0-5234-aa64-d059aa9a0ca6</tstamps>
+    </comp>
+    <comp ref="R41">
+      <value>1k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R41" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b40f63b2-45d4-5005-8c6b-9ff9ec011508</tstamps>
+    </comp>
+    <comp ref="R42">
+      <value>330R 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R42" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>719ae35f-2e02-5413-9c5b-994eeaa92438</tstamps>
+    </comp>
+    <comp ref="R43">
+      <value>330R 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R43" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a9c0f2db-f580-532c-a7f1-4e44bc46b953</tstamps>
+    </comp>
+    <comp ref="R44">
+      <value>100k 1%</value>
+      <footprint>C8:R0603</footprint>
+      <fields>
+        <field name="Footprint">C8:R0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="R44" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>269ced1b-942b-5d2b-a878-704d26e84efe</tstamps>
+    </comp>
+    <comp ref="SW1">
+      <value>PS-22F02LA</value>
+      <footprint>C8:PUSH_LATCH</footprint>
+      <fields>
+        <field name="Footprint">C8:PUSH_LATCH</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="SW1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c71182bf-0580-5e3d-93f1-28e45b59ab99</tstamps>
+    </comp>
+    <comp ref="SW2">
+      <value>TC-6615-9.5-260G</value>
+      <footprint>C8:TACT_SIDE</footprint>
+      <fields>
+        <field name="Footprint">C8:TACT_SIDE</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="SW2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>786e3b47-043f-59d1-9cdd-a04db9badf2f</tstamps>
+    </comp>
+    <comp ref="SW3">
+      <value>TC-6615-9.5-260G</value>
+      <footprint>C8:TACT_SIDE</footprint>
+      <fields>
+        <field name="Footprint">C8:TACT_SIDE</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="SW3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d9f99369-5b3d-58c0-b5b5-3e005dddb3d2</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>BQ24074RGTR</value>
+      <footprint>C8:QFN16</footprint>
+      <fields>
+        <field name="Footprint">C8:QFN16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="U1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eee5f7ce-11eb-5de5-a43f-6a7eb249c821</tstamps>
+    </comp>
+    <comp ref="U2">
+      <value>TPS63802DLAR</value>
+      <footprint>C8:TPS63802</footprint>
+      <fields>
+        <field name="Footprint">C8:TPS63802</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="U2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>904baaf0-e416-5f94-a9ee-2b9cdb90af63</tstamps>
+    </comp>
+    <comp ref="U3">
+      <value>TPS22919DCKR</value>
+      <footprint>C8:SC70_6</footprint>
+      <fields>
+        <field name="Footprint">C8:SC70_6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="U3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>56029718-61b8-55e8-97fc-3bb372dff3a5</tstamps>
+    </comp>
+    <comp ref="U4">
+      <value>TPS22919DCKR</value>
+      <footprint>C8:SC70_6</footprint>
+      <fields>
+        <field name="Footprint">C8:SC70_6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="U4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cfbb7952-5a42-5e10-97c5-5e7c689e4b3a</tstamps>
+    </comp>
+    <comp ref="U5">
+      <value>RV-3028-C7</value>
+      <footprint>C8:RTC</footprint>
+      <fields>
+        <field name="Footprint">C8:RTC</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="U5" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f47395c1-17d2-571f-bf97-6f4d972a354a</tstamps>
+    </comp>
+    <comp ref="U6">
+      <value>MAX17048G+T10</value>
+      <footprint>C8:MAX17048</footprint>
+      <fields>
+        <field name="Footprint">C8:MAX17048</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="U6" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d7d79ec9-2dac-5edd-a22f-6134a4301043</tstamps>
+    </comp>
+    <comp ref="U7">
+      <value>TLV75533PDBVR</value>
+      <footprint>C8:SOT23_5</footprint>
+      <fields>
+        <field name="Footprint">C8:SOT23_5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="U7" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e32c51e5-d96e-5746-855e-ac50bf058eb3</tstamps>
+    </comp>
+    <comp ref="U8">
+      <value>MCP6542-I/SN</value>
+      <footprint>C8:SOIC8</footprint>
+      <fields>
+        <field name="Footprint">C8:SOIC8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="U8" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c7b05469-25ec-5b36-8063-0d4ab321694a</tstamps>
+    </comp>
+    <comp ref="U9">
+      <value>PCA9536DGKR</value>
+      <footprint>C8:VSSOP8</footprint>
+      <fields>
+        <field name="Footprint">C8:VSSOP8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="C8" part="U9" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="esp32_akku_c8.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0295fd32-59ab-50f4-a750-9d4ed9e5c42c</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="C8" part="BT1">
+      <fields>
+        <field name="Reference">BT1</field>
+        <field name="Value">CR1220 PRIMARY</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="BT2">
+      <fields>
+        <field name="Reference">BT2</field>
+        <field name="Value">BH-18650-PC-E</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C1">
+      <fields>
+        <field name="Reference">C1</field>
+        <field name="Value">4.7u 25V X5R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C10">
+      <fields>
+        <field name="Reference">C10</field>
+        <field name="Value">22u 25V X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C11">
+      <fields>
+        <field name="Reference">C11</field>
+        <field name="Value">100n 50V X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C12">
+      <fields>
+        <field name="Reference">C12</field>
+        <field name="Value">10u 25V X5R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C13">
+      <fields>
+        <field name="Reference">C13</field>
+        <field name="Value">100n 50V X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C14">
+      <fields>
+        <field name="Reference">C14</field>
+        <field name="Value">100n 50V X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C15">
+      <fields>
+        <field name="Reference">C15</field>
+        <field name="Value">100n 50V X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C16">
+      <fields>
+        <field name="Reference">C16</field>
+        <field name="Value">100n 50V X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C17">
+      <fields>
+        <field name="Reference">C17</field>
+        <field name="Value">22u 25V X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C18">
+      <fields>
+        <field name="Reference">C18</field>
+        <field name="Value">10u 25V X5R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C19">
+      <fields>
+        <field name="Reference">C19</field>
+        <field name="Value">10u 25V X5R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C2">
+      <fields>
+        <field name="Reference">C2</field>
+        <field name="Value">10u 25V X5R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C20">
+      <fields>
+        <field name="Reference">C20</field>
+        <field name="Value">100n 50V X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C21">
+      <fields>
+        <field name="Reference">C21</field>
+        <field name="Value">100n 50V X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C22">
+      <fields>
+        <field name="Reference">C22</field>
+        <field name="Value">100n 50V X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C3">
+      <fields>
+        <field name="Reference">C3</field>
+        <field name="Value">22u 25V X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C4">
+      <fields>
+        <field name="Reference">C4</field>
+        <field name="Value">10u 25V X5R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C5">
+      <fields>
+        <field name="Reference">C5</field>
+        <field name="Value">100n 50V X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C6">
+      <fields>
+        <field name="Reference">C6</field>
+        <field name="Value">22u 25V X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C7">
+      <fields>
+        <field name="Reference">C7</field>
+        <field name="Value">22u 25V X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C8">
+      <fields>
+        <field name="Reference">C8</field>
+        <field name="Value">10u 25V X5R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="C9">
+      <fields>
+        <field name="Reference">C9</field>
+        <field name="Value">100n 50V X7R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="D1">
+      <fields>
+        <field name="Reference">D1</field>
+        <field name="Value">PESD5V0S1UL</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="D2">
+      <fields>
+        <field name="Reference">D2</field>
+        <field name="Value">BAT54C,215</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A2" type="passive"/>
+        <pin num="3" name="K_COMMON" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="D3">
+      <fields>
+        <field name="Reference">D3</field>
+        <field name="Value">RED POWER</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="D4">
+      <fields>
+        <field name="Reference">D4</field>
+        <field name="Value">GREEN AKKU</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="D5">
+      <fields>
+        <field name="Reference">D5</field>
+        <field name="Value">YELLOW LADEN</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="D6">
+      <fields>
+        <field name="Reference">D6</field>
+        <field name="Value">WHITE WLAN</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="D7">
+      <fields>
+        <field name="Reference">D7</field>
+        <field name="Value">BLUE BT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="F1">
+      <fields>
+        <field name="Reference">F1</field>
+        <field name="Value">PTC 0.75A hold</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="F2">
+      <fields>
+        <field name="Reference">F2</field>
+        <field name="Value">PTC 1.5A hold</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="J1">
+      <fields>
+        <field name="Reference">J1</field>
+        <field name="Value">USB4085-GF-A</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="A1" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="A5" type="passive"/>
+        <pin num="A6" name="A6" type="passive"/>
+        <pin num="A7" name="A7" type="passive"/>
+        <pin num="A8" name="A8" type="passive"/>
+        <pin num="A9" name="A9" type="passive"/>
+        <pin num="A12" name="A12" type="passive"/>
+        <pin num="B1" name="B1" type="passive"/>
+        <pin num="B4" name="B4" type="passive"/>
+        <pin num="B5" name="B5" type="passive"/>
+        <pin num="B6" name="B6" type="passive"/>
+        <pin num="B7" name="B7" type="passive"/>
+        <pin num="B8" name="B8" type="passive"/>
+        <pin num="B9" name="B9" type="passive"/>
+        <pin num="B12" name="B12" type="passive"/>
+        <pin num="S1" name="GND/SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="J2">
+      <fields>
+        <field name="Reference">J2</field>
+        <field name="Value">PACK 1S PROTECTED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PACK+" type="passive"/>
+        <pin num="2" name="PACK-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="J3">
+      <fields>
+        <field name="Reference">J3</field>
+        <field name="Value">SM02B-SRSS-TB</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NTC_WIRE_1" type="passive"/>
+        <pin num="2" name="NTC_WIRE_2" type="passive"/>
+        <pin num="MP" name="MOUNT_GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="J4">
+      <fields>
+        <field name="Reference">J4</field>
+        <field name="Value">ESP LEFT 1x22</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="passive"/>
+        <pin num="2" name="3V3" type="passive"/>
+        <pin num="3" name="EN" type="passive"/>
+        <pin num="4" name="IO4" type="passive"/>
+        <pin num="5" name="IO5" type="passive"/>
+        <pin num="6" name="IO6" type="passive"/>
+        <pin num="7" name="IO7" type="passive"/>
+        <pin num="8" name="IO15" type="passive"/>
+        <pin num="9" name="IO16" type="passive"/>
+        <pin num="10" name="IO17" type="passive"/>
+        <pin num="11" name="IO18" type="passive"/>
+        <pin num="12" name="IO8" type="passive"/>
+        <pin num="13" name="IO3_STRAP" type="passive"/>
+        <pin num="14" name="IO46_STRAP" type="passive"/>
+        <pin num="15" name="IO9" type="passive"/>
+        <pin num="16" name="IO10" type="passive"/>
+        <pin num="17" name="IO11" type="passive"/>
+        <pin num="18" name="IO12" type="passive"/>
+        <pin num="19" name="IO13" type="passive"/>
+        <pin num="20" name="IO14" type="passive"/>
+        <pin num="21" name="5V_IN" type="passive"/>
+        <pin num="22" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="J5">
+      <fields>
+        <field name="Reference">J5</field>
+        <field name="Value">ESP RIGHT 1x22</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="TX43" type="passive"/>
+        <pin num="3" name="RX44" type="passive"/>
+        <pin num="4" name="IO1" type="passive"/>
+        <pin num="5" name="IO2" type="passive"/>
+        <pin num="6" name="IO42" type="passive"/>
+        <pin num="7" name="IO41" type="passive"/>
+        <pin num="8" name="IO40" type="passive"/>
+        <pin num="9" name="IO39" type="passive"/>
+        <pin num="10" name="IO38_LED" type="passive"/>
+        <pin num="11" name="IO37_PSRAM" type="passive"/>
+        <pin num="12" name="IO36_PSRAM" type="passive"/>
+        <pin num="13" name="IO35_PSRAM" type="passive"/>
+        <pin num="14" name="IO0_BOOT" type="passive"/>
+        <pin num="15" name="IO45_STRAP" type="passive"/>
+        <pin num="16" name="IO48_LED" type="passive"/>
+        <pin num="17" name="IO47" type="passive"/>
+        <pin num="18" name="IO21" type="passive"/>
+        <pin num="19" name="IO20_USB_DP" type="passive"/>
+        <pin num="20" name="IO19_USB_DM" type="passive"/>
+        <pin num="21" name="GND" type="passive"/>
+        <pin num="22" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="J6">
+      <fields>
+        <field name="Reference">J6</field>
+        <field name="Value">DM3AT-SF-PEJM5</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="DAT2" type="passive"/>
+        <pin num="2" name="DAT3_CS" type="passive"/>
+        <pin num="3" name="CMD_MOSI" type="passive"/>
+        <pin num="4" name="VDD" type="passive"/>
+        <pin num="5" name="CLK" type="passive"/>
+        <pin num="6" name="VSS" type="passive"/>
+        <pin num="7" name="DAT0_MISO" type="passive"/>
+        <pin num="8" name="DAT1" type="passive"/>
+        <pin num="9" name="DETECT_A_NC" type="passive"/>
+        <pin num="10" name="DETECT_B_NC" type="passive"/>
+        <pin num="11" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="J7">
+      <fields>
+        <field name="Reference">J7</field>
+        <field name="Value">OLED Socket 1x4 H8.5</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="J8">
+      <fields>
+        <field name="Reference">J8</field>
+        <field name="Value">KF141R-2.54-12P</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="3V3" type="passive"/>
+        <pin num="3" name="SDA_IO8" type="passive"/>
+        <pin num="4" name="SCL_IO9" type="passive"/>
+        <pin num="5" name="IO1" type="passive"/>
+        <pin num="6" name="IO2" type="passive"/>
+        <pin num="7" name="IO39" type="passive"/>
+        <pin num="8" name="IO40" type="passive"/>
+        <pin num="9" name="IO41" type="passive"/>
+        <pin num="10" name="IO42" type="passive"/>
+        <pin num="11" name="IO47" type="passive"/>
+        <pin num="12" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="J9">
+      <fields>
+        <field name="Reference">J9</field>
+        <field name="Value">SM02B-SRSS-TB</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NTC_WIRE_1" type="passive"/>
+        <pin num="2" name="NTC_WIRE_2" type="passive"/>
+        <pin num="MP" name="MOUNT_GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="JP1">
+      <fields>
+        <field name="Reference">JP1</field>
+        <field name="Value">100mA / 500mA</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="JP2">
+      <fields>
+        <field name="Reference">JP2</field>
+        <field name="Value">OLED POLARITY 2x3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="JP3">
+      <fields>
+        <field name="Reference">JP3</field>
+        <field name="Value">BAT INT / EXT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="INT_PLUS" type="passive"/>
+        <pin num="2" name="INT_NTC" type="passive"/>
+        <pin num="3" name="BAT_SEL" type="passive"/>
+        <pin num="4" name="NTC_SEL" type="passive"/>
+        <pin num="5" name="EXT_PLUS" type="passive"/>
+        <pin num="6" name="EXT_NTC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="L1">
+      <fields>
+        <field name="Reference">L1</field>
+        <field name="Value">0.47u DFE201612E</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="Q1">
+      <fields>
+        <field name="Reference">Q1</field>
+        <field name="Value">2N7002</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="Q2">
+      <fields>
+        <field name="Reference">Q2</field>
+        <field name="Value">2N7002</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R1">
+      <fields>
+        <field name="Reference">R1</field>
+        <field name="Value">5.1k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R10">
+      <fields>
+        <field name="Reference">R10</field>
+        <field name="Value">56k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R11">
+      <fields>
+        <field name="Reference">R11</field>
+        <field name="Value">1M</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R12">
+      <fields>
+        <field name="Reference">R12</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R13">
+      <fields>
+        <field name="Reference">R13</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R14">
+      <fields>
+        <field name="Reference">R14</field>
+        <field name="Value">4.7k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R15">
+      <fields>
+        <field name="Reference">R15</field>
+        <field name="Value">4.7k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R16">
+      <fields>
+        <field name="Reference">R16</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R17">
+      <fields>
+        <field name="Reference">R17</field>
+        <field name="Value">47k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R18">
+      <fields>
+        <field name="Reference">R18</field>
+        <field name="Value">47k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R19">
+      <fields>
+        <field name="Reference">R19</field>
+        <field name="Value">47k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R2">
+      <fields>
+        <field name="Reference">R2</field>
+        <field name="Value">5.1k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R20">
+      <fields>
+        <field name="Reference">R20</field>
+        <field name="Value">47k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R21">
+      <fields>
+        <field name="Reference">R21</field>
+        <field name="Value">47k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R22">
+      <fields>
+        <field name="Reference">R22</field>
+        <field name="Value">33R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R23">
+      <fields>
+        <field name="Reference">R23</field>
+        <field name="Value">33R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R24">
+      <fields>
+        <field name="Reference">R24</field>
+        <field name="Value">33R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R25">
+      <fields>
+        <field name="Reference">R25</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R26">
+      <fields>
+        <field name="Reference">R26</field>
+        <field name="Value">4.7k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R27">
+      <fields>
+        <field name="Reference">R27</field>
+        <field name="Value">4.7k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R28">
+      <fields>
+        <field name="Reference">R28</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R29">
+      <fields>
+        <field name="Reference">R29</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R3">
+      <fields>
+        <field name="Reference">R3</field>
+        <field name="Value">1.8k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R30">
+      <fields>
+        <field name="Reference">R30</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R31">
+      <fields>
+        <field name="Reference">R31</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R32">
+      <fields>
+        <field name="Reference">R32</field>
+        <field name="Value">10k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R33">
+      <fields>
+        <field name="Reference">R33</field>
+        <field name="Value">100k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R34">
+      <fields>
+        <field name="Reference">R34</field>
+        <field name="Value">10k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R35">
+      <fields>
+        <field name="Reference">R35</field>
+        <field name="Value">24k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R36">
+      <fields>
+        <field name="Reference">R36</field>
+        <field name="Value">39k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R37">
+      <fields>
+        <field name="Reference">R37</field>
+        <field name="Value">22k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R38">
+      <fields>
+        <field name="Reference">R38</field>
+        <field name="Value">10k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R39">
+      <fields>
+        <field name="Reference">R39</field>
+        <field name="Value">1k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R4">
+      <fields>
+        <field name="Reference">R4</field>
+        <field name="Value">3.3k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R40">
+      <fields>
+        <field name="Reference">R40</field>
+        <field name="Value">1k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R41">
+      <fields>
+        <field name="Reference">R41</field>
+        <field name="Value">1k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R42">
+      <fields>
+        <field name="Reference">R42</field>
+        <field name="Value">330R 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R43">
+      <fields>
+        <field name="Reference">R43</field>
+        <field name="Value">330R 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R44">
+      <fields>
+        <field name="Reference">R44</field>
+        <field name="Value">100k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R5">
+      <fields>
+        <field name="Reference">R5</field>
+        <field name="Value">68k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R6">
+      <fields>
+        <field name="Reference">R6</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R7">
+      <fields>
+        <field name="Reference">R7</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R8">
+      <fields>
+        <field name="Reference">R8</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="R9">
+      <fields>
+        <field name="Reference">R9</field>
+        <field name="Value">510k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="SW1">
+      <fields>
+        <field name="Reference">SW1</field>
+        <field name="Value">PS-22F02LA</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="ON" type="passive"/>
+        <pin num="2" name="COMMON" type="passive"/>
+        <pin num="3" name="OFF" type="passive"/>
+        <pin num="4" name="NC_SECOND_POLE" type="passive"/>
+        <pin num="5" name="NC_SECOND_POLE" type="passive"/>
+        <pin num="6" name="NC_SECOND_POLE" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="SW2">
+      <fields>
+        <field name="Reference">SW2</field>
+        <field name="Value">TC-6615-9.5-260G</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="SW3">
+      <fields>
+        <field name="Reference">SW3</field>
+        <field name="Value">TC-6615-9.5-260G</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="U1">
+      <fields>
+        <field name="Reference">U1</field>
+        <field name="Value">BQ24074RGTR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TS" type="passive"/>
+        <pin num="2" name="BAT" type="passive"/>
+        <pin num="3" name="BAT" type="passive"/>
+        <pin num="4" name="CE_N" type="passive"/>
+        <pin num="5" name="EN2" type="passive"/>
+        <pin num="6" name="EN1" type="passive"/>
+        <pin num="7" name="PGOOD_N" type="open_collector"/>
+        <pin num="8" name="VSS" type="power_in"/>
+        <pin num="9" name="CHG_N" type="open_collector"/>
+        <pin num="10" name="OUT" type="power_out"/>
+        <pin num="11" name="OUT" type="passive"/>
+        <pin num="12" name="ILIM" type="passive"/>
+        <pin num="13" name="IN" type="power_in"/>
+        <pin num="14" name="TMR" type="passive"/>
+        <pin num="15" name="ITERM" type="passive"/>
+        <pin num="16" name="ISET" type="passive"/>
+        <pin num="17" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="U2">
+      <fields>
+        <field name="Reference">U2</field>
+        <field name="Value">TPS63802DLAR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="EN" type="passive"/>
+        <pin num="2" name="MODE" type="passive"/>
+        <pin num="3" name="AGND" type="power_in"/>
+        <pin num="4" name="FB" type="passive"/>
+        <pin num="5" name="PG" type="passive"/>
+        <pin num="6" name="VOUT" type="power_out"/>
+        <pin num="7" name="L2" type="passive"/>
+        <pin num="8" name="GND" type="power_in"/>
+        <pin num="9" name="L1" type="passive"/>
+        <pin num="10" name="VIN" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="U3">
+      <fields>
+        <field name="Reference">U3</field>
+        <field name="Value">TPS22919DCKR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="ON" type="passive"/>
+        <pin num="4" name="NC" type="passive"/>
+        <pin num="5" name="QOD" type="passive"/>
+        <pin num="6" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="U4">
+      <fields>
+        <field name="Reference">U4</field>
+        <field name="Value">TPS22919DCKR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="ON" type="passive"/>
+        <pin num="4" name="NC" type="passive"/>
+        <pin num="5" name="QOD" type="passive"/>
+        <pin num="6" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="U5">
+      <fields>
+        <field name="Reference">U5</field>
+        <field name="Value">RV-3028-C7</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CLKOUT" type="passive"/>
+        <pin num="2" name="INT_N" type="open_collector"/>
+        <pin num="3" name="SCL" type="passive"/>
+        <pin num="4" name="SDA" type="passive"/>
+        <pin num="5" name="VSS" type="power_in"/>
+        <pin num="6" name="VBACKUP" type="passive"/>
+        <pin num="7" name="VDD" type="power_in"/>
+        <pin num="8" name="EVI" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="U6">
+      <fields>
+        <field name="Reference">U6</field>
+        <field name="Value">MAX17048G+T10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CTG" type="passive"/>
+        <pin num="2" name="CELL" type="passive"/>
+        <pin num="3" name="VDD" type="power_in"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="ALRT_N" type="open_collector"/>
+        <pin num="6" name="QSTRT" type="passive"/>
+        <pin num="7" name="SCL" type="passive"/>
+        <pin num="8" name="SDA" type="passive"/>
+        <pin num="9" name="EP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="U7">
+      <fields>
+        <field name="Reference">U7</field>
+        <field name="Value">TLV75533PDBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="passive"/>
+        <pin num="4" name="NC" type="passive"/>
+        <pin num="5" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="U8">
+      <fields>
+        <field name="Reference">U8</field>
+        <field name="Value">MCP6542-I/SN</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUTA" type="output"/>
+        <pin num="2" name="INA-" type="input"/>
+        <pin num="3" name="INA+" type="input"/>
+        <pin num="4" name="VSS" type="power_in"/>
+        <pin num="5" name="INB+" type="input"/>
+        <pin num="6" name="INB-" type="input"/>
+        <pin num="7" name="OUTB" type="output"/>
+        <pin num="8" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="C8" part="U9">
+      <fields>
+        <field name="Reference">U9</field>
+        <field name="Value">PCA9536DGKR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P0" type="bidirectional"/>
+        <pin num="2" name="P1" type="bidirectional"/>
+        <pin num="3" name="P2" type="bidirectional"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="P3" type="bidirectional"/>
+        <pin num="6" name="SCL" type="input"/>
+        <pin num="7" name="SDA" type="bidirectional"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="C8">
+      <uri>/work/goldi_c8/cad/C8.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="3V3" class="Power">
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="J8" pin="2" pinfunction="3V3" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="G" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="R28" pin="1" pintype="passive"/>
+      <node ref="R31" pin="1" pintype="passive"/>
+      <node ref="R39" pin="1" pintype="passive"/>
+      <node ref="R40" pin="1" pintype="passive"/>
+      <node ref="R42" pin="1" pintype="passive"/>
+      <node ref="R43" pin="1" pintype="passive"/>
+      <node ref="R44" pin="1" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="IN" pintype="power_in"/>
+      <node ref="U4" pin="1" pinfunction="IN" pintype="power_in"/>
+      <node ref="U5" pin="7" pinfunction="VDD" pintype="power_in"/>
+      <node ref="U7" pin="5" pinfunction="OUT" pintype="power_out"/>
+      <node ref="U9" pin="8" pinfunction="VCC" pintype="power_in"/>
+    </net>
+    <net code="2" name="AKKU_LED_A" class="Default">
+      <node ref="D4" pin="2" pintype="passive"/>
+      <node ref="R40" pin="2" pintype="passive"/>
+    </net>
+    <net code="3" name="B1_N" class="Default">
+      <node ref="J4" pin="6" pinfunction="IO6" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="1" pintype="passive"/>
+    </net>
+    <net code="4" name="B2_N" class="Default">
+      <node ref="J4" pin="7" pinfunction="IO7" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="SW3" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="BT_LED_A" class="Default">
+      <node ref="D7" pin="2" pintype="passive"/>
+      <node ref="R43" pin="2" pintype="passive"/>
+    </net>
+    <net code="6" name="CC1" class="Default">
+      <node ref="J1" pin="A5" pinfunction="A5" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="CC2" class="Default">
+      <node ref="J1" pin="B5" pinfunction="B5" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="CELL_TEMP" class="Default">
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="JP3" pin="4" pinfunction="NTC_SEL" pintype="passive"/>
+      <node ref="R34" pin="1" pintype="passive"/>
+      <node ref="U8" pin="3" pinfunction="INA+" pintype="input"/>
+      <node ref="U8" pin="6" pinfunction="INB-" pintype="input"/>
+    </net>
+    <net code="9" name="CHARGE_DISABLE" class="Default">
+      <node ref="D2" pin="3" pinfunction="K_COMMON" pintype="passive"/>
+      <node ref="Q2" pin="1" pinfunction="G" pintype="passive"/>
+      <node ref="R33" pin="1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="CE_N" pintype="passive"/>
+    </net>
+    <net code="10" name="CHG_N" class="Default">
+      <node ref="J4" pin="9" pinfunction="IO16" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+    </net>
+    <net code="11" name="COLD_STOP" class="Default">
+      <node ref="D2" pin="2" pinfunction="A2" pintype="passive"/>
+      <node ref="U8" pin="7" pinfunction="OUTB" pintype="output"/>
+    </net>
+    <net code="12" name="ESP_5V" class="Power">
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="J4" pin="21" pinfunction="5V_IN" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="VOUT" pintype="power_out"/>
+      <node ref="U7" pin="1" pinfunction="IN" pintype="power_in"/>
+      <node ref="U7" pin="3" pinfunction="EN" pintype="passive"/>
+    </net>
+    <net code="13" name="EXT_BAT_PLUS" class="Default">
+      <node ref="J2" pin="1" pinfunction="PACK+" pintype="passive"/>
+      <node ref="JP3" pin="5" pinfunction="EXT_PLUS" pintype="passive"/>
+    </net>
+    <net code="14" name="EXT_TEMP" class="Default">
+      <node ref="J3" pin="2" pinfunction="NTC_WIRE_2" pintype="passive"/>
+      <node ref="JP3" pin="6" pinfunction="EXT_NTC" pintype="passive"/>
+    </net>
+    <net code="15" name="FAULT_N" class="Default">
+      <node ref="Q2" pin="3" pinfunction="D" pintype="passive"/>
+      <node ref="R44" pin="2" pintype="passive"/>
+      <node ref="U9" pin="5" pinfunction="P3" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="FB" class="Default">
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="FB" pintype="passive"/>
+    </net>
+    <net code="17" name="FG_ALRT_N" class="Default">
+      <node ref="J4" pin="5" pinfunction="IO5" pintype="passive"/>
+      <node ref="R31" pin="2" pintype="passive"/>
+      <node ref="U6" pin="5" pinfunction="ALRT_N" pintype="open_collector"/>
+    </net>
+    <net code="18" name="GND" class="Default">
+      <node ref="BT1" pin="2" pintype="passive"/>
+      <node ref="BT2" pin="2" pintype="passive"/>
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D1" pin="2" pintype="passive"/>
+      <node ref="D3" pin="1" pintype="passive"/>
+      <node ref="J1" pin="A1" pinfunction="A1" pintype="passive"/>
+      <node ref="J1" pin="A12" pinfunction="A12" pintype="passive"/>
+      <node ref="J1" pin="B1" pinfunction="B1" pintype="passive"/>
+      <node ref="J1" pin="B12" pinfunction="B12" pintype="passive"/>
+      <node ref="J1" pin="S1" pinfunction="GND/SHIELD" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="PACK-" pintype="passive"/>
+      <node ref="J3" pin="MP" pinfunction="MOUNT_GND" pintype="passive"/>
+      <node ref="J4" pin="22" pinfunction="GND" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="GND" pintype="passive"/>
+      <node ref="J5" pin="21" pinfunction="GND" pintype="passive"/>
+      <node ref="J5" pin="22" pinfunction="GND" pintype="passive"/>
+      <node ref="J6" pin="11" pinfunction="SHIELD" pintype="passive"/>
+      <node ref="J6" pin="6" pinfunction="VSS" pintype="passive"/>
+      <node ref="J8" pin="1" pinfunction="GND" pintype="passive"/>
+      <node ref="J8" pin="12" pinfunction="GND" pintype="passive"/>
+      <node ref="J9" pin="MP" pinfunction="MOUNT_GND" pintype="passive"/>
+      <node ref="JP2" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="JP2" pin="5" pinfunction="5" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="S" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R25" pin="2" pintype="passive"/>
+      <node ref="R29" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R32" pin="2" pintype="passive"/>
+      <node ref="R33" pin="2" pintype="passive"/>
+      <node ref="R34" pin="2" pintype="passive"/>
+      <node ref="R36" pin="2" pintype="passive"/>
+      <node ref="R38" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="3" pinfunction="OFF" pintype="passive"/>
+      <node ref="SW2" pin="2" pintype="passive"/>
+      <node ref="SW3" pin="2" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="EP" pintype="power_in"/>
+      <node ref="U1" pin="5" pinfunction="EN2" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="VSS" pintype="power_in"/>
+      <node ref="U2" pin="2" pinfunction="MODE" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="AGND" pintype="power_in"/>
+      <node ref="U2" pin="8" pinfunction="GND" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U4" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U5" pin="5" pinfunction="VSS" pintype="power_in"/>
+      <node ref="U6" pin="1" pinfunction="CTG" pintype="passive"/>
+      <node ref="U6" pin="4" pinfunction="GND" pintype="power_in"/>
+      <node ref="U6" pin="6" pinfunction="QSTRT" pintype="passive"/>
+      <node ref="U6" pin="9" pinfunction="EP" pintype="passive"/>
+      <node ref="U7" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U8" pin="4" pinfunction="VSS" pintype="power_in"/>
+      <node ref="U9" pin="4" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="19" name="HOT_STOP" class="Default">
+      <node ref="D2" pin="1" pinfunction="A1" pintype="passive"/>
+      <node ref="U8" pin="1" pinfunction="OUTA" pintype="output"/>
+    </net>
+    <net code="20" name="I2C_SCL" class="Default">
+      <node ref="J4" pin="15" pinfunction="IO9" pintype="passive"/>
+      <node ref="J8" pin="4" pinfunction="SCL_IO9" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="U5" pin="3" pinfunction="SCL" pintype="passive"/>
+      <node ref="U6" pin="7" pinfunction="SCL" pintype="passive"/>
+      <node ref="U9" pin="6" pinfunction="SCL" pintype="input"/>
+    </net>
+    <net code="21" name="I2C_SDA" class="Default">
+      <node ref="J4" pin="12" pinfunction="IO8" pintype="passive"/>
+      <node ref="J8" pin="3" pinfunction="SDA_IO8" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="U5" pin="4" pinfunction="SDA" pintype="passive"/>
+      <node ref="U6" pin="8" pinfunction="SDA" pintype="passive"/>
+      <node ref="U9" pin="7" pinfunction="SDA" pintype="bidirectional"/>
+    </net>
+    <net code="22" name="ILIM" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="ILIM" pintype="passive"/>
+    </net>
+    <net code="23" name="INT_BAT_PLUS" class="Default">
+      <node ref="BT2" pin="1" pintype="passive"/>
+      <node ref="JP3" pin="1" pinfunction="INT_PLUS" pintype="passive"/>
+    </net>
+    <net code="24" name="INT_TEMP" class="Default">
+      <node ref="J9" pin="2" pinfunction="NTC_WIRE_2" pintype="passive"/>
+      <node ref="JP3" pin="2" pinfunction="INT_NTC" pintype="passive"/>
+    </net>
+    <net code="25" name="ISET" class="Default">
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="ISET" pintype="passive"/>
+    </net>
+    <net code="26" name="LADEN_LED_A" class="Default">
+      <node ref="D5" pin="2" pintype="passive"/>
+      <node ref="R41" pin="2" pintype="passive"/>
+    </net>
+    <net code="27" name="LED_AKKU_N" class="Default">
+      <node ref="D4" pin="1" pintype="passive"/>
+      <node ref="U9" pin="1" pinfunction="P0" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="LED_BT_N" class="Default">
+      <node ref="D7" pin="1" pintype="passive"/>
+      <node ref="U9" pin="3" pinfunction="P2" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="LED_WIFI_N" class="Default">
+      <node ref="D6" pin="1" pintype="passive"/>
+      <node ref="U9" pin="2" pinfunction="P1" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="OLED_3V3" class="Power">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="JP2" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="JP2" pin="6" pinfunction="6" pintype="passive"/>
+      <node ref="R26" pin="1" pintype="passive"/>
+      <node ref="R27" pin="1" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="QOD" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="OUT" pintype="power_out"/>
+    </net>
+    <net code="31" name="OLED_EN" class="Default">
+      <node ref="J4" pin="8" pinfunction="IO15" pintype="passive"/>
+      <node ref="R25" pin="1" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="ON" pintype="passive"/>
+    </net>
+    <net code="32" name="OLED_PWR1" class="Power">
+      <node ref="J7" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="JP2" pin="3" pinfunction="3" pintype="passive"/>
+    </net>
+    <net code="33" name="OLED_PWR2" class="Power">
+      <node ref="J7" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="JP2" pin="4" pinfunction="4" pintype="passive"/>
+    </net>
+    <net code="34" name="OLED_SCL" class="Default">
+      <node ref="J4" pin="11" pinfunction="IO18" pintype="passive"/>
+      <node ref="J7" pin="3" pinfunction="3" pintype="passive"/>
+      <node ref="R27" pin="2" pintype="passive"/>
+    </net>
+    <net code="35" name="OLED_SDA" class="Default">
+      <node ref="J4" pin="10" pinfunction="IO17" pintype="passive"/>
+      <node ref="J7" pin="4" pinfunction="4" pintype="passive"/>
+      <node ref="R26" pin="2" pintype="passive"/>
+    </net>
+    <net code="36" name="PACK_PLUS" class="Power">
+      <node ref="F2" pin="1" pintype="passive"/>
+      <node ref="JP3" pin="3" pinfunction="BAT_SEL" pintype="passive"/>
+    </net>
+    <net code="37" name="PGOOD_N" class="Default">
+      <node ref="J5" pin="18" pinfunction="IO21" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="PGOOD_N" pintype="open_collector"/>
+    </net>
+    <net code="38" name="POWER_LED_A" class="Default">
+      <node ref="D3" pin="2" pintype="passive"/>
+      <node ref="R39" pin="2" pintype="passive"/>
+    </net>
+    <net code="39" name="RAW_CHG_N" class="Default">
+      <node ref="D5" pin="1" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="D" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="CHG_N" pintype="open_collector"/>
+    </net>
+    <net code="40" name="RTC_BACKUP" class="Default">
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="R30" pin="2" pintype="passive"/>
+      <node ref="U5" pin="6" pinfunction="VBACKUP" pintype="passive"/>
+    </net>
+    <net code="41" name="RTC_CELL" class="Default">
+      <node ref="BT1" pin="1" pintype="passive"/>
+      <node ref="R30" pin="1" pintype="passive"/>
+    </net>
+    <net code="42" name="RTC_EVI" class="Default">
+      <node ref="R29" pin="1" pintype="passive"/>
+      <node ref="U5" pin="8" pinfunction="EVI" pintype="passive"/>
+    </net>
+    <net code="43" name="RTC_INT_N" class="Default">
+      <node ref="J4" pin="4" pinfunction="IO4" pintype="passive"/>
+      <node ref="R28" pin="2" pintype="passive"/>
+      <node ref="U5" pin="2" pinfunction="INT_N" pintype="open_collector"/>
+    </net>
+    <net code="44" name="SD_3V3" class="Power">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="J6" pin="4" pinfunction="VDD" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="QOD" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="OUT" pintype="power_out"/>
+    </net>
+    <net code="45" name="SD_CS" class="Default">
+      <node ref="J4" pin="16" pinfunction="IO10" pintype="passive"/>
+      <node ref="R24" pin="1" pintype="passive"/>
+    </net>
+    <net code="46" name="SD_CS_CARD" class="Default">
+      <node ref="J6" pin="2" pinfunction="DAT3_CS" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+      <node ref="R24" pin="2" pintype="passive"/>
+    </net>
+    <net code="47" name="SD_DAT1" class="Default">
+      <node ref="J6" pin="8" pinfunction="DAT1" pintype="passive"/>
+      <node ref="R20" pin="2" pintype="passive"/>
+    </net>
+    <net code="48" name="SD_DAT2" class="Default">
+      <node ref="J6" pin="1" pinfunction="DAT2" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+    </net>
+    <net code="49" name="SD_EN" class="Default">
+      <node ref="J4" pin="20" pinfunction="IO14" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="ON" pintype="passive"/>
+    </net>
+    <net code="50" name="SD_MISO" class="Default">
+      <node ref="J4" pin="19" pinfunction="IO13" pintype="passive"/>
+      <node ref="J6" pin="7" pinfunction="DAT0_MISO" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+    </net>
+    <net code="51" name="SD_MOSI" class="Default">
+      <node ref="J4" pin="17" pinfunction="IO11" pintype="passive"/>
+      <node ref="R23" pin="1" pintype="passive"/>
+    </net>
+    <net code="52" name="SD_MOSI_CARD" class="Default">
+      <node ref="J6" pin="3" pinfunction="CMD_MOSI" pintype="passive"/>
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="R23" pin="2" pintype="passive"/>
+    </net>
+    <net code="53" name="SD_SCK" class="Default">
+      <node ref="J4" pin="18" pinfunction="IO12" pintype="passive"/>
+      <node ref="R22" pin="1" pintype="passive"/>
+    </net>
+    <net code="54" name="SD_SCK_CARD" class="Default">
+      <node ref="J6" pin="5" pinfunction="CLK" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+    </net>
+    <net code="55" name="SW_L1" class="Default">
+      <node ref="L1" pin="1" pintype="passive"/>
+      <node ref="U2" pin="9" pinfunction="L1" pintype="passive"/>
+    </net>
+    <net code="56" name="SW_L2" class="Default">
+      <node ref="L1" pin="2" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="L2" pintype="passive"/>
+    </net>
+    <net code="57" name="SYS_EN" class="Default">
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="COMMON" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="EN" pintype="passive"/>
+    </net>
+    <net code="58" name="TEMP_COLD" class="Default">
+      <node ref="R37" pin="2" pintype="passive"/>
+      <node ref="R38" pin="1" pintype="passive"/>
+      <node ref="U8" pin="5" pinfunction="INB+" pintype="input"/>
+    </net>
+    <net code="59" name="TEMP_HOT" class="Default">
+      <node ref="R35" pin="2" pintype="passive"/>
+      <node ref="R36" pin="1" pintype="passive"/>
+      <node ref="U8" pin="2" pinfunction="INA-" pintype="input"/>
+    </net>
+    <net code="60" name="TMR" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="TMR" pintype="passive"/>
+    </net>
+    <net code="61" name="TS_FIXED" class="Default">
+      <node ref="R32" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="TS" pintype="passive"/>
+    </net>
+    <net code="62" name="USB_5V" class="Power">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="A4" pinfunction="VBUS" pintype="passive"/>
+      <node ref="J1" pin="A9" pinfunction="A9" pintype="passive"/>
+      <node ref="J1" pin="B4" pinfunction="B4" pintype="passive"/>
+      <node ref="J1" pin="B9" pinfunction="B9" pintype="passive"/>
+    </net>
+    <net code="63" name="USB_500_SEL" class="Default">
+      <node ref="JP1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="EN1" pintype="passive"/>
+    </net>
+    <net code="64" name="USB_FUSED" class="Power">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="D1" pin="1" pintype="passive"/>
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="NTC_WIRE_1" pintype="passive"/>
+      <node ref="J9" pin="1" pinfunction="NTC_WIRE_1" pintype="passive"/>
+      <node ref="JP1" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R35" pin="1" pintype="passive"/>
+      <node ref="R37" pin="1" pintype="passive"/>
+      <node ref="R41" pin="1" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="IN" pintype="power_in"/>
+      <node ref="U8" pin="8" pinfunction="VDD" pintype="power_in"/>
+    </net>
+    <net code="65" name="USER_IO1" class="Default">
+      <node ref="J5" pin="4" pinfunction="IO1" pintype="passive"/>
+      <node ref="J8" pin="5" pinfunction="IO1" pintype="passive"/>
+    </net>
+    <net code="66" name="USER_IO2" class="Default">
+      <node ref="J5" pin="5" pinfunction="IO2" pintype="passive"/>
+      <node ref="J8" pin="6" pinfunction="IO2" pintype="passive"/>
+    </net>
+    <net code="67" name="USER_IO39" class="Default">
+      <node ref="J5" pin="9" pinfunction="IO39" pintype="passive"/>
+      <node ref="J8" pin="7" pinfunction="IO39" pintype="passive"/>
+    </net>
+    <net code="68" name="USER_IO40" class="Default">
+      <node ref="J5" pin="8" pinfunction="IO40" pintype="passive"/>
+      <node ref="J8" pin="8" pinfunction="IO40" pintype="passive"/>
+    </net>
+    <net code="69" name="USER_IO41" class="Default">
+      <node ref="J5" pin="7" pinfunction="IO41" pintype="passive"/>
+      <node ref="J8" pin="9" pinfunction="IO41" pintype="passive"/>
+    </net>
+    <net code="70" name="USER_IO42" class="Default">
+      <node ref="J5" pin="6" pinfunction="IO42" pintype="passive"/>
+      <node ref="J8" pin="10" pinfunction="IO42" pintype="passive"/>
+    </net>
+    <net code="71" name="USER_IO47" class="Default">
+      <node ref="J5" pin="17" pinfunction="IO47" pintype="passive"/>
+      <node ref="J8" pin="11" pinfunction="IO47" pintype="passive"/>
+    </net>
+    <net code="72" name="VBAT" class="Power">
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="F2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="BAT" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="BAT" pintype="passive"/>
+      <node ref="U6" pin="2" pinfunction="CELL" pintype="passive"/>
+      <node ref="U6" pin="3" pinfunction="VDD" pintype="power_in"/>
+    </net>
+    <net code="73" name="VSYS" class="Power">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="ON" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="OUT" pintype="power_out"/>
+      <node ref="U1" pin="11" pinfunction="OUT" pintype="passive"/>
+      <node ref="U2" pin="10" pinfunction="VIN" pintype="power_in"/>
+    </net>
+    <net code="74" name="WLAN_LED_A" class="Default">
+      <node ref="D6" pin="2" pintype="passive"/>
+      <node ref="R42" pin="2" pintype="passive"/>
+    </net>
+    <net code="75" name="unconnected-(J1-PadA6)" class="Default">
+      <node ref="J1" pin="A6" pinfunction="A6" pintype="passive+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(J1-PadA7)" class="Default">
+      <node ref="J1" pin="A7" pinfunction="A7" pintype="passive+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(J1-PadA8)" class="Default">
+      <node ref="J1" pin="A8" pinfunction="A8" pintype="passive+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(J1-PadB6)" class="Default">
+      <node ref="J1" pin="B6" pinfunction="B6" pintype="passive+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(J1-PadB7)" class="Default">
+      <node ref="J1" pin="B7" pinfunction="B7" pintype="passive+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(J1-PadB8)" class="Default">
+      <node ref="J1" pin="B8" pinfunction="B8" pintype="passive+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(J4-3V3-Pad1)" class="Default">
+      <node ref="J4" pin="1" pinfunction="3V3" pintype="passive+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(J4-3V3-Pad2)" class="Default">
+      <node ref="J4" pin="2" pinfunction="3V3" pintype="passive+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(J4-EN-Pad3)" class="Default">
+      <node ref="J4" pin="3" pinfunction="EN" pintype="passive+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(J4-IO3_STRAP-Pad13)" class="Default">
+      <node ref="J4" pin="13" pinfunction="IO3_STRAP" pintype="passive+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(J4-IO46_STRAP-Pad14)" class="Default">
+      <node ref="J4" pin="14" pinfunction="IO46_STRAP" pintype="passive+no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(J5-IO0_BOOT-Pad14)" class="Default">
+      <node ref="J5" pin="14" pinfunction="IO0_BOOT" pintype="passive+no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(J5-IO19_USB_DM-Pad20)" class="Default">
+      <node ref="J5" pin="20" pinfunction="IO19_USB_DM" pintype="passive+no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(J5-IO20_USB_DP-Pad19)" class="Default">
+      <node ref="J5" pin="19" pinfunction="IO20_USB_DP" pintype="passive+no_connect"/>
+    </net>
+    <net code="89" name="unconnected-(J5-IO35_PSRAM-Pad13)" class="Default">
+      <node ref="J5" pin="13" pinfunction="IO35_PSRAM" pintype="passive+no_connect"/>
+    </net>
+    <net code="90" name="unconnected-(J5-IO36_PSRAM-Pad12)" class="Default">
+      <node ref="J5" pin="12" pinfunction="IO36_PSRAM" pintype="passive+no_connect"/>
+    </net>
+    <net code="91" name="unconnected-(J5-IO37_PSRAM-Pad11)" class="Default">
+      <node ref="J5" pin="11" pinfunction="IO37_PSRAM" pintype="passive+no_connect"/>
+    </net>
+    <net code="92" name="unconnected-(J5-IO38_LED-Pad10)" class="Default">
+      <node ref="J5" pin="10" pinfunction="IO38_LED" pintype="passive+no_connect"/>
+    </net>
+    <net code="93" name="unconnected-(J5-IO45_STRAP-Pad15)" class="Default">
+      <node ref="J5" pin="15" pinfunction="IO45_STRAP" pintype="passive+no_connect"/>
+    </net>
+    <net code="94" name="unconnected-(J5-IO48_LED-Pad16)" class="Default">
+      <node ref="J5" pin="16" pinfunction="IO48_LED" pintype="passive+no_connect"/>
+    </net>
+    <net code="95" name="unconnected-(J5-RX44-Pad3)" class="Default">
+      <node ref="J5" pin="3" pinfunction="RX44" pintype="passive+no_connect"/>
+    </net>
+    <net code="96" name="unconnected-(J5-TX43-Pad2)" class="Default">
+      <node ref="J5" pin="2" pinfunction="TX43" pintype="passive+no_connect"/>
+    </net>
+    <net code="97" name="unconnected-(J6-DETECT_A_NC-Pad9)" class="Default">
+      <node ref="J6" pin="9" pinfunction="DETECT_A_NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="98" name="unconnected-(J6-DETECT_B_NC-Pad10)" class="Default">
+      <node ref="J6" pin="10" pinfunction="DETECT_B_NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="99" name="unconnected-(SW1-NC_SECOND_POLE-Pad4)" class="Default">
+      <node ref="SW1" pin="4" pinfunction="NC_SECOND_POLE" pintype="passive+no_connect"/>
+    </net>
+    <net code="100" name="unconnected-(SW1-NC_SECOND_POLE-Pad5)" class="Default">
+      <node ref="SW1" pin="5" pinfunction="NC_SECOND_POLE" pintype="passive+no_connect"/>
+    </net>
+    <net code="101" name="unconnected-(SW1-NC_SECOND_POLE-Pad6)" class="Default">
+      <node ref="SW1" pin="6" pinfunction="NC_SECOND_POLE" pintype="passive+no_connect"/>
+    </net>
+    <net code="102" name="unconnected-(U1-ITERM-Pad15)" class="Default">
+      <node ref="U1" pin="15" pinfunction="ITERM" pintype="passive+no_connect"/>
+    </net>
+    <net code="103" name="unconnected-(U2-PG-Pad5)" class="Default">
+      <node ref="U2" pin="5" pinfunction="PG" pintype="passive+no_connect"/>
+    </net>
+    <net code="104" name="unconnected-(U3-NC-Pad4)" class="Default">
+      <node ref="U3" pin="4" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="105" name="unconnected-(U4-NC-Pad4)" class="Default">
+      <node ref="U4" pin="4" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="106" name="unconnected-(U5-CLKOUT-Pad1)" class="Default">
+      <node ref="U5" pin="1" pinfunction="CLKOUT" pintype="passive+no_connect"/>
+    </net>
+    <net code="107" name="unconnected-(U7-NC-Pad4)" class="Default">
+      <node ref="U7" pin="4" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

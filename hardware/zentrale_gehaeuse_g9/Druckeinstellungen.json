@@ -1,0 +1,14 @@
+{
+  "revision": "G9",
+  "material": "PETG",
+  "nozzle_mm": 0.4,
+  "layer_height_mm": 0.2,
+  "walls": 3,
+  "top_bottom_layers": 5,
+  "infill_percent": 20,
+  "supports": false,
+  "raft": false,
+  "orientation": "STL files already oriented with minimum Z=0; base bottom and lid exterior on bed",
+  "short_bridges_mm": {"LED_windows": 3.6, "engraved_text_max_approx": 3.2},
+  "printed_or_slicer_tested": false
+}

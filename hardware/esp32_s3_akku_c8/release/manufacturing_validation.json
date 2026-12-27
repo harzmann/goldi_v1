@@ -1,0 +1,8 @@
+{
+  "SMD_pad_bounding_boxes_intersected_by_via_drills": 0,
+  "all_components_on_top": true,
+  "copper_layers": 2,
+  "filled_or_capped_vias_required": false,
+  "routing_option": "--router.autorouter.via_touching_pad=false",
+  "physical_validation": false
+}

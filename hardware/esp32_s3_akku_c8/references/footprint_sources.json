@@ -1,0 +1,165 @@
+{
+  "R0603": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Resistor_SMD.pretty/R_0603_1608Metric.kicad_mod",
+    "original_name": "R_0603_1608Metric",
+    "downloaded": true
+  },
+  "C0603": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod",
+    "original_name": "C_0603_1608Metric",
+    "downloaded": true
+  },
+  "C0805": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Capacitor_SMD.pretty/C_0805_2012Metric.kicad_mod",
+    "original_name": "C_0805_2012Metric",
+    "downloaded": true
+  },
+  "C1210": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Capacitor_SMD.pretty/C_1210_3225Metric.kicad_mod",
+    "original_name": "C_1210_3225Metric",
+    "downloaded": true
+  },
+  "SOT23_5": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Package_TO_SOT_SMD.pretty/SOT-23-5.kicad_mod",
+    "original_name": "SOT-23-5",
+    "downloaded": true
+  },
+  "SOT23_6": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Package_TO_SOT_SMD.pretty/SOT-23-6.kicad_mod",
+    "original_name": "SOT-23-6",
+    "downloaded": true
+  },
+  "SC70_6": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Package_TO_SOT_SMD.pretty/SOT-363_SC-70-6.kicad_mod",
+    "original_name": "SOT-363_SC-70-6",
+    "downloaded": true
+  },
+  "QFN16": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Package_DFN_QFN.pretty/QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm.kicad_mod",
+    "downloaded": true
+  },
+  "MAX17048": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Package_DFN_QFN.pretty/TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm.kicad_mod",
+    "downloaded": true
+  },
+  "USB": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_USB.pretty/USB_C_Receptacle_GCT_USB4085.kicad_mod",
+    "downloaded": true
+  },
+  "JST_PH2": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_JST.pretty/JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical.kicad_mod",
+    "original_name": "JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical",
+    "downloaded": true
+  },
+  "JST_SH2": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_JST.pretty/JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal.kicad_mod",
+    "original_name": "JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal",
+    "downloaded": true
+  },
+  "JUMPER2": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PinHeader_2.54mm.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
+    "original_name": "PinHeader_1x02_P2.54mm_Vertical",
+    "downloaded": true
+  },
+  "JUMPER6": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PinHeader_2.54mm.pretty/PinHeader_2x03_P2.54mm_Vertical.kicad_mod",
+    "original_name": "PinHeader_2x03_P2.54mm_Vertical",
+    "downloaded": true
+  },
+  "SOCKET22": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PinSocket_2.54mm.pretty/PinSocket_1x22_P2.54mm_Vertical.kicad_mod",
+    "original_name": "PinSocket_1x22_P2.54mm_Vertical",
+    "downloaded": true
+  },
+  "L1": {
+    "manufacturer_drawing": "references/DFE201612E-R47M.pdf",
+    "source": "https://downloads.codico.com/misc/Newsletter_Passive/2016/Inductors/Murata_DFE_Serie/dfe201612e.pdf",
+    "recommended_land_mm": {
+      "overall": 2.0,
+      "gap": 0.9,
+      "height": 1.6,
+      "pad_width": 0.55,
+      "pad_centres": 1.45
+    },
+    "TI_recommendation": "TPS63802 datasheet Table10-2"
+  },
+  "SLIDE": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Button_Switch_SMD.pretty/SW_SPDT_CK-JS102011SAQN.kicad_mod",
+    "downloaded": true
+  },
+  "D1": {
+    "source": "custom_footprints.py; Nexperia PESD5V0S1UL SOD882 land pattern",
+    "url": "https://assets.nexperia.com/documents/data-sheet/PESD5V0S1UL.pdf",
+    "pin1": "K",
+    "pin2": "A"
+  },
+  "FUSE": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Fuse.pretty/Fuse_1206_3216Metric.kicad_mod",
+    "original_name": "Fuse_1206_3216Metric",
+    "downloaded": true
+  },
+  "SD": {
+    "source": "B5 release/ESP32_CARRIER_C.pretty/J7.kicad_mod",
+    "actual_part": "DM3AT-SF-PEJM5",
+    "manufacturer_catalog": "https://www.etei.com/files/uploads/product/pdf/2025/09/21/45eff5b9-99f2-47c9-8e05-c5fd6d9e36d1.pdf",
+    "board_rule_areas": "Four contact-projection regions represented by five F.Cu rule areas; mandatory ground land exempt."
+  },
+  "OLED": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PinSocket_2.54mm.pretty/PinSocket_1x04_P2.54mm_Vertical.kicad_mod",
+    "part_spec": "standard female socket 1x4 2.54mm, H8.5mm, 0.64mm square pins",
+    "reason": "no card reader below display; high Samtec socket no longer necessary"
+  },
+  "BUTTON": {
+    "source": "B5 release/ESP32_CARRIER_C.pretty/SW1.kicad_mod",
+    "actual_part": "TS-1088-AR02016"
+  },
+  "CR1220": {
+    "source": "B5 release/ESP32_CARRIER_C.pretty/BT1.kicad_mod",
+    "actual_part": "BS-12-B3AA008"
+  },
+  "RTC": {
+    "source": "custom_footprints.py; Micro Crystal RV-3028-C7 application manual",
+    "url": "https://www.microcrystal.com/fileadmin/Media/Products/RTC/App.Manual/RV-3028-C7_App-Manual.pdf"
+  },
+  "TPS63802": {
+    "source": "custom_footprints.py; TI DLA0010A drawing",
+    "url": "https://www.ti.com/lit/ds/symlink/tps63802.pdf"
+  },
+  "SOIC8": {
+    "source": "KiCad Package_SO.pretty/SOIC-8_3.9x4.9mm_P1.27mm",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Package_SO.pretty/SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod"
+  },
+  "HEADER12": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Connector_PinHeader_2.54mm.pretty/PinHeader_1x12_P2.54mm_Vertical.kicad_mod",
+    "downloaded": true
+  },
+  "LED0603": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/LED_SMD.pretty/LED_0603_1608Metric.kicad_mod",
+    "downloaded": true
+  },
+  "HOLDER18650": {
+    "url": "https://www.batteryholders.com/uploads/parts/BH-18650-PC-E/datasheets/BH-18650-PC-E.pdf",
+    "drawing_local": "references/BH-18650-PC-E.pdf",
+    "dimensions_mm": {
+      "body": [
+        82.71,
+        20.92,
+        21.29
+      ],
+      "terminal_pitch": 72.52,
+      "mount_pitch": 55.63,
+      "recommended_terminal_hole": 1.57,
+      "implemented_terminal_hole": 1.7,
+      "mount_holes": 3.2
+    },
+    "physical_mating_checked": false
+  },
+  "VSSOP8": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/Package_SO.pretty/VSSOP-8_3.0x3.0mm_P0.65mm.kicad_mod",
+    "manufacturer": "TI PCA9536 DGK package"
+  },
+  "LED0805": {
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/LED_SMD.pretty/LED_0805_2012Metric.kicad_mod",
+    "part": "KT-0805G C2297 Basic"
+  }
+}

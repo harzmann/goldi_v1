@@ -1,0 +1,29 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>goldi_v1 · installation</title><style>body{font:17px/1.7 system-ui;max-width:1000px;margin:40px auto;padding:0 20px;background:#fff9ed;color:#29241c}a{color:#694000}pre{padding:1rem;background:#f1e7d3;overflow:auto}code{overflow-wrap:anywhere}table{border-collapse:collapse;display:block;overflow:auto}td,th{padding:8px;border:1px solid #aa9268}img{max-width:100%}</style><p><a href="./">Projektunterlagen</a> · <a href="https://github.com/harzmann/goldi_v1">Quellen (privat)</a></p><h1>Installation und Docker</h1>
+<p>Voraussetzungen: Git, Node.js mit npm, Python 3 für die Umgebungsdatei und Docker mit Compose. Befehle im Repositoryverzeichnis ausführen. Für lokale API-Entwicklung Python 3.13 passend zum vorhandenen Containerbasisimage verwenden; Abhängigkeiten stehen in <code>backend/requirements.lock.txt</code>.</p>
+<h2>Eigene lokale Installation</h2>
+<pre><code class="language-powershell">git clone https://github.com/harzmann/goldi_v1.git
+cd goldi_v1
+cd frontend
+npm ci
+npm run build
+cd ..
+python deploy/init_local.py
+docker compose --env-file .env -f deploy/compose.yaml up -d --build
+</code></pre>
+<p>Das private Repository erfordert eine GitHub-Zugriffsberechtigung. <code>init_local.py</code> erstellt einmalig <code>.env</code> mit zufälligem Datenbankpasswort und Fernet-Schlüssel; vorhandene Dateien werden nicht überschrieben. Datei nicht committen. Docker enthält Backend und fertiges Portal. PostgreSQL hat keinen veröffentlichten Port; das Portal bindet ausschließlich <code>127.0.0.1:8097</code>.</p>
+<p>Ersten Administrator ohne Pilotfahrzeuge anlegen:</p>
+<pre><code class="language-powershell">docker compose --env-file .env -f deploy/compose.yaml exec api python /app/bootstrap_admin.py --email dein-konto@example.org
+docker compose --env-file .env -f deploy/compose.yaml exec api cat /data/initial-access.json
+</code></pre>
+<p>Den letzten Befehl nur privat ausführen: Ausgabe enthält das Einmalpasswort. Unter <code>http://127.0.0.1:8097</code> anmelden, Passwort wechseln und TOTP einrichten. Danach Kunde, Fahrzeug und Geräte bewusst anlegen. Nicht <code>goldi.cli bootstrap</code> verwenden: dieser ältere Pilotbefehl legt feste Demonstrationsstammdaten an.</p>
+<p>Health: <code>http://127.0.0.1:8097/api/health</code>. Projektunterlagen: <code>http://127.0.0.1:8097/project/</code>.</p>
+<h2>HTTPS-Betrieb</h2>
+<p>In <code>.env</code> <code>GOLDI_ENV=production</code> und <code>GOLDI_PUBLIC_URL=https://dein-host.example</code> setzen. TLS-Reverse-Proxy vor den Loopback-Port schalten; Beispiele liegen in <code>deploy/goldi-https.conf</code>. Eigene Domain und Zertifikate einsetzen. Nach Konfigurationsänderungen <code>docker compose --env-file .env -f deploy/compose.yaml up -d</code> ausführen. Keine Entwicklungs-HTTP-Konfiguration öffentlich exponieren.</p>
+<p><code>GPS_SERVER_KEY</code> ist optional; ohne gültigen Anbieterzugang keine GPS-Server-Daten. Geräte für direkten Transport getrennt provisionieren. OTA benötigt den passenden öffentlichen Vertrauensanker und separat verwahrte private Signaturschlüssel. Die mitgelieferten öffentlichen Schlüssel gehören zum übernommenen Pilotstand und müssen bei einer unabhängigen eigenen Installation durch eigene Vertrauensanker ersetzt werden.</p>
+<h2>Dokumentation neu erzeugen</h2>
+<p>Nach Änderungen an Projekttexten <code>python -m pip install -r tools/requirements-docs.txt</code> und <code>python tools/build_project_docs.py</code> ausführen, anschließend den Portalbuild erneuern. Der Gerätebuild übernimmt keine öffentlichen Projektdateien.</p>
+<h2>Betrieb und Aktualisierung</h2>
+<p>Datenbank und <code>/data</code> liegen in benannten Docker-Volumes. <code>.env</code> mit dem Verschlüsselungsschlüssel zusammen mit Datenbank und Gerätedaten sichern. <code>docker compose ... down</code> erhält Volumes; <code>down -v</code> würde sie löschen. Vor Updates PostgreSQL-Dump und Wiederherstellbarkeit prüfen. Anschließend Portal neu bauen und <code>up -d --build</code> ausführen. Additive Datenbankinitialisierung erfolgt beim API-Start. Bei Fehlern vor Schreibbetrieb zum gesicherten Stand zurückkehren.</p>
+<p>Aufbewahrung und GPS-Cache benötigen geplante Aufrufe von <code>python -m goldi.cli housekeeping</code> (täglich) und <code>python -m goldi.cli sync-cache</code> (viertelstündlich). Die vorhandenen systemd-Dateien sind Vorlagen für den bisherigen Host und müssen bei einer eigenen Compose-Installation angepasst werden.</p>
+<h2>Bestehendes goldi-Portal</h2>
+<p>Die bisherige Installation unter <code>https://goldi.fleeton.info</code> wird mit ihrem bestehenden Geheimnisverzeichnis, Datenbankzugang und Port aktualisiert. Sie wird nicht durch die lokale Compose-Installation ersetzt. <code>deploy/deploy_current.py</code> überträgt das geprüfte Image per SSH, sichert die Datenbank, übernimmt die Containerkonfiguration und prüft ausgelieferte Dateien. Für SSH werden <code>GOLDI_SSH_CONFIG</code> und optional <code>GOLDI_SSH_HOST</code> verwendet. Bestehende Konten und 2FA bleiben erhalten; es wird kein Geräteupdate angelegt.</p></html>

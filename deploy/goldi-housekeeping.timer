@@ -1,0 +1,7 @@
+[Unit]
+Description=goldi daily cleanup at midnight UTC
+[Timer]
+OnCalendar=*-*-* 00:00:00 UTC
+Persistent=true
+[Install]
+WantedBy=timers.target

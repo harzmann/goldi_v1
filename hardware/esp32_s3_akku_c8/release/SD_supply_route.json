@@ -1,0 +1,21 @@
+{
+  "width_mm": 0.5,
+  "clearance_search_mm": 0.16,
+  "grid_mm": 0.1,
+  "length_cost_mm": 55.11025971044432,
+  "vias": [
+    [
+      52.6,
+      15.9
+    ],
+    [
+      57.7,
+      40.6
+    ]
+  ],
+  "source_pad": "J6.4",
+  "target": "existing SD_3V3 via",
+  "physical_tested": false,
+  "authoritative_check": "KiCad DRC",
+  "reused_existing_target_via": true
+}

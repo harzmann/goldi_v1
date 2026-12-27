@@ -1,0 +1,2 @@
+# Preserve exact source/CAD/HTML bytes used by release manifests.
+* -text

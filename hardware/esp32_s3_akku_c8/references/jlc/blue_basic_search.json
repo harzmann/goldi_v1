@@ -1,0 +1,804 @@
+{
+  "checked_UTC": "2026-12-25T02:03:51.545152+00:00",
+  "query": {
+    "keyword": "0805",
+    "currentPage": 1,
+    "pageSize": 100,
+    "componentLibraryType": "base"
+  },
+  "total": 88,
+  "parts": [
+    {
+      "componentCode": "C1015",
+      "componentModelEn": "GZ2012D101TF",
+      "componentSpecificationEn": "0805",
+      "describe": "1 100\u03a9@100MHz 150m\u03a9 800mA \u00b125% 0805 Ferrite Beads ROHS",
+      "stockCount": 2221621,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C1017",
+      "componentModelEn": "GZ2012D601TF",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+125\u2103 1 300m\u03a9 500mA 600\u03a9@100MHz \u00b125% 0805 Ferrite Beads ROHS",
+      "stockCount": 385054,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C1046",
+      "componentModelEn": "SDFL2012S100KTF",
+      "componentSpecificationEn": "0805",
+      "describe": "1.15\u03a9 10uH 15mA 24MHz 50@2MHz Multilayer inductor \u00b110% 0805 Inductors (SMD) ROHS",
+      "stockCount": 196747,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C1710",
+      "componentModelEn": "CL21B103KBANNNC",
+      "componentSpecificationEn": "0805",
+      "describe": "10nF 50V X7R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 2205470,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C1729",
+      "componentModelEn": "CL21B223KBANNNC",
+      "componentSpecificationEn": "0805",
+      "describe": "22nF 50V X7R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 294260,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C1739",
+      "componentModelEn": "0805B333K500NT",
+      "componentSpecificationEn": "0805",
+      "describe": "33nF 50V X7R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 135268,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C1743",
+      "componentModelEn": "0805B471K500NT",
+      "componentSpecificationEn": "0805",
+      "describe": "470pF 50V X7R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 364374,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C1744",
+      "componentModelEn": "0805B472K500NT",
+      "componentSpecificationEn": "0805",
+      "describe": "4.7nF 50V X7R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 348816,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C1779",
+      "componentModelEn": "CL21A475KAQNNNE",
+      "componentSpecificationEn": "0805",
+      "describe": "25V 4.7uF X5R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 1472558,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C1790",
+      "componentModelEn": "CL21C101JBANNNC",
+      "componentSpecificationEn": "0805",
+      "describe": "100pF 50V C0G \u00b15% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 719393,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C1798",
+      "componentModelEn": "CL21C200JBANNNC",
+      "componentSpecificationEn": "0805",
+      "describe": "20pF 50V C0G \u00b15% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 258805,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C1804",
+      "componentModelEn": "CL21C220JBANNNC",
+      "componentSpecificationEn": "0805",
+      "describe": "22pF 50V C0G \u00b15% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 515666,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C2296",
+      "componentModelEn": "KT-0805Y",
+      "componentSpecificationEn": "0805",
+      "describe": "-40\u2103~+85\u2103 1.8V~2.4V 120\u00b0 175mcd 40mW 584nm~594nm 596nm Discrete Diode Water Clear Yellow 0805 LED Indication - Discrete ROHS",
+      "stockCount": 721930,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C2297",
+      "componentModelEn": "KT-0805G",
+      "componentSpecificationEn": "0805",
+      "describe": "-40\u2103~+85\u2103 100mW 120\u00b0 2.6V~3.1V 430mcd 513nm~528nm 525nm 5mA Discrete Diode Emerald Green Water Clear 0805 LED Indication - Discrete ROHS",
+      "stockCount": 3124702,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C4310",
+      "componentModelEn": "0805W8F1501T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 1.5k\u03a9 125mW 150V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 1000177,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C4328",
+      "componentModelEn": "0805W8F2002T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 20k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 2076541,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C4382",
+      "componentModelEn": "0805W8F5601T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 5.6k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 300809,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C5378",
+      "componentModelEn": "CL21B224KBFNNNE",
+      "componentSpecificationEn": "0805",
+      "describe": "220nF 50V X7R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 588764,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C13967",
+      "componentModelEn": "CL21B474KBFNNNE",
+      "componentSpecificationEn": "0805",
+      "describe": "470nF 50V X7R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 515049,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C14857",
+      "componentModelEn": "CL21C470JBANNNC",
+      "componentSpecificationEn": "0805",
+      "describe": "47pF 50V C0G \u00b15% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 160963,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C15850",
+      "componentModelEn": "CL21A106KAYNNNE",
+      "componentSpecificationEn": "0805",
+      "describe": "10uF 25V X5R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 9011430,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C16780",
+      "componentModelEn": "CL21A476MQYNNNE",
+      "componentSpecificationEn": "0805",
+      "describe": "47uF 6.3V X5R \u00b120% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 998843,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17379",
+      "componentModelEn": "0805W8F1201T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 1.2k\u03a9 125mW 150V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 1091770,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17408",
+      "componentModelEn": "0805W8F1000T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 100\u03a9 125mW 150V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 4289961,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17414",
+      "componentModelEn": "0805W8F1002T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 10k\u03a9 125mW 150V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 35325203,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17415",
+      "componentModelEn": "0805W8F100JT5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 10\u03a9 125mW 150V Thick Film Resistor \u00b11% \u00b1200ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 3011257,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17437",
+      "componentModelEn": "0805W8F1200T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 120\u03a9 125mW 150V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 1149667,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17444",
+      "componentModelEn": "0805W8F1202T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 12k\u03a9 150V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 539499,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17470",
+      "componentModelEn": "0805W8F1503T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 150k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 572264,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17471",
+      "componentModelEn": "0805W8F1500T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 150\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 627217,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17475",
+      "componentModelEn": "0805W8F1502T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 15k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 700537,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17477",
+      "componentModelEn": "0805W8F0000T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 0\u03a9 125mW 150V Thick Film Resistor \u00b11% \u00b1800ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 4631789,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17513",
+      "componentModelEn": "0805W8F1001T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 1k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 31970053,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17514",
+      "componentModelEn": "0805W8F1004T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 1M\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 1688735,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17520",
+      "componentModelEn": "0805W8F2201T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 2.2k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 2138026,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17521",
+      "componentModelEn": "0805W8F220KT5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 2.2\u03a9 Thick Film Resistor \u00b11% \u00b1200ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 375985,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17526",
+      "componentModelEn": "0805W8F2401T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 2.4k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 338584,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17530",
+      "componentModelEn": "0805W8F2701T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 2.7k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 1414713,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17539",
+      "componentModelEn": "0805W8F2003T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 200k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 440745,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17540",
+      "componentModelEn": "0805W8F2000T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 200\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 875943,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17544",
+      "componentModelEn": "0805W8F200JT5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 20\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 1097180,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17556",
+      "componentModelEn": "0805W8F2203T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 220k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 320952,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17557",
+      "componentModelEn": "0805W8F2200T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 220\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 815239,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17560",
+      "componentModelEn": "0805W8F2202T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 22k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 831890,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17561",
+      "componentModelEn": "0805W8F220JT5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 22\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 872751,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17575",
+      "componentModelEn": "0805W8F2402T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 24k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 219167,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17593",
+      "componentModelEn": "0805W8F2702T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 27k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 280335,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17604",
+      "componentModelEn": "0805W8F2001T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 2k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 3525698,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17614",
+      "componentModelEn": "0805W8F3901T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 3.9k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 251371,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17617",
+      "componentModelEn": "0805W8F3000T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 300\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 444498,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17621",
+      "componentModelEn": "0805W8F3002T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 30k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 364121,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17630",
+      "componentModelEn": "0805W8F3300T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 330\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 1529875,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17633",
+      "componentModelEn": "0805W8F3302T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 33k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 508443,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17634",
+      "componentModelEn": "0805W8F330JT5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 33\u03a9 Thick Film Resistor \u00b11% \u00b1200ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 750927,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17655",
+      "componentModelEn": "0805W8F3900T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 390\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 776840,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17661",
+      "componentModelEn": "0805W8F3001T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 3k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 1197592,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17673",
+      "componentModelEn": "0805W8F4701T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 4.7k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 4807619,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17675",
+      "componentModelEn": "0805W8F470KT5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 4.7\u03a9 Thick Film Resistor \u00b11% \u00b1200ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 248328,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17709",
+      "componentModelEn": "0805W8F4703T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 470k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 347769,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17710",
+      "componentModelEn": "0805W8F4700T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 470\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 1786211,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17713",
+      "componentModelEn": "0805W8F4702T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 47k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 1200702,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17714",
+      "componentModelEn": "0805W8F470JT5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 47\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 897867,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17720",
+      "componentModelEn": "0805W8F499JT5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 49.9\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 362806,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17724",
+      "componentModelEn": "0805W8F510KT5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 5.1\u03a9 Thick Film Resistor \u00b11% \u00b1200ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 352516,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17734",
+      "componentModelEn": "0805W8F5100T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 510\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 1129732,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17737",
+      "componentModelEn": "0805W8F5102T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 51k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 520374,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17738",
+      "componentModelEn": "0805W8F510JT5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 51\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 879565,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17772",
+      "componentModelEn": "0805W8F6801T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 6.8k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 527494,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17798",
+      "componentModelEn": "0805W8F6800T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 680\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 787731,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17801",
+      "componentModelEn": "0805W8F6802T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 68k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 257005,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C17828",
+      "componentModelEn": "0805W8F8201T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 8.2k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 379810,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C25271",
+      "componentModelEn": "0805W8F100KT5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 1\u03a9 Thick Film Resistor \u00b11% \u00b1200ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 220087,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C26010",
+      "componentModelEn": "0805W8F3301T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 3.3k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 1153769,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C27834",
+      "componentModelEn": "0805W8F5101T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 5.1k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 3408970,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C28233",
+      "componentModelEn": "CL21B104KCFNNNE",
+      "componentSpecificationEn": "0805",
+      "describe": "100V 100nF X7R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 2784306,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C28260",
+      "componentModelEn": "CL21C222JBFNNNE",
+      "componentSpecificationEn": "0805",
+      "describe": "2.2nF 50V C0G \u00b15% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 92059,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C28323",
+      "componentModelEn": "CL21B105KBFNNNE",
+      "componentSpecificationEn": "0805",
+      "describe": "1uF 50V X7R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 4290732,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C28636",
+      "componentModelEn": "0805W8F5600T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 125mW 150V 560\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 439144,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C34499",
+      "componentModelEn": "KT-0805W",
+      "componentSpecificationEn": "0805",
+      "describe": "-30\u2103~+85\u2103 120\u00b0 13172K~100000K 2.6V~3.2V 25mA 350mcd 80mW Discrete Diode Top-mount White Yellow Lens 0805 LED Indication - Discrete ROHS",
+      "stockCount": 432768,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C45783",
+      "componentModelEn": "CL21A226MAQNNNE",
+      "componentSpecificationEn": "0805",
+      "describe": "22uF 25V X5R \u00b120% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 3967214,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C46653",
+      "componentModelEn": "CL21B102KBCNNNC",
+      "componentSpecificationEn": "0805",
+      "describe": "1nF 50V X7R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 1160701,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C49678",
+      "componentModelEn": "CC0805KRX7R9BB104",
+      "componentSpecificationEn": "0805",
+      "describe": "100nF 50V X7R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 12951137,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C53134",
+      "componentModelEn": "CL21B473KBCNNNC",
+      "componentSpecificationEn": "0805",
+      "describe": "47nF 50V X7R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 106069,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C84256",
+      "componentModelEn": "NCD0805R1",
+      "componentSpecificationEn": "0805",
+      "describe": "-30\u2103~+85\u2103 1.6V~2.6V 130\u00b0 195mcd 25mA 615nm~630nm 630nm 65mW Discrete Diode Red 0805 LED Indication - Discrete ROHS",
+      "stockCount": 4026689,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C107145",
+      "componentModelEn": "CC0805KRX7R9BB221",
+      "componentSpecificationEn": "0805",
+      "describe": "220pF 50V X7R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 809913,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C149504",
+      "componentModelEn": "0805W8F1003T5E",
+      "componentSpecificationEn": "0805",
+      "describe": "-55\u2103~+155\u2103 100k\u03a9 125mW 150V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0805 Chip Resistor - Surface Mount ROHS",
+      "stockCount": 3455584,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C377773",
+      "componentModelEn": "CL21A225KBQNNNE",
+      "componentSpecificationEn": "0805",
+      "describe": "2.2uF 50V X5R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 924953,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    },
+    {
+      "componentCode": "C440198",
+      "componentModelEn": "GRM21BR61H106KE43L",
+      "componentSpecificationEn": "0805",
+      "describe": "10uF 50V X5R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stockCount": 1594284,
+      "componentLibraryType": "base",
+      "preferredComponentFlag": false
+    }
+  ]
+}

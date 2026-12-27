@@ -1,0 +1,1 @@
+97d625d617499d596431e4eb0be52a0d107a49b843d4473d54bd39f26a40d6cb  ESP32_S3_Akku_Traeger_C8_Prototyp.zip

@@ -1,0 +1,8 @@
+[Unit]
+Description=goldi retention cleanup followed by current database backup
+After=docker.service
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/goldi/deploy/maintenance.py housekeeping
+TimeoutStartSec=1800
+UMask=0077

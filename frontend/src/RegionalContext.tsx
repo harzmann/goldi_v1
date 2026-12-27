@@ -1,0 +1,9 @@
+import React,{createContext,useContext} from 'react';
+import {DEFAULT_REGIONAL,type Regional,COUNTRIES,formatDateTime} from './regional';
+export const RegionalContext=createContext<Regional>(DEFAULT_REGIONAL);
+export const useRegional=()=>useContext(RegionalContext);
+export function RegionalFields({value,onChange}:{value:Regional;onChange:(v:Regional)=>void}){
+ const zones=[...new Set(['UTC','Europe/Berlin',...Object.values(COUNTRIES).map(c=>c[2]),...((Intl as any).supportedValuesOf?.('timeZone')||[])])].sort();
+ let valid=true;try{new Intl.DateTimeFormat(value.locale,{timeZone:value.timezone}).format(new Date())}catch{valid=false}
+ return <fieldset className="retention-fields regional-fields"><legend>Ländereinstellungen · Datum und Uhrzeit</legend><label>Land<select aria-label="Land" value={value.country} onChange={e=>{const [name,locale,timezone]=COUNTRIES[e.target.value];onChange({country:e.target.value,locale,timezone})}}>{Object.entries(COUNTRIES).map(([code,[name]])=><option key={code} value={code}>{name}</option>)}</select></label><label>Datumsformat<select aria-label="Datumsformat" value={value.locale} onChange={e=>onChange({...value,locale:e.target.value})}>{Object.values(COUNTRIES).map(([name,locale])=><option key={locale} value={locale}>{name} · {locale}</option>)}</select></label><label>Zeitzone<input aria-label="Zeitzone" list="regional-timezones" value={value.timezone} maxLength={80} required onChange={e=>onChange({...value,timezone:e.target.value})}/></label><datalist id="regional-timezones">{zones.map(z=><option key={z} value={z}/>)}</datalist><p className="regional-example">{valid?`Beispiel: ${formatDateTime(new Date(),value)}`:'Gültige IANA-Zeitzone eingeben.'}</p><p className="muted small">Standard: Deutschland, Europe/Berlin. Sommer- und Winterzeit werden automatisch berücksichtigt. Diese Anzeige gilt für alle Zugänge und Fahrzeuge des Kunden.</p></fieldset>
+}

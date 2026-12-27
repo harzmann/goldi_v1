@@ -1,0 +1,55 @@
+name: goldi-v1
+services:
+  db:
+    image: postgres:17-bookworm
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: goldi
+      POSTGRES_USER: goldi
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run deploy/init_local.py first}
+    volumes:
+      - database:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U goldi -d goldi]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    networks: [private]
+  api:
+    image: goldi_v1:1.0.0
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    restart: unless-stopped
+    user: "10001:10001"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 100
+    mem_limit: 256m
+    cpus: 0.5
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    environment:
+      GOLDI_DATABASE_URL: postgresql+psycopg://goldi:${POSTGRES_PASSWORD}@db:5432/goldi
+      GOLDI_SECRET: ${GOLDI_SECRET:?Run deploy/init_local.py first}
+      GOLDI_ENV: ${GOLDI_ENV:-development}
+      GOLDI_PUBLIC_URL: ${GOLDI_PUBLIC_URL:-http://127.0.0.1:8097}
+      GOLDI_DATA_DIR: /data
+      GOLDI_FRONTEND: /app/frontend/dist
+      GPS_SERVER_KEY: ${GPS_SERVER_KEY:-}
+      GOLDI_OTA_PUBLIC_KEY_FILE: /app/ota-public.pem
+    volumes:
+      - runtime:/data
+      - ../firmware/central/ota-public.pem:/app/ota-public.pem:ro
+    ports:
+      - 127.0.0.1:8097:8097
+    depends_on:
+      db: {condition: service_healthy}
+    networks: [private, public]
+volumes:
+  database:
+  runtime:
+networks:
+  private: {internal: true}
+  public: {}

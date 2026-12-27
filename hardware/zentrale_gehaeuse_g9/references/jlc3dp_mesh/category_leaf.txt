@@ -1,0 +1,223 @@
+24
+SMT
+
+Diese Website ist auch auf Deutsch verfügbar. Wechseln Sie jetzt für ein lokalisiertes Erlebnis.
+
+Wechseln
+
+
+
+
+Holiday Notice: Some production lines and logistics partners will be off on January 1, 2027, while others remain operational. Please plan your orders accordingly to avoid delays.  Learn more>
+
+
+
+
+JLC3DP
+USD 
+Sign In
+
+Select Product
+
+3D Printing
+
+CNC Machining
+
+Mechatronic Parts
+
+Standard PCB/PCBA
+
+Advanced PCB/PCBA
+
+SMT Stencil
+
+Flex Heater
+
+PCB Layout
+
+Sheet Metal
+
+Online 3D Printing Quote
+3D Printing Guide >
+Upload History 
+ Upload 3D models
+File types: STL, STP, STEP, OBJ, 3MF. Wall thickness > 1.2mm, Thinnest part ≥ 0.8mm. Upload Instructions
+All uploads are secure and confidential.
+
+ Uploading weapons or parts containing export-controlled items which violates our terms of use will result in account disabled.
+
+Select All (2)
+ Batch Edit
+ Delete
+11.3×11×1.8 cm, Volume: 47.86 cm³
+G9_Unterschale.stl
+
+9600 Resin  White
+
+Sanding-General Sanding
+
+ Edit Specifications
+$18.65
+Detail >
+ 
+11.3×11×1.92 cm, Volume: 47.88 cm³
+G9_Oberteil_einteilig.stl
+
+9600 Resin  White
+
+Sanding-General Sanding
+
+ Edit Specifications
+$18.65
+Detail >
+ 
+Charge Details
+Total Price
+$37.30
+
+Additional charges may apply for special cases
+
+Order on JLCONE Desktop: Save $1–$20 Per Order
+Build Time
+Expedited: 1 day
+$43.60
+Standard: 3 days
+$37.30
+
+* The charges differ based on the build time.
+
+ I agree to JLC3DP's terms of use
+
+Submit Order SAVE TO CART
+Shipping Estimate
+$25.68
+Global Standard Direct Line
+8-10 business days
+Weight 
+1.04 kg
+Coupons 
+Save $300.00Save $200.00 
+Online Chat >
+Chat with our live agent for fast reply.
+Mon-Fri: 24 hours, Sat: 9am-6pm, GMT+8
+Email Us >
+Contact us at supportjlc3dp.com
+Typically reply within hours.
+Help Center >
+Get instant answers.
+24/7 Available.
+Products
+Stereolithography (SLA)
+Multi Jet Fusion (MJF)
+Selective Laser Melting (SLM)
+Fused Deposition Modeling (FDM)
+Selective Laser Sintering (SLS)
+White Jet Process (WJP)
+Binder Jetting (BJ)
+Urethane Casting
+Support
+Help Center
+Shipping Guide
+Community
+Payment Methods
+How to Order
+How to Track
+After-Sales Service
+Contact Us
+Company
+About Us
+ISO 9001:2015
+Security
+JLCAPI
+News
+Blog
+Cooperation
+Mechanical
+JLC3DP
+JLCCNC
+JLCMC
+Electronics
+EasyEDA
+JLCPCB
+JLCDFM
+LCSC
+OSHWLAB
+Order on JLCONE Desktop, Save $1–$20 Every Time
+Windows
+MAC
+Android
+IOS
+CONNECT WITH US
+© 2026 JLC3DP.COM All Rights Reserved.
+Privacy Policy
+Terms & Conditions
+Cookies Policy
+Cookies Settings
+Do Not Sell or Share My Personal Information
+
+Material: Imagine Black
+
+Key Features:
+
+Suitable for humid environments, Smooth surface, High dimensional stability, High precision 
+
+Specifications:
+
+Heat Deflection Temp: 46°C
+
+Tolerance: ±0.2 mm (≤100 mm) or ±0.3%
+
+Notes:
+
+Not suitable for outdoor, high‑temperature, sunlight, or UV environments.
+
+Applications:
+
+Structural and appearance verification of household appliances, auto parts, digital and consumer electronic products, as well as general assembly parts and small functional parts.
+
+Learn more >
+
+
+
+
+Edit Specifications (2 parts selected)
+G9_Unterschale.stl
+G9_O...ilig.stl
+3D Technology
+SLA(Resin)
+MJF(Nylon)
+SLM(Metal)
+FDM(Plastic)
+SLS(Nylon)
+WJP(Resin)
+BJ(Metal)
+Material
+9600 Resin
+Black Resin
+Imagine Black
+40% Off
+8228 Resin
+LEDO 6060 Resin
+8001 Resin
+CBY Resin
+X Resin
+JLC Black Resin
+Grey Resin
+JLC Temp Resin
+9000HE Resin
+Color
+Black
+Surface Finish
+Yes
+No
+ General Sanding
+Thread
+Yes
+No
+Package Box
+With JLC3DP Logo
+Blank Box
+Qty
+Product Desc
+Remark 
+Save

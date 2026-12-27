@@ -1,0 +1,205 @@
+{
+  "printed_part_types": 2,
+  "support_material": false,
+  "display_cover": false,
+  "separate_printed_small_parts": false,
+  "physical_tested": false,
+  "body_mm": [
+    113.0,
+    110.0,
+    35.4
+  ],
+  "printed_parts": {
+    "G9_Unterschale": {
+      "CAD_valid": true,
+      "solids": 1,
+      "watertight": true,
+      "volume_mm3": 47890.05,
+      "print_bbox_mm": [
+        113.0,
+        110.0,
+        18.0
+      ]
+    },
+    "G9_Oberteil_einteilig": {
+      "CAD_valid": true,
+      "solids": 1,
+      "watertight": true,
+      "volume_mm3": 47910.53,
+      "print_bbox_mm": [
+        113.0,
+        110.0,
+        19.2
+      ]
+    }
+  },
+  "case_to_electronics_collision_mm3": {
+    "base_Tr\u00e4gerplatine C8": 0.0,
+    "lid_Tr\u00e4gerplatine C8": 0.0,
+    "base_Sockel": 0.0,
+    "lid_Sockel": 0.0,
+    "base_ESP32-S3": 0.0,
+    "lid_ESP32-S3": 0.0,
+    "base_ESP Abschirmung": 0.0,
+    "lid_ESP Abschirmung": 0.0,
+    "base_ESP Antenne": 0.0,
+    "lid_ESP Antenne": 0.0,
+    "base_ESP USB": 0.0,
+    "lid_ESP USB": 0.0,
+    "base_OLED-Platine": 0.0,
+    "lid_OLED-Platine": 0.0,
+    "base_OLED Glas": 0.0,
+    "lid_OLED Glas": 0.0,
+    "base_OLED Anzeige": 0.0,
+    "lid_OLED Anzeige": 0.0,
+    "base_18650-Halter": 0.0,
+    "lid_18650-Halter": 0.0,
+    "base_18650 Akku": 0.0,
+    "lid_18650 Akku": 0.0,
+    "base_USB-C 5V": 0.0,
+    "lid_USB-C 5V": 0.0,
+    "base_microSD-Sockel": 0.0,
+    "lid_microSD-Sockel": 0.0,
+    "base_microSD-Karte": 0.0,
+    "lid_microSD-Karte": 0.0,
+    "base_GPIO-Federklemme": 0.0,
+    "lid_GPIO-Federklemme": 0.0,
+    "base_Taster B1": 0.0,
+    "lid_Taster B1": 0.0,
+    "base_Taster B2": 0.0,
+    "lid_Taster B2": 0.0,
+    "base_Hauptschalter": 0.0,
+    "lid_Hauptschalter": 0.0,
+    "base_Power rot": 0.0,
+    "lid_Power rot": 0.0,
+    "base_Akku gr\u00fcn": 0.0,
+    "lid_Akku gr\u00fcn": 0.0,
+    "base_Laden gelb": 0.0,
+    "lid_Laden gelb": 0.0,
+    "base_WLAN wei\u00df": 0.0,
+    "lid_WLAN wei\u00df": 0.0,
+    "base_Bluetooth blau": 0.0,
+    "lid_Bluetooth blau": 0.0,
+    "base_SMD und RTC": 0.0,
+    "lid_SMD und RTC": 0.0
+  },
+  "PCB_design_sha256": "6c27c9e49ed68b92bb171dda137f591a89d4c25205a6259a7e7f0bf99a37b8b0",
+  "case_parts_collision_mm3": 0.0,
+  "wall_mount": {
+    "pattern_mm": [
+      75,
+      75
+    ],
+    "centred": true,
+    "keyhole_entry_mm": 8.8,
+    "neck_mm": 4.6,
+    "slide_mm": 7,
+    "no_thread_in_case": true,
+    "head_and_tool_envelopes": {
+      "1": {
+        "seated_centre_xy_mm": [
+          19.0,
+          17.5
+        ],
+        "entry_centre_xy_mm": [
+          19.0,
+          24.5
+        ],
+        "moving_screw_to_base_collision_mm3": 0.0,
+        "moving_screw_to_PCB_collision_mm3": 0.0,
+        "moving_screw_to_trimmed_THT_tails_collision_mm3": 0.0
+      },
+      "2": {
+        "seated_centre_xy_mm": [
+          19.0,
+          92.5
+        ],
+        "entry_centre_xy_mm": [
+          19.0,
+          99.5
+        ],
+        "moving_screw_to_base_collision_mm3": 0.0,
+        "moving_screw_to_PCB_collision_mm3": 0.0,
+        "moving_screw_to_trimmed_THT_tails_collision_mm3": 0.0
+      },
+      "3": {
+        "seated_centre_xy_mm": [
+          94.0,
+          17.5
+        ],
+        "entry_centre_xy_mm": [
+          94.0,
+          24.5
+        ],
+        "moving_screw_to_base_collision_mm3": 0.0,
+        "moving_screw_to_PCB_collision_mm3": 0.0,
+        "moving_screw_to_trimmed_THT_tails_collision_mm3": 0.0
+      },
+      "4": {
+        "seated_centre_xy_mm": [
+          94.0,
+          92.5
+        ],
+        "entry_centre_xy_mm": [
+          94.0,
+          99.5
+        ],
+        "moving_screw_to_base_collision_mm3": 0.0,
+        "moving_screw_to_PCB_collision_mm3": 0.0,
+        "moving_screw_to_trimmed_THT_tails_collision_mm3": 0.0
+      }
+    },
+    "PCB_tail_projection_limit_mm": 2.5,
+    "head_to_tail_vertical_clearance_mm": 0.9,
+    "installation_before_PCB": false,
+    "PCB_can_remain_installed": true,
+    "screw_head_max_height_mm": 2.2,
+    "screw_head_max_diameter_mm": 7.6,
+    "load_tested": false
+  },
+  "wall_and_roof_mm": 2.5,
+  "centring_guide_thickness_mm": 2.0,
+  "J8_to_ESP_horizontal_gap_mm": 10.3,
+  "OLED_mounting_holes_added": false,
+  "front_terminal_opening_mm": {
+    "x": 47.0,
+    "width": 35.5,
+    "z": 9.3,
+    "height": 12.8,
+    "web_to_USB_mm": 10.0
+  },
+  "ESP_USB_service_opening_mm": {
+    "x": 9.5,
+    "z": 18.0,
+    "width": 27.5,
+    "height": 10.4,
+    "nominal_plug_body_max_mm": [
+      13.5,
+      8.0
+    ]
+  },
+  "upper_shared_opening_mm": {
+    "x": 39.0,
+    "z": 7.1,
+    "width": 36.5,
+    "height": 13.8,
+    "functions": [
+      "USB-C Power",
+      "microSD",
+      "external battery and NTC cables"
+    ]
+  },
+  "component_pair_collision_mm3": {
+    "terminal_SD": 0.0,
+    "terminal_ESP": 0.0,
+    "SD_switch": 0.0,
+    "SD_misc": 0.0,
+    "terminal_holder": 0.0,
+    "SD_ESP": 0.0
+  },
+  "J8_body_vs_main_switch_clearance_mm": 27.85,
+  "PCB_native_sha256": "3351ef95f584077da7767bee3af9dd638c954129802efc33cb180f4375a921d3",
+  "supplier_thin_wall_warning_checked": true,
+  "final_STL_supplier_thin_wall_warnings": 0,
+  "supplier_evidence": "release/JLC3DP_Angebote.json"
+}

@@ -1,0 +1,7 @@
+[Unit]
+Description=goldi PostgreSQL backup
+After=docker.service
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/goldi/deploy/backup.py
+UMask=0077

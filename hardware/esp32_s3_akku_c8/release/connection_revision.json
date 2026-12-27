@@ -1,0 +1,54 @@
+{
+  "revision": "C8",
+  "moved_components": {
+    "J6": [
+      51.8,
+      9.0,
+      180
+    ],
+    "J2": [
+      39.2,
+      9.0,
+      0
+    ],
+    "J3": [
+      46.0,
+      21.6,
+      0
+    ],
+    "JP1": [
+      39.0,
+      24.0,
+      0
+    ],
+    "R12": [
+      42.0,
+      15.5,
+      0
+    ],
+    "R13": [
+      57.2,
+      19.8,
+      0
+    ],
+    "R6": [
+      53.5,
+      19.8,
+      0
+    ],
+    "D1": [
+      60.9,
+      11.3,
+      90
+    ]
+  },
+  "SD_contact_keepout_rotation_deg": 180.0,
+  "SD_contact_keepout_translation_mm": [
+    25.299999,
+    -72.2
+  ],
+  "removed_routing_items": 433,
+  "terminal_and_holder_unchanged_from_C7": true,
+  "OLED_mounting_holes_added": false,
+  "pin_order_unchanged": true
+}

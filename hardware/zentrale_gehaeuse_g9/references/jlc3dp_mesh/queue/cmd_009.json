@@ -1,0 +1,1 @@
+{"action": "click", "selector": ".el-dialog__wrapper:visible .el-cascader input", "name": "category_open"}

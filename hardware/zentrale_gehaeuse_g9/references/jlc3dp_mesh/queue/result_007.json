@@ -1,0 +1,95 @@
+{
+  "ok": true,
+  "inputs": [
+    {
+      "type": "text",
+      "value": "",
+      "placeholder": "Search JLC3DP",
+      "cls": "input-elem"
+    },
+    {
+      "type": "text",
+      "value": "",
+      "placeholder": "Search",
+      "cls": "el-input__inner"
+    },
+    {
+      "type": "file",
+      "value": "",
+      "placeholder": "",
+      "cls": "hidden"
+    },
+    {
+      "type": "checkbox",
+      "value": "",
+      "placeholder": "",
+      "cls": "el-checkbox__original"
+    },
+    {
+      "type": "checkbox",
+      "value": "",
+      "placeholder": "",
+      "cls": "el-checkbox__original"
+    },
+    {
+      "type": "text",
+      "value": "5",
+      "placeholder": "",
+      "cls": "el-input__inner"
+    },
+    {
+      "type": "checkbox",
+      "value": "",
+      "placeholder": "",
+      "cls": "el-checkbox__original"
+    },
+    {
+      "type": "text",
+      "value": "5",
+      "placeholder": "",
+      "cls": "el-input__inner"
+    },
+    {
+      "type": "radio",
+      "value": "1",
+      "placeholder": "",
+      "cls": "el-radio__original"
+    },
+    {
+      "type": "radio",
+      "value": "2",
+      "placeholder": "",
+      "cls": "el-radio__original"
+    },
+    {
+      "type": "checkbox",
+      "value": "",
+      "placeholder": "",
+      "cls": "el-checkbox__original"
+    },
+    {
+      "type": "text",
+      "value": "Sanding",
+      "placeholder": "Select",
+      "cls": "el-input__inner"
+    },
+    {
+      "type": "radio",
+      "value": "0ced29784bdc4019b294418ef01cf35b",
+      "placeholder": "",
+      "cls": "el-radio__original"
+    },
+    {
+      "type": "text",
+      "value": "5",
+      "placeholder": "",
+      "cls": "el-input__inner"
+    },
+    {
+      "type": "text",
+      "value": "",
+      "placeholder": "Select",
+      "cls": "el-input__inner"
+    }
+  ]
+}

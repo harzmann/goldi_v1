@@ -1,0 +1,93 @@
+{
+  "firmware": "0.4.0-mini.1",
+  "target": "esp32s3-mini",
+  "status": "development-not-hardware-approved",
+  "board_assumption": "B5 carrier with ESP32-S3-Zero FH4R2 pinout",
+  "flash_mib": 4,
+  "psram_mib": 2,
+  "psram_mode": "qspi",
+  "application_slot_bytes": 1835008,
+  "application_binary_bytes": 1650960,
+  "application_slot_free_bytes": 184048,
+  "fqbn": "esp32:esp32:esp32s3:FlashSize=4M,PartitionScheme=custom,PSRAM=enabled,USBMode=hwcdc,CDCOnBoot=cdc",
+  "compiler_defines": [
+    "GOLDI_MINI=1"
+  ],
+  "built_utc": "2026-12-26T00:50:15.606988+00:00",
+  "arduino_esp32": "3.3.0",
+  "libraries": [
+    {
+      "name": "SD",
+      "version": "3.3.0"
+    },
+    {
+      "name": "SSD1306Ascii",
+      "version": "1.3.5",
+      "url": "https://downloads.arduino.cc/libraries/github.com/greiman/SSD1306Ascii-1.3.5.zip",
+      "sha256": "774f53bc0348c88742e3fb75d2b17e869b833d5b8679011a3fad9b3ac32c77a4"
+    },
+    {
+      "name": "Rtc by Makuna",
+      "version": "2.5.0",
+      "url": "https://downloads.arduino.cc/libraries/github.com/Makuna/Rtc_by_Makuna-2.5.0.zip",
+      "sha256": "06cd627fe9c3ecd5e16625aebe64a4b2fce76429105afffd62bf9c914c4a62bc"
+    }
+  ],
+  "compiler_report": {
+    "application_bytes": 1650819,
+    "static_global_bytes": 59248
+  },
+  "source_files_sha256": {
+    "board.cpp": "0d1f26730532417a619fc784a0b6d7e28dbcb2c1b4830e0ae59022c7f61fe1c2",
+    "BoundedQueue.h": "a7459d0b7384612a1dbe78d2007ecca33e288421a0185439195bcaba0be9f630",
+    "BTHomeValues.h": "9d17430dfb02508a86f33b8ba15b7e043bc6c8f00ef987dcc15836127fc3dd56",
+    "clock.cpp": "00a601184421e98c2470b0088416d473fb6ad2015ec9e4e7b072f5160178be36",
+    "configuration.cpp": "fa4f8f890632569b92304edc1a49c51653475d8dcd61f223af46a66971012c49",
+    "goldi.h": "42e1f24a00fc3f2aa2398d1fda6dedf2e31c2e8cdc7ce472a6732efd7b24125e",
+    "Hardware.h": "742e98213fec64217807defdf2e3f403512859aebf6066716d0b501b76369db3",
+    "local.cpp": "1cbad02465d84e03141ed0686c9594010a3fcba4701245e5b0d95460bbda1025",
+    "mini.ino": "1927824fe049f878ecfcdcd10a0da6b7f97661fd9b31e2475697b154c8f2e14c",
+    "MiniPins.h": "6a0ff443b4cfa1dfacfef7fe7d0088860383ed4e5062aa69eb070a660d17195b",
+    "ModuleProtocol.h": "b2f0edb534a3e613362cfca3b1638145f03b5502f6f758eb8fd091e018889673",
+    "modules.cpp": "1de7157cccefe2d793b87eebebf30de1cabd1ad8d490a2a4e8614e5c352b7418",
+    "network.cpp": "1b0cf371046384400a7dd5c9081d9285efcdb365d066a2d413204f513311602b",
+    "ota-public.pem": "5afde12ef2fffe5f5627cc3dba560a46d032fb875ad07d61501c3590668d40d1",
+    "ota.cpp": "a09be2f55941e985877d6446a8c0e3b1944e2bb039209542ef1e5740293a2561",
+    "ota_public_key.h": "3ba316945133bc6c715603c84428bf83a65ea4f007be6f424ee26ec0a1f124e1",
+    "outbox.cpp": "c38f67d6c43edd5d39d2a68f9606dbd1ba8da7ac0ddfb1600332e37ae3b6bfdb",
+    "partitions.csv": "f7909aacbe03c0ac542672c4a91a5776a4adc47658c5f8ee08822bdf8158ba47",
+    "receiver.cpp": "0b0f929ae70a07aa83a9ef6439c3267fbf73fa08f4a39618b52db55dbdc2fb56",
+    "SDHardware.cpp": "6a8fa101cde8f9909e235c337ad3e5bdd8b7c347b474f7e0e5b806c51137af51",
+    "SdJournal.h": "a206e557e225b240a0ce74e7548d0048bd2d402245be86b9bcd367707a26f911",
+    "SdStore.cpp": "984cfc6b38af900c2fef90b872a05477918dddb713348e6ba4ccb088c5f25a98",
+    "SdStore.h": "63c0b73627e021ecedc11d4696daa59f28132834a01446297371b80d7e687bf0",
+    "SegmentJournal.h": "2b6eac0f18998990ff31b3ab1672aa52d751bd5f25a093c7e1469845fd91a248",
+    "settings_transport.cpp": "210c8d4614d9ff4620e7b8bd9d18bcb83403a26355c39d31aaf2cce63115f22a",
+    "web_assets.h": "e2de2a682c45b53601dc4e975b0da4a3b4a1d452a07d43a7eddd40ca8661da44"
+  },
+  "artifacts": [
+    {
+      "file": "mini.ino.bin",
+      "bytes": 1650960,
+      "sha256": "742a90ac54d82024423b2b8e48f2f60bc9749e006ea278686547a0a715e13a3f"
+    },
+    {
+      "file": "mini.ino.bootloader.bin",
+      "bytes": 20256,
+      "sha256": "e678e8195c799dc5d28359717fb3b90eedaac62e530b266adf84762ae589018e"
+    },
+    {
+      "file": "mini.ino.partitions.bin",
+      "bytes": 3072,
+      "sha256": "e3ddef8d8cd05aaffb4e7097b376e7e43ebf4f359bddf9a62111fd984264968a"
+    }
+  ],
+  "artifact_directory": "C:\\Users\\harzmann.EH-SYSTEMHAUS\\AppData\\Local\\goldi-dev\\releases\\mini-0.4.0-mini.1-dev-20261226T005015Z",
+  "build_log": "C:\\Users\\harzmann.EH-SYSTEMHAUS\\AppData\\Local\\goldi-dev\\mini-build.log",
+  "hardware_tests_performed": false,
+  "workspace_matches_staging": true,
+  "storage_format": "SD journal/index v2",
+  "default_history_mib": 1024,
+  "ram_buffer_records": 8,
+  "ram_buffer_payload_bytes": 32768
+}

@@ -1,0 +1,171 @@
+{
+  "arduino_esp32": "3.3.0",
+  "arduino_json": "7.4.3",
+  "firmware_version": "0.2.0",
+  "image": "goldi:0.7.6",
+  "artifacts": [
+    {
+      "file": "central/central.ino.bin",
+      "bytes": 1507408,
+      "sha256": "a0d77186f9fb4d7b152b3f81f00accb984d45f3404acb403165bfb719d04ede2"
+    },
+    {
+      "file": "central/central.ino.bootloader.bin",
+      "bytes": 20256,
+      "sha256": "95b966ad240a05bf8a804cd4519eebac5271b662e51417668da488652b7354bf"
+    },
+    {
+      "file": "central/central.ino.merged.bin",
+      "bytes": 16777216,
+      "sha256": "bf9fac4bb7ffb29df44ce90631222c6c7337fb17bc486abcd6d540145467463d"
+    },
+    {
+      "file": "central/central.ino.partitions.bin",
+      "bytes": 3072,
+      "sha256": "ca2f89a9727e5d492583eb0095d88f9c2333b527aa7ad017455376ba04db1cd7"
+    },
+    {
+      "file": "module/module.ino.bin",
+      "bytes": 691168,
+      "sha256": "ad73a70847006b403a0e7b679b8a7a7a806cdaf394c6679fc7dad2caca5d5fba"
+    },
+    {
+      "file": "module/module.ino.bootloader.bin",
+      "bytes": 20256,
+      "sha256": "95b966ad240a05bf8a804cd4519eebac5271b662e51417668da488652b7354bf"
+    },
+    {
+      "file": "module/module.ino.merged.bin",
+      "bytes": 16777216,
+      "sha256": "47dea7e4b8f1548a07eaafbeebbd2aeb2baa0854d07b6ac20bba313ee1f6c8cd"
+    },
+    {
+      "file": "module/module.ino.partitions.bin",
+      "bytes": 3072,
+      "sha256": "ca2f89a9727e5d492583eb0095d88f9c2333b527aa7ad017455376ba04db1cd7"
+    }
+  ],
+  "image_sha256": "1cfc6ab632915dca04ef840291a18a19f1a5fa1205f120f3d6a108d43acb8364",
+  "tracking_source_sha256": {
+    "backend/goldi/retention.py": "d71542b226bfc6d33dba314caf3d765fd734eb5479bd6fe36ae9c83c0d35901f",
+    "backend/goldi/tracking.py": "02da4a2fc5b4385fa768c717dd5905071b11ae843b2e3264d640d72d504eae52"
+  },
+  "vehicle_quota_source_sha256": {
+    "backend/goldi/app.py": "96720d91d3073fb1fcb5ac68c8aebda9cc562e7423decddaa1bc59a1934cf777",
+    "backend/goldi/models.py": "2d6cfe0ac89cb3dea5a5c88a066d2e6749492ea00ff81fc22a8818ecb6e5de06"
+  },
+  "dashboard_source_sha256": {
+    "backend/goldi/dashboard.py": "b1c36062c824a04c7cc16b30a58d60372f8f69699862092985c31f2a490a1608"
+  },
+  "vehicle_features_source_sha256": {
+    "backend/goldi/provider.py": "449032c85e92986ff44e83f43a02ddcb76e92b39ed6599ac8b77f990d6d65047",
+    "backend/goldi/sensor_management.py": "9d610ab4ea444910b4a478991e6e535d2be06d415690cf5823ee62952a965641",
+    "backend/goldi/companion.py": "816ebb42de87b7b7c1c2eb7e887cf2ca8c55aa530b4ad6ec0ec5304875ced2c2",
+    "backend/goldi/vehicle_images.py": "e3b51496b6875e2f13bb48aa712bc77ff2eb95649b0fbf6f990df33299d99be4"
+  },
+  "regional_source_sha256": {
+    "backend/goldi/app.py": "96720d91d3073fb1fcb5ac68c8aebda9cc562e7423decddaa1bc59a1934cf777",
+    "backend/goldi/models.py": "2d6cfe0ac89cb3dea5a5c88a066d2e6749492ea00ff81fc22a8818ecb6e5de06",
+    "backend/goldi/regional.py": "eecffa51eca12bccca83d432a6c25ec2bedcfb0cd17b7edcfcb209a629c6c612",
+    "backend/requirements.lock.txt": "c5fa694881378b9fa342f785669f2dd5b8b69f745c89c77c0bb16904f3b3f020",
+    "frontend/src/regional.ts": "67a882919f470fd32fd9afc2cd84ce15d9c6f047c25cdde62373cbe4729ed822",
+    "frontend/src/RegionalContext.tsx": "a4989d41dc81c3b7e183b3096af23b26a5f2e5cc1ee16d8c0524f9ae64972dd7",
+    "frontend/src/Tracking.tsx": "d508ef60eaa35fa2087be2b93713f8f1a9aeb9a786d02ab73773500ef7da104d",
+    "frontend/src/CompanionCard.tsx": "bfa6a0274e9c087e7993efb5a719bb7fb67f0ee279de1db72bd2ab30c209146e",
+    "frontend/src/VehiclePosition.tsx": "197603ace3b875602a371436909cfb81880237e455db3b8b136f24f64d4f8a07"
+  },
+  "vehicle_creation_ui_source_sha256": {
+    "frontend/src/AdminVehicleCreate.tsx": "185e599c26b36cc3bf1b7e9119e579cf6b10afeea93553859f16737f1213bc8d",
+    "frontend/src/main.tsx": "92551aae0ac061a40bc0f07d5260466d606eddd3ad40d17393aef16394b03fe5",
+    "frontend/src/CustomerForms.tsx": "c73abd4203f16c3f21ab4ca6114d8e7872a5414e46de11d10a70028bda953f3a",
+    "frontend/dist/index.html": "13e48c765d3059cae365a1b9e95b2144c9f6cc52a716900aeebc707d901dece3"
+  },
+  "central_source_sha256": {
+    "backend/goldi/app.py": "96720d91d3073fb1fcb5ac68c8aebda9cc562e7423decddaa1bc59a1934cf777",
+    "backend/goldi/models.py": "2d6cfe0ac89cb3dea5a5c88a066d2e6749492ea00ff81fc22a8818ecb6e5de06",
+    "backend/goldi/centrals.py": "5721a7e4fe42569e3d3a246c9de2b7700d03d2bc6e6c0983fa89272fbd42ba90",
+    "backend/goldi/central_api.py": "233f7cc1cbb7200e9de4c2e7ad36a2d7d0b01064bbd43609bca8aad61e879e78",
+    "backend/goldi/central_config.py": "e1a3b15f72c469ee21e1915a7b3f21a999baa3d5e9eeb864e89a03e328390412",
+    "backend/goldi/central_backups.py": "5d2c775855234e993b27a8ec51a14197e9418b44ee0bc19dcd0eecf0a5164479",
+    "backend/goldi/dashboard.py": "b1c36062c824a04c7cc16b30a58d60372f8f69699862092985c31f2a490a1608",
+    "backend/goldi/retention.py": "d71542b226bfc6d33dba314caf3d765fd734eb5479bd6fe36ae9c83c0d35901f",
+    "frontend/src/DevicesManager.tsx": "b146a7c920f6d83be4acccacd527854df3e1b2ad2cb085fae08ff5d227ff1399",
+    "frontend/src/CentralMaintenance.tsx": "48aac419f297165c803b2cec86bf06392b923f52be3e6abaf3c1dbaada31932e",
+    "frontend/src/main.tsx": "92551aae0ac061a40bc0f07d5260466d606eddd3ad40d17393aef16394b03fe5",
+    "frontend/src/style.css": "203565bfce108041f0daf29eb374e9e4a10e54493c2e248309cb23764568202d",
+    "frontend/src/OverviewDashboard.tsx": "19204fcb197a3bb71e521ee5edc40752a6a7c7b00d9b46fdb5eed29ef4f02fa2"
+  },
+  "hardware_verified": false,
+  "hardware_pending": "USB mapping; real BLE, Wi-Fi rollback, OTA/power-loss tests",
+  "release_0_2_0": {
+    "target": "esp32s3-central",
+    "sha256": "a0d77186f9fb4d7b152b3f81f00accb984d45f3404acb403165bfb719d04ede2",
+    "bytes": 1507408,
+    "automatic_installation": false
+  },
+  "module_firmware_version": "0.1.0 (prototype; module updates disabled)",
+  "telemetry_source_sha256": {
+    "backend/goldi/app.py": "96720d91d3073fb1fcb5ac68c8aebda9cc562e7423decddaa1bc59a1934cf777",
+    "backend/goldi/models.py": "2d6cfe0ac89cb3dea5a5c88a066d2e6749492ea00ff81fc22a8818ecb6e5de06",
+    "backend/goldi/telemetry.py": "1acd6a75236e03b283d19319bcec41eb98bc960fc0d733452fd94516d1fe4fe2",
+    "backend/goldi/telemetry_api.py": "e53995c5693904cce5ce5bd5f7da24396126417225dd02063e71760dd24553cd",
+    "backend/goldi/provider.py": "449032c85e92986ff44e83f43a02ddcb76e92b39ed6599ac8b77f990d6d65047",
+    "backend/goldi/tracking.py": "02da4a2fc5b4385fa768c717dd5905071b11ae843b2e3264d640d72d504eae52",
+    "backend/goldi/dashboard.py": "b1c36062c824a04c7cc16b30a58d60372f8f69699862092985c31f2a490a1608",
+    "backend/goldi/retention.py": "d71542b226bfc6d33dba314caf3d765fd734eb5479bd6fe36ae9c83c0d35901f",
+    "backend/goldi/cli.py": "8d9fa1ae5f22da8b96c9e35d68e24c49ea5e4d6e48ef56a986a9f866a7578acd",
+    "frontend/src/main.tsx": "92551aae0ac061a40bc0f07d5260466d606eddd3ad40d17393aef16394b03fe5",
+    "frontend/src/TelemetryManager.tsx": "889fbd4d30f76071693934502c91cd6421e83e7437b3f7db7b386eb428bbf977",
+    "frontend/src/SensorManagement.tsx": "6c0b54f1c23d86bfd269ea434fb05029930f7a9dc4f2771eeac5a79763691639",
+    "frontend/src/EnergyPanel.tsx": "63fedb765a2dd64f42e18aed7dcb927a205fcd397622e6201cff9be8c227c62f",
+    "frontend/src/DevicesManager.tsx": "b146a7c920f6d83be4acccacd527854df3e1b2ad2cb085fae08ff5d227ff1399",
+    "frontend/src/OverviewDashboard.tsx": "19204fcb197a3bb71e521ee5edc40752a6a7c7b00d9b46fdb5eed29ef4f02fa2",
+    "frontend/src/CompanionCard.tsx": "bfa6a0274e9c087e7993efb5a719bb7fb67f0ee279de1db72bd2ab30c209146e",
+    "frontend/src/VehicleConfiguration.tsx": "b02fb97cdcf751383b2e6448398974d789c9b8332f92ebd955209f3b76191282",
+    "frontend/src/VehiclePosition.tsx": "197603ace3b875602a371436909cfb81880237e455db3b8b136f24f64d4f8a07",
+    "frontend/src/Tracking.tsx": "d508ef60eaa35fa2087be2b93713f8f1a9aeb9a786d02ab73773500ef7da104d",
+    "frontend/src/style.css": "203565bfce108041f0daf29eb374e9e4a10e54493c2e248309cb23764568202d"
+  },
+  "telemetry_tests": 89,
+  "sensor_list_source_sha256": {
+    "frontend/src/SensorManagement.tsx": "6c0b54f1c23d86bfd269ea434fb05029930f7a9dc4f2771eeac5a79763691639",
+    "frontend/src/TelemetryManager.tsx": "889fbd4d30f76071693934502c91cd6421e83e7437b3f7db7b386eb428bbf977",
+    "frontend/src/OverviewDashboard.tsx": "19204fcb197a3bb71e521ee5edc40752a6a7c7b00d9b46fdb5eed29ef4f02fa2",
+    "frontend/src/style.css": "203565bfce108041f0daf29eb374e9e4a10e54493c2e248309cb23764568202d",
+    "backend/goldi/telemetry_api.py": "e53995c5693904cce5ce5bd5f7da24396126417225dd02063e71760dd24553cd"
+  },
+  "sensor_list_focused_tests": 15,
+  "grouped_sensor_source_sha256": {
+    "frontend/src/OverviewDashboard.tsx": "19204fcb197a3bb71e521ee5edc40752a6a7c7b00d9b46fdb5eed29ef4f02fa2",
+    "frontend/src/DevicesManager.tsx": "b146a7c920f6d83be4acccacd527854df3e1b2ad2cb085fae08ff5d227ff1399",
+    "frontend/src/style.css": "203565bfce108041f0daf29eb374e9e4a10e54493c2e248309cb23764568202d",
+    "backend/goldi/telemetry_api.py": "e53995c5693904cce5ce5bd5f7da24396126417225dd02063e71760dd24553cd"
+  },
+  "grouped_sensor_focused_tests": 15,
+  "bulk_accordion_source_sha256": {
+    "frontend/src/OverviewDashboard.tsx": "19204fcb197a3bb71e521ee5edc40752a6a7c7b00d9b46fdb5eed29ef4f02fa2",
+    "frontend/src/DevicesManager.tsx": "b146a7c920f6d83be4acccacd527854df3e1b2ad2cb085fae08ff5d227ff1399"
+  },
+  "bulk_accordion_browser_verified": true,
+  "telemetry_sensor_bulk_source_sha256": {
+    "frontend/src/SensorManagement.tsx": "6c0b54f1c23d86bfd269ea434fb05029930f7a9dc4f2771eeac5a79763691639"
+  },
+  "telemetry_sensor_bulk_browser_verified": true,
+  "list_search_source_sha256": {
+    "frontend/src/ListSearch.tsx": "37e32d7322e76e5a5e002e2dc368d645e16be257055c47d2bb75ae93d209a3b2",
+    "frontend/src/OverviewDashboard.tsx": "19204fcb197a3bb71e521ee5edc40752a6a7c7b00d9b46fdb5eed29ef4f02fa2",
+    "frontend/src/SensorManagement.tsx": "6c0b54f1c23d86bfd269ea434fb05029930f7a9dc4f2771eeac5a79763691639",
+    "frontend/src/TelemetryManager.tsx": "889fbd4d30f76071693934502c91cd6421e83e7437b3f7db7b386eb428bbf977",
+    "frontend/src/DevicesManager.tsx": "b146a7c920f6d83be4acccacd527854df3e1b2ad2cb085fae08ff5d227ff1399",
+    "frontend/src/style.css": "203565bfce108041f0daf29eb374e9e4a10e54493c2e248309cb23764568202d"
+  },
+  "list_search_browser_verified": true,
+  "widget_filter_source_sha256": {
+    "frontend/src/OverviewDashboard.tsx": "19204fcb197a3bb71e521ee5edc40752a6a7c7b00d9b46fdb5eed29ef4f02fa2",
+    "frontend/src/ListSearch.tsx": "37e32d7322e76e5a5e002e2dc368d645e16be257055c47d2bb75ae93d209a3b2"
+  },
+  "widget_filter_browser_verified": true,
+  "isolated_release_base": "goldi:0.7.5",
+  "isolated_release_scope": "Only widget filters; unchanged inherited backend; source hashes refer to isolated release tree.",
+  "deployed_image_sha256": "e7d31421961df07daaa21c1a59631f8976d619cb8501357c397024a7ea3de6de"
+}

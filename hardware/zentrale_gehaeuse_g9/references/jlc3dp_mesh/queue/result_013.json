@@ -1,0 +1,71 @@
+{
+  "ok": true,
+  "inputs": [
+    {
+      "type": "text",
+      "value": "",
+      "placeholder": "Search JLC3DP",
+      "cls": "input-elem"
+    },
+    {
+      "type": "text",
+      "value": "",
+      "placeholder": "Search",
+      "cls": "el-input__inner"
+    },
+    {
+      "type": "file",
+      "value": "",
+      "placeholder": "",
+      "cls": "hidden"
+    },
+    {
+      "type": "checkbox",
+      "value": "",
+      "placeholder": "",
+      "cls": "el-checkbox__original"
+    },
+    {
+      "type": "checkbox",
+      "value": "",
+      "placeholder": "",
+      "cls": "el-checkbox__original"
+    },
+    {
+      "type": "text",
+      "value": "5",
+      "placeholder": "",
+      "cls": "el-input__inner"
+    },
+    {
+      "type": "checkbox",
+      "value": "",
+      "placeholder": "",
+      "cls": "el-checkbox__original"
+    },
+    {
+      "type": "text",
+      "value": "5",
+      "placeholder": "",
+      "cls": "el-input__inner"
+    },
+    {
+      "type": "radio",
+      "value": "1",
+      "placeholder": "",
+      "cls": "el-radio__original"
+    },
+    {
+      "type": "radio",
+      "value": "2",
+      "placeholder": "",
+      "cls": "el-radio__original"
+    },
+    {
+      "type": "checkbox",
+      "value": "",
+      "placeholder": "",
+      "cls": "el-checkbox__original"
+    }
+  ]
+}

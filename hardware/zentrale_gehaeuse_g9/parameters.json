@@ -1,0 +1,63 @@
+{
+  "revision": "G9",
+  "PCB": "C8",
+  "body_mm": [
+    113.0,
+    110.0,
+    35.4
+  ],
+  "wall_mm": 2.5,
+  "floor_mm": 2.5,
+  "pcb_offset_mm": [
+    3.0,
+    10.0
+  ],
+  "pcb_bottom_mm": 8,
+  "printed_part_types": 2,
+  "support_material": false,
+  "display_cover": false,
+  "separate_actuators": false,
+  "lightpipes": false,
+  "wall_mount": {
+    "hole_pattern_mm": [
+      75,
+      75
+    ],
+    "centred": true,
+    "seated_screw_centres_xy_mm": [
+      [
+        19.0,
+        17.5
+      ],
+      [
+        19.0,
+        92.5
+      ],
+      [
+        94.0,
+        17.5
+      ],
+      [
+        94.0,
+        92.5
+      ]
+    ],
+    "entry_offset_y_mm": 7,
+    "entry_hole_diameter_mm": 8.8,
+    "neck_width_mm": 4.6,
+    "inner_head_guide_width_mm": 9.2,
+    "bearing_floor_mm": 2,
+    "reinforcement_width_mm": 14,
+    "reinforced_floor_top_Z_mm": 4.2,
+    "screw": "M4 ISO7380-1 low button head; diameter7.6mm, height2.2mm max",
+    "screw_head_underface_from_wall_mm": [
+      2.2,
+      2.4
+    ],
+    "screw_head_max_top_Z_mm": 4.6,
+    "female_threads": false,
+    "PCB_underside_max_tail_projection_mm": 2.5,
+    "nominal_head_to_tail_clearance_mm": 0.9,
+    "certified_VESA_interface": false
+  }
+}

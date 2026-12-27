@@ -1,0 +1,1 @@
+{"action": "click", "selector": ".el-cascader-node__label:visible:text-is(\"Enclosure\u3001Block\u3001Plate\u3001Cylinder\u3001Category\")", "name": "category_parent"}

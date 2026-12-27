@@ -1,0 +1,32 @@
+{
+  "G9_Unterschale": {
+    "mesher": "Gmsh 5.0.0",
+    "max_edge_target_mm": 2.5,
+    "faces": 46464,
+    "watertight": true,
+    "winding_consistent": true,
+    "mesh_volume_mm3": 47860.303,
+    "CAD_volume_mm3": 47890.05,
+    "relative_volume_error": 0.0006211483778008469,
+    "bounding_box_mm": [
+      113.0,
+      110.0,
+      18.0
+    ]
+  },
+  "G9_Oberteil_einteilig": {
+    "mesher": "Gmsh 5.0.0",
+    "max_edge_target_mm": 2.5,
+    "faces": 51436,
+    "watertight": true,
+    "winding_consistent": true,
+    "mesh_volume_mm3": 47883.905,
+    "CAD_volume_mm3": 47910.53,
+    "relative_volume_error": 0.000555730798776063,
+    "bounding_box_mm": [
+      113.0,
+      110.0,
+      19.2
+    ]
+  }
+}

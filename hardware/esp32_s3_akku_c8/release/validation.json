@@ -1,0 +1,54 @@
+{
+  "status": "CAD checks passed; untested prototype",
+  "kicad_version": "9.0.2",
+  "ERC_violations": 0,
+  "DRC_violations": 0,
+  "unconnected": 0,
+  "connected_pin_net_pairs": 327,
+  "intentionally_unconnected_pins": 33,
+  "schematic_and_PCB_match": true,
+  "NC_pads_present_and_unconnected": true,
+  "schematic_page_mm": [
+    419.99,
+    297.0
+  ],
+  "board_mm": [
+    100,
+    90,
+    1.6
+  ],
+  "ESP_socket_spacing_mm": 25.5,
+  "ESP_header_pitch_mm": 2.54,
+  "variants": {
+    "Standard_USB": {
+      "total": 104,
+      "SMT": 91,
+      "THT": 13
+    }
+  },
+  "NTC_B_model_window": {
+    "cold": {
+      "nominal_C": 5.9,
+      "corner_min_C": 4.61,
+      "corner_max_C": 7.18,
+      "additional_model_margin_C": 1.0
+    },
+    "hot": {
+      "nominal_C": 38.12,
+      "corner_min_C": 36.65,
+      "corner_max_C": 39.63,
+      "additional_model_margin_C": 1.0
+    }
+  },
+  "NTC_model_assumptions": "1% resistors, R25 and beta; +/-9mV comparator; USB 4.75..5.25V; external floating 103AT-2; no hardware measurement",
+  "physical_tests_performed": false,
+  "files_sha256": {
+    "design.json": "6c27c9e49ed68b92bb171dda137f591a89d4c25205a6259a7e7f0bf99a37b8b0",
+    "cad/esp32_akku_c8.kicad_pcb": "3351ef95f584077da7767bee3af9dd638c954129802efc33cb180f4375a921d3",
+    "cad/esp32_akku_c8.kicad_sch": "8aa42ac873c49321bccd844c63fc3361ea7d4e57100c3f891c955acd06a873a9",
+    "cad/esp32_akku_c8.kicad_pro": "a829b4518ec66771ec845daa87cbe0fbd58ac46ef5f586215641915d1c2a69e1",
+    "release/stromlaufplan_A3.pdf": "3c921e088ef1bce73f5843011ab0bf3c36996d28f518aab36ea8856c1134e401",
+    "release/erc.json": "d388588318080bf03ca385ac59723ed97d90115b14eab86b625a08f866e948dd",
+    "release/drc.json": "9cd2b4de9cfcd7a03c9fdadf69bc08970a136f1ce7d07ae897313ab810d45004"
+  }
+}

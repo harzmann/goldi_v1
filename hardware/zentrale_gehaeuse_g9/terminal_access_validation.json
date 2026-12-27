@@ -1,0 +1,220 @@
+{
+  "body_front_case_X_range_mm": [
+    48.05,
+    81.07
+  ],
+  "body_front_Y_mm": 103.17999999999999,
+  "access_Z_range_mm": [
+    9.6,
+    20.6
+  ],
+  "access_to_Y_mm": 115,
+  "collision_mm3": {
+    "G9_Unterschale": 0.0,
+    "G9_Oberteil_einteilig": 0.0
+  },
+  "nominal_ESP_horizontal_gap_mm": 10.3,
+  "physical_pass_tested": false,
+  "rectangular_opening_mm": [
+    35.5,
+    12.8
+  ],
+  "USB_divider_width_mm": 10.0,
+  "rectangle_collision_mm3": {
+    "G9_Unterschale": 0.0,
+    "G9_Oberteil_einteilig": 0.0
+  },
+  "divider_material_volume_mm3": 315.0,
+  "full_front_face_cable_and_tool_access": true,
+  "upper_shared_opening_mm": [
+    36.5,
+    13.8
+  ],
+  "ESP_USB_service_opening_mm": [
+    27.5,
+    10.4
+  ],
+  "nominal_USB_plug_max_cross_section_mm": [
+    13.5,
+    8
+  ],
+  "access_envelopes_case_collision_mm3": {
+    "upper_shared_rectangle": {
+      "G9_Unterschale": 0.0,
+      "G9_Oberteil_einteilig": 0.0
+    },
+    "ESP_USB_rectangle": {
+      "G9_Unterschale": 0.0,
+      "G9_Oberteil_einteilig": 0.0
+    },
+    "ESP_USB_plug_1": {
+      "G9_Unterschale": 0.0,
+      "G9_Oberteil_einteilig": 0.0
+    },
+    "ESP_USB_plug_2": {
+      "G9_Unterschale": 0.0,
+      "G9_Oberteil_einteilig": 0.0
+    },
+    "power_USB_plug": {
+      "G9_Unterschale": 0.0,
+      "G9_Oberteil_einteilig": 0.0
+    },
+    "SD_card_insert_path": {
+      "G9_Unterschale": 0.0,
+      "G9_Oberteil_einteilig": 0.0
+    },
+    "external_battery_cable_path": {
+      "G9_Unterschale": 0.0,
+      "G9_Oberteil_einteilig": 0.0
+    },
+    "external_NTC_cable_path": {
+      "G9_Unterschale": 0.0,
+      "G9_Oberteil_einteilig": 0.0
+    }
+  },
+  "upper_SD_and_power_cable_paths_checked": true,
+  "screwdriver": {
+    "blade_mm": [
+      2.0,
+      0.4
+    ],
+    "blade_orientation": "2mm edge vertical",
+    "shaft_diameter_mm": 3.0,
+    "shaft_length_mm": 40.0,
+    "handle_diameter_mm": 14.0,
+    "button_height_nominal_Z_mm": 18.6,
+    "centres_not_fully_dimensioned": true,
+    "channels": [
+      {
+        "pin": 1,
+        "nominal_X_mm": 49.0,
+        "case_collision_mm3": {
+          "G9_Unterschale": 0.0,
+          "G9_Oberteil_einteilig": 0.0
+        }
+      },
+      {
+        "pin": 2,
+        "nominal_X_mm": 51.54,
+        "case_collision_mm3": {
+          "G9_Unterschale": 0.0,
+          "G9_Oberteil_einteilig": 0.0
+        }
+      },
+      {
+        "pin": 3,
+        "nominal_X_mm": 54.08,
+        "case_collision_mm3": {
+          "G9_Unterschale": 0.0,
+          "G9_Oberteil_einteilig": 0.0
+        }
+      },
+      {
+        "pin": 4,
+        "nominal_X_mm": 56.62,
+        "case_collision_mm3": {
+          "G9_Unterschale": 0.0,
+          "G9_Oberteil_einteilig": 0.0
+        }
+      },
+      {
+        "pin": 5,
+        "nominal_X_mm": 59.16,
+        "case_collision_mm3": {
+          "G9_Unterschale": 0.0,
+          "G9_Oberteil_einteilig": 0.0
+        }
+      },
+      {
+        "pin": 6,
+        "nominal_X_mm": 61.7,
+        "case_collision_mm3": {
+          "G9_Unterschale": 0.0,
+          "G9_Oberteil_einteilig": 0.0
+        }
+      },
+      {
+        "pin": 7,
+        "nominal_X_mm": 64.24,
+        "case_collision_mm3": {
+          "G9_Unterschale": 0.0,
+          "G9_Oberteil_einteilig": 0.0
+        }
+      },
+      {
+        "pin": 8,
+        "nominal_X_mm": 66.78,
+        "case_collision_mm3": {
+          "G9_Unterschale": 0.0,
+          "G9_Oberteil_einteilig": 0.0
+        }
+      },
+      {
+        "pin": 9,
+        "nominal_X_mm": 69.32,
+        "case_collision_mm3": {
+          "G9_Unterschale": 0.0,
+          "G9_Oberteil_einteilig": 0.0
+        }
+      },
+      {
+        "pin": 10,
+        "nominal_X_mm": 71.86,
+        "case_collision_mm3": {
+          "G9_Unterschale": 0.0,
+          "G9_Oberteil_einteilig": 0.0
+        }
+      },
+      {
+        "pin": 11,
+        "nominal_X_mm": 74.4,
+        "case_collision_mm3": {
+          "G9_Unterschale": 0.0,
+          "G9_Oberteil_einteilig": 0.0
+        }
+      },
+      {
+        "pin": 12,
+        "nominal_X_mm": 76.94,
+        "case_collision_mm3": {
+          "G9_Unterschale": 0.0,
+          "G9_Oberteil_einteilig": 0.0
+        }
+      }
+    ],
+    "physical_operation_tested": false
+  },
+  "standard_cable_reference": {
+    "model": "Same Sky CBL-UA-UC-1",
+    "source": "https://www.sameskydevices.com/product/resource/cbl-ua-uc-1.pdf",
+    "Type_C_overmold_max_cross_section_mm": [
+      12.4,
+      6.6
+    ],
+    "overmold_length_mm": [
+      30.5,
+      31.5
+    ],
+    "cable_max_OD_mm": 5.65,
+    "USB_metal_shell_protrusion_mm": [
+      6.45,
+      6.85
+    ],
+    "source_sheet": 2,
+    "ESP_recess_from_outer_case_front_mm": 21.0,
+    "overmold_plus_strain_relief_projection_nominal_mm": 10.0,
+    "all_USB_C_cables_guaranteed": false,
+    "clone_USB_geometry_measured": false,
+    "case_collision_mm3": {
+      "1": {
+        "G9_Unterschale": 0.0,
+        "G9_Oberteil_einteilig": 0.0
+      },
+      "2": {
+        "G9_Unterschale": 0.0,
+        "G9_Oberteil_einteilig": 0.0
+      }
+    }
+  },
+  "upper_battery_cable_top_clearance_mm": 0.6
+}

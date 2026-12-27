@@ -1,0 +1,87 @@
+<div id="goldi-g9-view">
+  <style>
+    #goldi-g9-view{color:var(--foreground);font-family:inherit;min-width:0}
+    #goldi-g9-view .g9-heading{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px;padding-right:90px}
+    #goldi-g9-view .g9-viewport{width:100%;height:clamp(340px,58vw,530px);position:relative;touch-action:none;background:var(--background);border-radius:8px;overflow:hidden}
+    #goldi-g9-view canvas{display:block;width:100%;height:100%}
+    #goldi-g9-view .g9-caption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin:9px 0 15px}
+    #goldi-g9-view .g9-detail{min-height:44px;margin-top:12px;line-height:1.5}
+    #goldi-g9-view .g9-controls{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+    #goldi-g9-view .g9-controls>label{flex:1 1 190px;min-width:0}
+    #goldi-g9-view .g9-status{color:var(--muted-foreground)}
+  </style>
+  <div class="g9-heading"><h2>GOLDI Zentrale</h2><span class="text-small text-muted">G9 / C8 · VESA 75 · 113 × 110 × 35,4 mm</span></div>
+  <div class="g9-controls">
+    <label class="form-label">Explosionsansicht <output id="g9-amount" class="tabular-nums">0 %</output><input id="g9-explode" class="form-range" type="range" min="0" max="100" value="0" aria-label="Abstand der Explosionsansicht"></label>
+    <label class="form-label">Blickrichtung<select id="g9-angle" class="form-select"><option value="iso">Schrägansicht</option><option value="bottom">Unterseite / VESA 75</option><option value="left">LED-Seite links</option><option value="top">Draufsicht</option><option value="front">Anschlüsse vorn</option><option value="back">Obere Stirnseite: Power / SD / Akku</option></select></label>
+    <label class="form-check"><input id="g9-cover" class="form-check-input" type="checkbox"><span class="form-check-label">Deckel ausblenden</span></label>
+    <label class="form-check"><input id="g9-electronics" class="form-check-input" type="checkbox"><span class="form-check-label">Elektronik ausblenden</span></label>
+  </div>
+  <div id="g9-canvas" class="g9-viewport" role="img" aria-label="Drehbares räumliches Modell der Zentrale mit abhebbarem Deckel und Explosionsansicht"></div>
+  <div class="g9-caption text-small text-muted"><span>Ziehen: drehen · Mausrad: vergrößern</span><span id="g9-mode">Zusammengebaut</span></div>
+  <label class="form-label">Bauteil<select id="g9-part" class="form-select" aria-label="Bauteil hervorheben"><option value="">Gesamte Zentrale</option></select></label>
+  <div id="g9-detail" class="g9-detail text-small" aria-live="polite">Geschützte 18650 · OLED · fünf Statusanzeigen · B1/B2 · Hauptschalter</div>
+  <div class="g9-status text-small">SD / Power / Akku an der oberen Stirnseite · Mechanischer Prototyp · OLED-Höhe und Clone-USB-Positionen vor dem endgültigen Druck prüfen</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+<script>
+(()=>{
+ const root=document.getElementById('goldi-g9-view'), viewport=root.querySelector('#g9-canvas');
+ const data=__SCENE__;
+ const exp=root.querySelector('#g9-explode'),amount=root.querySelector('#g9-amount'),cover=root.querySelector('#g9-cover'),angle=root.querySelector('#g9-angle'),select=root.querySelector('#g9-part'),detail=root.querySelector('#g9-detail'),mode=root.querySelector('#g9-mode');
+ const electronics=root.querySelector('#g9-electronics');
+ const ws=window.openai?.widgetState;const saved=ws?.modelContent?.design?.includes('G9')?(ws.privateContent||{}):{};
+ exp.value=Math.max(0,Math.min(100,Number(saved.explode)||0));cover.checked=!!saved.cover;angle.value=['iso','bottom','left','top','front','back'].includes(saved.angle)?saved.angle:'back';
+ electronics.checked=!!saved.electronics;
+ let renderer;
+ try{renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,preserveDrawingBuffer:true});}catch(e){viewport.textContent='3D-Ansicht benötigt WebGL. Die Explosionszeichnung liegt zusätzlich als PDF und PNG bei.';return;}
+ renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));renderer.outputColorSpace=THREE.SRGBColorSpace;
+ viewport.appendChild(renderer.domElement);
+ const scene=new THREE.Scene(),camera=new THREE.OrthographicCamera(-100,100,100,-100,.1,2200);camera.up.set(0,0,1);
+ const hemi=new THREE.HemisphereLight(0xe4f0ff,0x35404b,2.1);scene.add(hemi);
+ const key=new THREE.DirectionalLight(0xffffff,2.5);key.position.set(-80,10,240);scene.add(key);
+ const fill=new THREE.DirectionalLight(0xf0f6ff,1.3);fill.position.set(160,160,50);scene.add(fill);
+ const rearLight=new THREE.DirectionalLight(0xf0f6ff,1.8);rearLight.position.set(0,-160,80);scene.add(rearLight);
+ const bottomLight=new THREE.DirectionalLight(0xe4f0ff,1.3);bottomLight.position.set(-70,30,-160);scene.add(bottomLight);
+ const group=new THREE.Group();scene.add(group);const meshes=[];
+ const toArray=(s,T)=>{const bytes=atob(s),a=new Uint8Array(bytes.length);for(let n=0;n<bytes.length;n++)a[n]=bytes.charCodeAt(n);return new T(a.buffer);};
+ for(const a of data){
+  const geometry=new THREE.BufferGeometry();geometry.setAttribute('position',new THREE.BufferAttribute(Float32Array.from(toArray(a.v,Int16Array),n=>n*.01),3));geometry.setIndex(new THREE.BufferAttribute(toArray(a.i,Uint16Array),1));geometry.computeVertexNormals();
+  const mat=new THREE.MeshStandardMaterial({color:a.color,roughness:['optics','window'].includes(a.kind)?.22:.66,metalness:['fasteners','electronics'].includes(a.kind)?.16:.02,transparent:['optics','window'].includes(a.kind),opacity:a.kind==='window'?.23:a.kind==='optics'?.7:1,side:THREE.DoubleSide});
+  const mesh=new THREE.Mesh(geometry,mat);mesh.userData=a;group.add(mesh);meshes.push(mesh);
+  const opt=document.createElement('option');opt.value=a.id;opt.textContent=a.id;select.appendChild(opt);
+ }
+ if(data.some(a=>a.id===saved.selected))select.value=saved.selected;
+ let az=-.72,el=.65,zoom=1,drag=null,renderQueued=false;
+ function setAngle(){zoom=1;if(angle.value==='top'){az=0;el=1.565;}else if(angle.value==='bottom'){az=0;el=-1.565;}else if(angle.value==='front'){az=0;el=.08;}else if(angle.value==='back'){az=Math.PI;el=.08;}else if(angle.value==='left'){az=-Math.PI/2;el=.25;}else{az=-1.25;el=.45;}}
+ setAngle();
+ function save(){window.openai?.setWidgetState?.({modelContent:{design:'GOLDI G9 on C8, VESA75',explosion_percent:Number(exp.value),selected_part:select.value||'assembly'},privateContent:{explode:Number(exp.value),cover:cover.checked,electronics:electronics.checked,angle:angle.value,selected:select.value}})?.catch(()=>{});}
+ function draw(){
+  renderQueued=false;const e=Number(exp.value)/100,hide=cover.checked;
+  for(const mesh of meshes){const a=mesh.userData;mesh.position.z=a.explode*e;const hideElectronics=electronics.checked&&(['pcb','electronics','oled','esp','battery','cell','led'].includes(a.kind)||a.id==='Platinenschrauben');mesh.visible=!(hideElectronics||(hide&&['lid','bezel','panel','window','fasteners'].includes(a.kind)&&a.explode>=112));mesh.material.emissive.setHex(select.value===a.id?0x18394b:0);}
+  const bounds=new THREE.Box3();for(const mesh of meshes)if(mesh.visible)bounds.expandByObject(mesh);
+  const target=bounds.getCenter(new THREE.Vector3()),w=Math.max(1,viewport.clientWidth),h=Math.max(1,viewport.clientHeight),aspect=w/h;
+  camera.position.copy(target).add(new THREE.Vector3(Math.sin(az)*Math.cos(el)*700,Math.cos(az)*Math.cos(el)*700,Math.sin(el)*700));camera.lookAt(target);
+  camera.updateMatrixWorld();let mx=0,my=0;
+  for(let ix=0;ix<2;ix++)for(let iy=0;iy<2;iy++)for(let iz=0;iz<2;iz++){
+    const v=new THREE.Vector3(ix?bounds.max.x:bounds.min.x,iy?bounds.max.y:bounds.min.y,iz?bounds.max.z:bounds.min.z).applyMatrix4(camera.matrixWorldInverse);mx=Math.max(mx,Math.abs(v.x));my=Math.max(my,Math.abs(v.y));
+  }
+  const half=Math.max(my,mx/aspect)*1.12/zoom;camera.left=-half*aspect;camera.right=half*aspect;camera.top=half;camera.bottom=-half;camera.updateProjectionMatrix();
+  const bg=getComputedStyle(root).getPropertyValue('--background').trim();scene.background=new THREE.Color(bg||'rgb(245,247,250)');
+  renderer.setSize(w,h,false);renderer.render(scene,camera);amount.textContent=exp.value+' %';mode.textContent=e>0?'Explosionsansicht · '+exp.value+' %':'Zusammengebaut';
+ }
+ function request(){if(!renderQueued){renderQueued=true;requestAnimationFrame(draw);}}
+ exp.addEventListener('input',request);exp.addEventListener('change',save);cover.addEventListener('change',()=>{request();save();});angle.addEventListener('change',()=>{setAngle();request();save();});
+ electronics.addEventListener('change',()=>{request();save();});
+ select.addEventListener('change',()=>{const a=data.find(a=>a.id===select.value);detail.textContent=a?a.detail:'Geschützte 18650 · OLED · fünf Statusanzeigen · B1/B2 · Hauptschalter';request();save();});
+ viewport.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,az,el};viewport.setPointerCapture(e.pointerId);});
+ viewport.addEventListener('pointermove',e=>{if(!drag)return;az=drag.az-(e.clientX-drag.x)*.008;el=Math.max(-1.565,Math.min(1.565,drag.el+(e.clientY-drag.y)*.007));request();});
+ viewport.addEventListener('pointerup',()=>{drag=null;});viewport.addEventListener('pointercancel',()=>{drag=null;});
+ viewport.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.max(.6,Math.min(3,zoom*Math.exp(-e.deltaY*.001)));request();},{passive:false});
+ new ResizeObserver(request).observe(viewport);new MutationObserver(request).observe(document.documentElement,{attributes:true,attributeFilter:['class','style']});
+ window.addEventListener('openai:set_globals',e=>{const incoming=e.detail?.globals?.widgetState;if(!incoming?.modelContent?.design?.includes('G9'))return;const state=incoming.privateContent;if(!state)return;exp.value=Math.max(0,Math.min(100,Number(state.explode)||0));cover.checked=!!state.cover;electronics.checked=!!state.electronics;if(['iso','bottom','left','top','front','back'].includes(state.angle))angle.value=state.angle;setAngle();request();});
+ // Local automation interface for deterministic image/PDF export and interaction checks.
+ window.goldiView={set:(state)=>{if('explode'in state)exp.value=state.explode;if('cover'in state)cover.checked=state.cover;if('electronics'in state)electronics.checked=state.electronics;if('angle'in state){angle.value=state.angle;setAngle();}if('az'in state)az=state.az;if('el'in state)el=state.el;draw();},render:draw,get:()=>({explode:Number(exp.value),cover:cover.checked,electronics:electronics.checked,angle:angle.value,parts:meshes.length,width:viewport.clientWidth,height:viewport.clientHeight}),project:(v)=>{const a=new THREE.Vector3(...v).project(camera);return{x:(a.x+1)/2,y:(1-a.y)/2};},image:()=>renderer.domElement.toDataURL('image/png')};
+ draw();root.dataset.ready='true';
+})();
+</script>

@@ -1,0 +1,7 @@
+﻿Teil,Menge,Material,Beschaffung
+G9_Unterschale.stl,1,PETG,Drucken
+G9_Oberteil_einteilig.stl,1,PETG,Drucken
+M3x25 Senkkopf 90deg D<=6mm,4,Metall,Zukauf
+M2x6 Kopf <=3.6mm,4,Nylon,Zukauf
+"M4 ISO7380-1 Linsenkopf D<=7.6mm H<=2.2mm, Laenge nach Untergrund",4,Metall,Optional Wand/Platte
+Fuesse und Kabelbinder,1,Kunststoff,Optional

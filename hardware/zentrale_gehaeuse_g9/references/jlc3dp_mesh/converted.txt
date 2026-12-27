@@ -1,0 +1,156 @@
+24
+SMT
+
+Diese Website ist auch auf Deutsch verfügbar. Wechseln Sie jetzt für ein lokalisiertes Erlebnis.
+
+Wechseln
+
+
+
+
+Holiday Notice: Some production lines and logistics partners will be off on January 1, 2027, while others remain operational. Please plan your orders accordingly to avoid delays.  Learn more>
+
+
+
+
+JLC3DP
+USD 
+Sign In
+
+Select Product
+
+3D Printing
+
+CNC Machining
+
+Mechatronic Parts
+
+Standard PCB/PCBA
+
+Advanced PCB/PCBA
+
+SMT Stencil
+
+Flex Heater
+
+PCB Layout
+
+Sheet Metal
+
+Online 3D Printing Quote
+3D Printing Guide >
+Upload History 
+ Upload 3D models
+File types: STL, STP, STEP, OBJ, 3MF. Wall thickness > 1.2mm, Thinnest part ≥ 0.8mm. Upload Instructions
+All uploads are secure and confidential.
+
+ Uploading weapons or parts containing export-controlled items which violates our terms of use will result in account disabled.
+
+Select All (2)
+ Batch Edit
+ Delete
+11.3×11×1.8 cm, Volume: 47.86 cm³
+G9_Unterschale.stl
+
+9600 Resin  White
+
+Sanding-General Sanding
+
+ Edit Specifications
+$3.73
+Detail >
+ 
+11.3×11×1.92 cm, Volume: 47.88 cm³
+G9_Oberteil_einteilig.stl
+
+9600 Resin  White
+
+Sanding-General Sanding
+
+ Edit Specifications
+$3.73
+Detail >
+ 
+Charge Details
+Total Price
+$7.46
+
+Additional charges may apply for special cases
+
+Order on JLCONE Desktop: Save $1–$20 Per Order
+Build Time
+Expedited: 1 day
+$8.72
+Standard: 3 days
+$7.46
+
+* The charges differ based on the build time.
+
+ I agree to JLC3DP's terms of use
+
+Submit Order SAVE TO CART
+Shipping Estimate
+$10.26
+Global Standard Direct Line
+8-10 business days
+Weight 
+0.3 kg
+Coupons 
+Save $300.00Save $200.00 
+Online Chat >
+Chat with our live agent for fast reply.
+Mon-Fri: 24 hours, Sat: 9am-6pm, GMT+8
+Email Us >
+Contact us at supportjlc3dp.com
+Typically reply within hours.
+Help Center >
+Get instant answers.
+24/7 Available.
+Products
+Stereolithography (SLA)
+Multi Jet Fusion (MJF)
+Selective Laser Melting (SLM)
+Fused Deposition Modeling (FDM)
+Selective Laser Sintering (SLS)
+White Jet Process (WJP)
+Binder Jetting (BJ)
+Urethane Casting
+Support
+Help Center
+Shipping Guide
+Community
+Payment Methods
+How to Order
+How to Track
+After-Sales Service
+Contact Us
+Company
+About Us
+ISO 9001:2015
+Security
+JLCAPI
+News
+Blog
+Cooperation
+Mechanical
+JLC3DP
+JLCCNC
+JLCMC
+Electronics
+EasyEDA
+JLCPCB
+JLCDFM
+LCSC
+OSHWLAB
+Order on JLCONE Desktop, Save $1–$20 Every Time
+Windows
+MAC
+Android
+IOS
+CONNECT WITH US
+© 2026 JLC3DP.COM All Rights Reserved.
+Privacy Policy
+Terms & Conditions
+Cookies Policy
+Cookies Settings
+Do Not Sell or Share My Personal Information

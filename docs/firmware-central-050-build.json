@@ -1,0 +1,74 @@
+{
+  "firmware": "0.5.0",
+  "target": "esp32s3-central",
+  "board_profile": "C8 / official ESP32-S3 DevKitC-1 mapping",
+  "status": "development-not-hardware-approved",
+  "built_utc": "2026-12-26T08:09:41.723997+00:00",
+  "flash_mib": 16,
+  "psram_mib": 8,
+  "psram_mode": "opi",
+  "application_slot_bytes": 4194304,
+  "ota_software_limit_bytes": 3145728,
+  "application_binary_bytes": 1639472,
+  "application_slot_free_bytes": 2554832,
+  "source_files_sha256": {
+    "BoundedQueue.h": "a7459d0b7384612a1dbe78d2007ecca33e288421a0185439195bcaba0be9f630",
+    "BTHomeValues.h": "9d17430dfb02508a86f33b8ba15b7e043bc6c8f00ef987dcc15836127fc3dd56",
+    "central.ino": "89d4463dd10d4470f3e1ca69b33686f0615e57aae06354002b59c82ffdc118f1",
+    "clock.cpp": "00a601184421e98c2470b0088416d473fb6ad2015ec9e4e7b072f5160178be36",
+    "configuration.cpp": "fa4f8f890632569b92304edc1a49c51653475d8dcd61f223af46a66971012c49",
+    "FlashFallback.cpp": "aa6da15ed9037186dfce98cd0e1a1eb260970b2cc7fc7ac4bc105228d75d7759",
+    "FlashFallback.h": "4f24eb2533c7bf5a0d837f4bdf6b2f23de19a8e2de4161e8bcfeadf36a6cdee8",
+    "FlashJournal.h": "e8fcd7513730b82a0be794bc1ac8935a4d93ef524c3663404720f8d1ece29b9f",
+    "FlashStore.h": "ea91b8c40afa4b2214aabd15950a0d53cf065e0bd0d0d48b828bf2262057d4ef",
+    "goldi.h": "d93fab925024aa9011fcff0b8a135b8929716cd36bf5e2db5d16c8cdec91b1f1",
+    "Hardware.h": "742e98213fec64217807defdf2e3f403512859aebf6066716d0b501b76369db3",
+    "InternalBudget.h": "228b2114b1ff082a0670986b5c77baf9d46a23305ac9f12e90329a319a8f3f17",
+    "InternalStorage.cpp": "35ef4c1ddc9810eddb1fb1dc85be4a87a517e0a50ea6908c5a8cdca3102f613c",
+    "InternalStorage.h": "6bb191e8594f1d753a5b95902dbead6943207b8e0338728aff3f7dfa3012ef5b",
+    "local.cpp": "1cbad02465d84e03141ed0686c9594010a3fcba4701245e5b0d95460bbda1025",
+    "ModuleProtocol.h": "b2f0edb534a3e613362cfca3b1638145f03b5502f6f758eb8fd091e018889673",
+    "modules.cpp": "1de7157cccefe2d793b87eebebf30de1cabd1ad8d490a2a4e8614e5c352b7418",
+    "network.cpp": "1b0cf371046384400a7dd5c9081d9285efcdb365d066a2d413204f513311602b",
+    "ota-public.pem": "5afde12ef2fffe5f5627cc3dba560a46d032fb875ad07d61501c3590668d40d1",
+    "ota.cpp": "a09be2f55941e985877d6446a8c0e3b1944e2bb039209542ef1e5740293a2561",
+    "ota_public_key.h": "3ba316945133bc6c715603c84428bf83a65ea4f007be6f424ee26ec0a1f124e1",
+    "outbox.cpp": "8ddf0772f73f6a0112c8fe6bef2127f1dfb74e451c9a333c431ed1d45c0e7db4",
+    "partitions.csv": "3518811ab709ffa1b311f814bc17cfc8858dce4a8e45db24a046773b87b49902",
+    "receiver.cpp": "0b0f929ae70a07aa83a9ef6439c3267fbf73fa08f4a39618b52db55dbdc2fb56",
+    "SDHardware.cpp": "6a8fa101cde8f9909e235c337ad3e5bdd8b7c347b474f7e0e5b806c51137af51",
+    "SdJournal.h": "c1d7990db5ea2d5339345c48bf97bbdb47df6466720ee238894070156363db3e",
+    "SdStore.cpp": "984cfc6b38af900c2fef90b872a05477918dddb713348e6ba4ccb088c5f25a98",
+    "SdStore.h": "63c0b73627e021ecedc11d4696daa59f28132834a01446297371b80d7e687bf0",
+    "SegmentJournal.h": "2b6eac0f18998990ff31b3ab1672aa52d751bd5f25a093c7e1469845fd91a248",
+    "settings_transport.cpp": "00dfcb606338d29eb73c1dd23ada8a6fdc1b1b6ebd49dfd5c3202d30b17422ee",
+    "StorageHandoff.h": "4809446f87522e8d909396b95c30b283c46d92986965276d38a9bd17a4bfcd21",
+    "web_assets.h": "14d7bf2cf5e452371fad7bff31f24f2d9df1ac8a790366770ac3245a1866de72"
+  },
+  "compiler_report": {
+    "application_bytes": 1639327,
+    "static_global_bytes": 58392
+  },
+  "artifacts": [
+    {
+      "file": "central.ino.bin",
+      "bytes": 1639472,
+      "sha256": "8c9fdaf9469ff2a8ddaa7e161b1f07023471a85ea7a00d9c434ad4239d57cc68"
+    },
+    {
+      "file": "central.ino.bootloader.bin",
+      "bytes": 20256,
+      "sha256": "95b966ad240a05bf8a804cd4519eebac5271b662e51417668da488652b7354bf"
+    },
+    {
+      "file": "central.ino.partitions.bin",
+      "bytes": 3072,
+      "sha256": "ca2f89a9727e5d492583eb0095d88f9c2333b527aa7ad017455376ba04db1cd7"
+    }
+  ],
+  "artifact_directory": "C:\\Users\\harzmann.EH-SYSTEMHAUS\\AppData\\Local\\goldi-dev\\releases\\central-0.5.0-dev-20261226T080941Z",
+  "hardware_tests_performed": false,
+  "workspace_matches_staging": true,
+  "ota_software_free_bytes": 1506256,
+  "build_log": "C:\\Users\\harzmann.EH-SYSTEMHAUS\\AppData\\Local\\goldi-dev\\central-050-build.log"
+}

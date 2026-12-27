@@ -1,0 +1,50 @@
+{
+  "checked_UTC": "2026-12-25T10:04:03.162254+00:00",
+  "source": "https://jlc3dp.com/3d-printing-quote",
+  "quotes": [
+    {
+      "technology": "SLA",
+      "material": "9600 Resin",
+      "color": "White",
+      "finish": "General Sanding",
+      "quantity_base": 5,
+      "quantity_lid": 5,
+      "base_USD": 18.65,
+      "lid_USD": 18.65,
+      "total_USD": 37.3,
+      "per_complete_case_USD": 7.46,
+      "standard_days": 3,
+      "promotional_price": false,
+      "supplier_thin_wall_warning": false,
+      "evidence": "final_white_qty5"
+    },
+    {
+      "technology": "SLA",
+      "material": "Imagine Black",
+      "color": "Black",
+      "finish": "General Sanding",
+      "quantity_base": 5,
+      "quantity_lid": 5,
+      "base_USD": 42.3,
+      "lid_USD": 42.3,
+      "total_USD": 84.6,
+      "per_complete_case_USD": 16.92,
+      "standard_days": 3,
+      "promotional_price": true,
+      "supplier_thin_wall_warning": false,
+      "evidence": "final_imagine_qty5"
+    }
+  ],
+  "shipping_included": false,
+  "taxes_included": false,
+  "order_placed": false,
+  "supplier_risk_accepted": false,
+  "file_hashes": {
+    "stl/G9_Oberteil_einteilig.stl": "5dfce825cc36b0a61894e05911043192eda60e7af48f96cd25751cafcd9c30b5",
+    "stl/G9_Unterschale.stl": "ea8ca587deb1556c3c582d39c1f75d5e153c132690897dd246aff93f5b5a9ac0",
+    "cad/G9_Oberteil_einteilig.step": "35201264cc679fbb3c4221cd8b3c6569689f6c20840fe6feb82101ed3c349293",
+    "cad/G9_Unterschale.step": "6dec55d81fa403d0c6db5f7582f867b4dd060cd49b5f7647fb2dbf7857750328"
+  },
+  "paint_quote_confirmed": false,
+  "shipping_note": "Displayed default destination not verified for user; shipping excluded."
+}

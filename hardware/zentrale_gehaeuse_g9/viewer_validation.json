@@ -1,0 +1,64 @@
+{
+  "offline_file_loaded": true,
+  "page_errors": [],
+  "explosion_slider_checked": true,
+  "part_selection_checked": true,
+  "different_renderings_checked": true,
+  "responsive_states": [
+    {
+      "width": 688,
+      "theme": "light",
+      "horizontal_overflow": false,
+      "explode": 55,
+      "cover": false,
+      "electronics": false,
+      "angle": "iso",
+      "parts": 28,
+      "height": 427
+    },
+    {
+      "width": 332,
+      "theme": "light",
+      "horizontal_overflow": false,
+      "explode": 55,
+      "cover": false,
+      "electronics": false,
+      "angle": "iso",
+      "parts": 28,
+      "height": 340
+    },
+    {
+      "width": 332,
+      "theme": "dark",
+      "horizontal_overflow": false,
+      "explode": 55,
+      "cover": false,
+      "electronics": false,
+      "angle": "iso",
+      "parts": 28,
+      "height": 340
+    },
+    {
+      "width": 292,
+      "theme": "light",
+      "horizontal_overflow": false,
+      "explode": 55,
+      "cover": false,
+      "electronics": false,
+      "angle": "iso",
+      "parts": 28,
+      "height": 340
+    },
+    {
+      "width": 292,
+      "theme": "dark",
+      "horizontal_overflow": false,
+      "explode": 55,
+      "cover": false,
+      "electronics": false,
+      "angle": "iso",
+      "parts": 28,
+      "height": 340
+    }
+  ]
+}

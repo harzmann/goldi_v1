@@ -1,0 +1,14 @@
+{
+  "victron": [
+    {"name":"SmartShunt","mac":"","key":"","record_type":2},
+    {"name":"SmartSolar","mac":"","key":"","record_type":1},
+    {"name":"Orion-Tr Smart","mac":"","key":"","record_type":4},
+    {"name":"BMV-712 Smart","mac":"","key":"","record_type":2}
+  ],
+  "eye":[
+    {"mac":"7C:D9:F4:11:C8:2C","name":"EYE 1"},
+    {"mac":"7C:D9:F4:11:00:A3","name":"EYE 2"}
+  ],
+  "beacons":[],
+  "modules":[]
+}

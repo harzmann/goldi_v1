@@ -1,0 +1,13 @@
+﻿Designator,MPN_or_specification,Footprint,Quantity
+J1,USB4085-GF-A,C8:USB,1
+JP1,Pin header 1x02 P2.54 + shunt,C8:JUMPER2,1
+J2,B2B-PH-K-S(LF)(SN),C8:JST_PH2,1
+SW1,PS-22F02LA,C8:PUSH_LATCH,1
+J4,1x22 P2.54 socket H8.5 drill1.0; cut-to-length permitted,C8:SOCKET22,1
+J5,1x22 P2.54 socket H8.5 drill1.0; cut-to-length permitted,C8:SOCKET22,1
+SW2,TC-6615-9.5-260G,C8:TACT_SIDE,1
+SW3,TC-6615-9.5-260G,C8:TACT_SIDE,1
+JP2,PZ254V-12-6P + 2 shunts,C8:JUMPER6,1
+J7,1x4 P2.54 socket H8.5 drill1.0; cut-to-length permitted,C8:OLED,1
+BT2,BH-18650-PC-E,C8:HOLDER18650,1
+JP3,2x3 P2.54 header + TWO shunts,C8:JUMPER6,1

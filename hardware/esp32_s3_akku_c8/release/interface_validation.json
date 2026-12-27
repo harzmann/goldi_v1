@@ -1,0 +1,11 @@
+{
+  "seven_user_GPIOs_preserved": true,
+  "J8_pin_order_checked": true,
+  "paired_battery_and_NTC_selection_checked": true,
+  "B1_B2_and_main_switch_checked": true,
+  "five_separate_LEDs_checked": true,
+  "charge_LED_domain_isolated_from_GPIO16": true,
+  "NTC_feedback_gate_isolation": true,
+  "boost_feedback_lower_resistor_below_100k": true,
+  "physical_tests_performed": false
+}

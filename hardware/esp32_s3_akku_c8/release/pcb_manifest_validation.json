@@ -1,0 +1,31 @@
+{
+  "pcb_manifest_pairs_checked": 327,
+  "pcb_pin_net_match": true,
+  "schematic_paths_match": true,
+  "socket_row_spacing_mm": 25.5,
+  "board_mm": [
+    100,
+    90,
+    1.6
+  ],
+  "copper_layers": 2,
+  "tracks_and_vias": 1556,
+  "ground_stitching_added_mm": [],
+  "placement_body_center_offset_mm": {
+    "J3": [
+      0,
+      0.45
+    ],
+    "J9": [
+      0,
+      0.45
+    ],
+    "J6": [
+      0,
+      -0.15
+    ]
+  },
+  "physical_tested": false,
+  "pin1_assembly_preview_required": true,
+  "source_router": "Freerouting 2.6.0; final KiCad DRC is authoritative"
+}
