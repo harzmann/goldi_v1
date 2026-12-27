@@ -1,13 +1,13 @@
 {
-  "image": "goldi:v1-1.0.3-docs",
-  "image_id": "sha256:fb59443d31f9090cffc5d44348e1b80d446249147c1fcc22763a1c5235ab117a",
-  "local_image_config_id": "sha256:ea66b39452a3a7a565e6f96d2ffedf114e7789c280fcc42e55e34f17729cb5b4",
+  "image": "goldi:v1-1.0.4-docs",
+  "image_id": "sha256:0dfda57ad4a360970817e38abff3abeb8888376edc8b552805fac4eaf036f2b0",
+  "local_image_config_id": "sha256:7532045b06197b91c0d6f4313c2a1608d7586736dc7af43bf06a144448894724",
   "image_layers_and_config_verified": true,
   "backup_verified": true,
-  "rollback_container": "goldi-api-before-v1-20261227T065811Z",
-  "files_verified": 61,
+  "rollback_container": "goldi-api-before-v1-20261227T070437Z",
+  "files_verified": 69,
   "public_files_verified": true,
   "unauthenticated_api": 401,
   "elena_http": 200,
-  "archive_sha256": "7e0df3f860941cffa8037e3e270d5ced33acdb7fec4528cc10b18c8c62483a85"
+  "archive_sha256": "1a3881c6bd7ec66d5dc3710eabf9c85baf5a34609f27bef6d1b42ee992b899b5"
 }

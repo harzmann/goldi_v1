@@ -1,0 +1,45 @@
+{
+  "release": "goldi_v1 documentation 1.0.4",
+  "source_commit": "086b685",
+  "scope": "Publish the same four energy-data screenshots as a 2x2 gallery in web UI documentation and public project area",
+  "pages": [
+    "https://goldi.fleeton.info/project/#web-ui-galerie",
+    "https://goldi.fleeton.info/project/web-ui.html"
+  ],
+  "checks": {
+    "readme_and_documentation_gallery_text_identical": true,
+    "four_source_and_published_image_hashes_identical": true,
+    "local_browser_2x2_desktop_and_mobile": true,
+    "https_browser_2x2_desktop_and_mobile": true,
+    "full_size_image_links_http_200_image_png": true,
+    "demo_data_documentation_available_locally": true,
+    "typescript_and_portal_build": true
+  },
+  "files_sha256": {
+    "docs/web-ui.md": "6d886dc92d524597ba5a0439420179c4ae7182d7e35f83068a17697173460526",
+    "tools/build_project_docs.py": "7f91bdef9286c2e3648962ec9659d867ae214f14711e2f39c61fb95194769a19",
+    "frontend/public/project/index.html": "b253f7da159db5e92938444fb5e82235c3484af3a143169b4feac1f34671c263",
+    "frontend/public/project/web-ui.html": "26042b4cf136e529f51b3d11d690daed0860a6e6885dd8c8a2c533b07b5e1eeb",
+    "frontend/public/project/demo-energie.html": "6436202b66aa2811265588e3ffd775963baa991c3deab3d3c06ac072ff315155",
+    "frontend/public/project/gallery.css": "80fcb995f3b30c8e59dc5960b7df6f72db568aa44d32452b5f1999880ef9d66a"
+  },
+  "screenshots_sha256": {
+    "overview": "bd153acf6307474ad826f2128e164769b90134d2a47c5e7002961b190910706b",
+    "tracking": "49536689689c2f0fba58f386eb4f6aa54141053c5310192cd945853cb1a3f2a3",
+    "energy": "fa8a5d8b6fb43105143f8e1f78f7eda2800dadfa0ff014573aade26b0d19f38c",
+    "local": "d449f7df25e9c9a043a1664e68cac7a711e975c86d1d8c32fb9b31b36df1b48d"
+  },
+  "deployment": {
+    "image": "goldi:v1-1.0.4-docs",
+    "image_id": "sha256:0dfda57ad4a360970817e38abff3abeb8888376edc8b552805fac4eaf036f2b0",
+    "local_image_config_id": "sha256:7532045b06197b91c0d6f4313c2a1608d7586736dc7af43bf06a144448894724",
+    "image_layers_and_config_verified": true,
+    "backup_verified": true,
+    "rollback_container": "goldi-api-before-v1-20261227T070437Z",
+    "files_verified": 69,
+    "public_files_verified": true,
+    "unauthenticated_api": 401,
+    "elena_http": 200,
+    "archive_sha256": "1a3881c6bd7ec66d5dc3710eabf9c85baf5a34609f27bef6d1b42ee992b899b5"
+  }
+}
