@@ -47,3 +47,7 @@ Aufbewahrung und GPS-Cache benötigen geplante Aufrufe von `python -m goldi.cli 
 ## Bestehendes goldi-Portal
 
 Die bisherige Installation unter `https://goldi.fleeton.info` wird mit ihrem bestehenden Geheimnisverzeichnis, Datenbankzugang und Port aktualisiert. Sie wird nicht durch die lokale Compose-Installation ersetzt. `deploy/deploy_current.py` überträgt das geprüfte Image per SSH, sichert die Datenbank, übernimmt die Containerkonfiguration und prüft ausgelieferte Dateien. Für SSH werden `GOLDI_SSH_CONFIG` und optional `GOLDI_SSH_HOST` verwendet. Bestehende Konten und 2FA bleiben erhalten; es wird kein Geräteupdate angelegt.
+
+## PDF zur Erstinbetriebnahme
+
+Die vorhandene [Anleitung zu Flashen und Erstinbetriebnahme](inbetriebnahme/goldi_flashen_erstinbetriebnahme_060.pdf) ist unverändert übernommen (14 Seiten, Standard 0.6.0 / Mini 0.6.0-mini.1). Sie behandelt Varianten, Flashen, Einrichtungsassistent und Funktionstest. Beschriebene Hilfsskripte und Binärdateien gehören zum ursprünglichen USB-Flashpaket; die PDF allein ist kein vollständiges Flashpaket. Dateizuordnung und Prüfsummen mit dem tatsächlich verwendeten Build abgleichen.

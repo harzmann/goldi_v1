@@ -30,15 +30,15 @@ Die Vorschau zeigt den USB-/SD-Testaufbau am Schraubklemmenboard. Ein Klick öff
 
 ### Web-UI im Überblick
 
-Aufnahmen aus Entwicklungsprüfungen mit synthetischen Testdaten. Die Ansichten zeigen das Webportal und die lokale Oberfläche der Zentrale; eingeblendete Versionsstände beziehen sich auf den jeweiligen Aufnahmezeitpunkt.
+Vier Ansichten mit fiktiven, realitätsnahen Energiedaten und variierenden Messreihen. Portal und lokale Zentrale zeigen dasselbe Beispiel: **18,6 A Solarstrom**, **12,68 V Fahrzeugbatterie**, **13,42 V Aufbaubatterie**, **7,4 A berechneter Entnahmestrom** und **1,88 kWh geschätzte Restenergie**. Bilder anklicken, um sie in voller Größe zu öffnen.
 
-| Fahrzeugübersicht, Positionskarte und Messwertverlauf | Geräte, Zentralen und Telematikverbindungen |
+| Übersicht: Fahrzeug, Solarstrom und Messwertverlauf | Tracking: fiktive Fahrt mit Positionsverlauf |
 | --- | --- |
-| [![Webportal mit Testcamper, Positionskarte, Sensordaten und Messwertverlauf](docs/screenshots/telemetry-overview.png)](docs/screenshots/telemetry-overview.png) | [![Webportal zur Verwaltung von Zentralen und Telematikverbindungen](docs/screenshots/telemetry-devices.png)](docs/screenshots/telemetry-devices.png) |
+| [![Übersicht mit plausiblen Energiewerten und Solarstromverlauf aus 97 Messpunkten](docs/screenshots/readme-overview.png)](docs/screenshots/readme-overview.png) | [![Tracking mit fiktiver Fahrt zwischen Friedrichshafen und Meersburg](docs/screenshots/readme-tracking.png)](docs/screenshots/readme-tracking.png) |
+| **Energie: Batterie- und Solardaten, Lade-/Entladeverlauf** | **Lokale Web-UI: äquivalente Werte direkt an der Zentrale** |
+| [![Energieseite mit Solarstrom, Batteriespannungen, Verbrauch und variierendem Nettostrom](docs/screenshots/readme-energy.png)](docs/screenshots/readme-energy.png) | [![Lokale Zentrale mit BMV-712-, SmartSolar- und berechneten Energiewerten](docs/screenshots/readme-local.png)](docs/screenshots/readme-local.png) |
 
-**Direkt an der Zentrale:** Die lokale Web-UI zeigt beispielsweise Spannung, Strom und Ladezustand eines Shunts sowie Speicher- und Verbindungszustände.
-
-[![Lokale Web-UI mit Test-Shunt, Energiewerten und SD-/Flash-Speicherdiagnose](docs/screenshots/device-pilot-live.png)](docs/screenshots/device-pilot-live.png)
+Die Berechnungen und die Abgrenzung zwischen BMV-712-Messwerten, Solarreglerdaten und eigener Energieabschätzung sind unter [Demodaten und Victron-Quellen](docs/screenshots/README.md) dokumentiert. Die Screenshots verwenden simulierte Antworten; sie sind kein Nachweis einer vollständigen Geräteanbindung für alle dargestellten Felder.
 
 [Beschreibung der Web-UI](docs/web-ui.md) · [Installationsanleitung](docs/installation.md)
 
@@ -46,6 +46,7 @@ Aufnahmen aus Entwicklungsprüfungen mit synthetischen Testdaten. Die Ansichten 
 
 - [Zentrale: Beschreibung, Layout, Stromlaufplan, Gehäuse und Firmware](docs/zentrale.md)
 - [Bebilderter Breadboardaufbau für die eigene Zentrale](docs/breadboard.md)
+- [PDF: Flashen und Erstinbetriebnahme, Standard/Mini 0.6.0](docs/inbetriebnahme/goldi_flashen_erstinbetriebnahme_060.pdf)
 - [Vorhandener C8-Verdrahtungsplan: 8 Seiten A3 quer](docs/verdrahtung/Verdrahtungsplan_C8_Schraubklemmenboard.pdf)
 - [Interaktive 3D-Ansicht mit Explosionsregler](hardware/zentrale_gehaeuse_g9/release/GOLDI_Zentrale_G9_Interaktiv.html) – herunterladen und im Browser öffnen; GitHub führt HTML nicht aus.
 - [Explosionszeichnung A3](hardware/zentrale_gehaeuse_g9/release/G9_Explosionszeichnung_A3.pdf)

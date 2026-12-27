@@ -3,7 +3,7 @@ import hashlib,json,os,subprocess,sys,tarfile,time,urllib.request,urllib.error
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
-IMAGE=os.environ.get('GOLDI_DEPLOY_IMAGE','goldi:v1-1.0.2-docs')
+IMAGE=os.environ.get('GOLDI_DEPLOY_IMAGE','goldi:v1-1.0.3-docs')
 
 def run(args,**kw):
     return subprocess.run(args,check=True,**kw)

@@ -89,3 +89,7 @@ Das Breadboard dient der Entwicklung am Tisch. Lose Jumper und Steckkontakte sin
 - [Eigene Standard-SD-Anbindung](../firmware/central/SDHardware.cpp), [Speicherverhalten](firmware-flash-fallback-050.md), [Mini-Pins zum Vergleich](../firmware/mini/MiniPins.h).
 - Die drei SVG-Illustrationen liegen unter `docs/images/breadboard-*.svg`. Sie lassen sich im Browser öffnen und drucken. Der Generator `tools/draw_breadboard.py` erhält die Bilder als bearbeitbare Projektquellen.
 - Es wurde kein physischer Aufbau durchgeführt. Alle offenen Hardwareprüfungen bleiben Bestandteil der eigenen Inbetriebnahme. Für Texte und eigene Bilder gelten [Copyright und Nutzungsbedingungen](../LICENSE).
+
+## PDF zur Erstinbetriebnahme
+
+Die vorhandene [Anleitung zu Flashen und Erstinbetriebnahme](inbetriebnahme/goldi_flashen_erstinbetriebnahme_060.pdf) ist unverändert übernommen (14 Seiten, Standard 0.6.0 / Mini 0.6.0-mini.1). Sie behandelt Varianten, Flashen, Einrichtungsassistent und Funktionstest. Beschriebene Hilfsskripte und Binärdateien gehören zum ursprünglichen USB-Flashpaket; die PDF allein ist kein vollständiges Flashpaket. Dateizuordnung und Prüfsummen mit dem tatsächlich verwendeten Build abgleichen.

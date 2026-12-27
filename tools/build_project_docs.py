@@ -13,8 +13,10 @@ DOC_NAMES=['zentrale','breadboard','web-ui','installation','nutzung','release-st
 for path in (ROOT/'docs/images').glob('breadboard-*.svg'):
     shutil.copyfile(path,PUBLIC/'images'/path.name)
 (PUBLIC/'verdrahtung').mkdir(exist_ok=True)
-for path in (ROOT/'docs/verdrahtung').iterdir():
-    if path.is_file():shutil.copyfile(path,PUBLIC/'verdrahtung'/path.name)
+for folder in ['verdrahtung','inbetriebnahme']:
+    (PUBLIC/folder).mkdir(exist_ok=True)
+    for path in (ROOT/'docs'/folder).iterdir():
+        if path.is_file():shutil.copyfile(path,PUBLIC/folder/path.name)
 for name in DOC_NAMES:
     text=(ROOT/'docs'/f'{name}.md').read_text(encoding='utf-8')
     shutil.copyfile(ROOT/'docs'/f'{name}.md',PUBLIC/f'{name}.md')

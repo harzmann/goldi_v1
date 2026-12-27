@@ -47,3 +47,7 @@ cd ..
 Das Windows-Skript erwartet Arduino CLI aus der Arduino-IDE-Installation, Arduino-ESP32 und Bibliotheken des eingerichteten Entwicklerprofils. `tools/build_mini_firmware.py` nennt die zusätzlichen Bibliotheken. `tools/build_assets.py` bettet den Geräte-Webbuild ein. Die generierte `web_assets.h` gehört nicht ins Repository. Der OTA-Public-Key ist ein öffentlicher Vertrauensanker; private Signaturschlüssel und Gerätegeheimnisse separat verwahren.
 
 Build ist kein Upload. Vor Installation Board und Zielprofil prüfen. Veröffentlichung im Portal und OTA-Auftrag sind gesonderte Schritte. Physische Hardwareabnahme steht aus.
+
+## PDF zur Erstinbetriebnahme
+
+Die vorhandene [Anleitung zu Flashen und Erstinbetriebnahme](inbetriebnahme/goldi_flashen_erstinbetriebnahme_060.pdf) ist unverändert übernommen (14 Seiten, Standard 0.6.0 / Mini 0.6.0-mini.1). Sie behandelt Varianten, Flashen, Einrichtungsassistent und Funktionstest. Beschriebene Hilfsskripte und Binärdateien gehören zum ursprünglichen USB-Flashpaket; die PDF allein ist kein vollständiges Flashpaket. Dateizuordnung und Prüfsummen mit dem tatsächlich verwendeten Build abgleichen.
