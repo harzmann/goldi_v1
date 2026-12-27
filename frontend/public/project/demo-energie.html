@@ -1,0 +1,82 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>goldi_v1 · demo-energie</title><style>body{font:17px/1.7 system-ui;max-width:1000px;margin:40px auto;padding:0 20px;background:#fff9ed;color:#29241c}a{color:#694000}pre{padding:1rem;background:#f1e7d3;overflow:auto}code{overflow-wrap:anywhere}table{border-collapse:collapse;display:block;overflow:auto}td,th{padding:8px;border:1px solid #aa9268}img{max-width:100%}.screenshot-grid{display:table;width:100%;table-layout:fixed;border-collapse:collapse;margin:24px 0}.screenshot-grid th,.screenshot-grid td{width:50%;padding:10px;border:1px solid #aa9268;vertical-align:top;overflow-wrap:anywhere}.screenshot-grid img{display:block;width:100%;max-width:100%;height:auto}.screenshot-grid a:focus-visible{outline:3px solid #694000;outline-offset:3px}@media(max-width:600px){.screenshot-grid th,.screenshot-grid td{padding:5px;font-size:12px}}</style><p><a href="./">Projektunterlagen</a> · <a href="https://github.com/harzmann/goldi_v1">Quellen (GitHub)</a></p><h1>README-Demonstration: Energie und Tracking</h1>
+<p>Die vier <code>readme-*.png</code> zeigen die tatsächlichen React-Oberflächen mit isolierten, synthetischen HTTP-Antworten. Sie sind keine Aufnahmen eines angeschlossenen Fahrzeugs und kein Nachweis bereits implementierter Victron-Telemetrie für sämtliche dargestellten Felder. <code>tools/capture_readme_demo.cjs</code> erzeugt alle vier Bilder reproduzierbar in 1600 × 1480 Pixeln. Es werden keine Produktionszugänge oder realen Fahrten verwendet.</p>
+<h2>Was der BMV-712 liefert</h2>
+<p>Nach dem <a href="https://www.victronenergy.com/media/pg/BMV-712_Smart/en/operation.html">Victron-Handbuch, Bedienung und Messwertübersicht</a> zeigt der Batteriemonitor Spannung, Nettostrom, Leistung, verbrauchte Ah, Ladezustand und geschätzte Restlaufzeit. Positiver Strom bedeutet Laden, negativer Strom Entladen. Der AUX-Eingang kann alternativ Starterbatteriespannung, Mittelpunktspannung oder mit entsprechendem Sensor Temperatur erfassen; im Beispiel ist Starterbatteriespannung gewählt. Restlaufzeit hängt von Last und eingestellter Entladegrenze ab. Sie ist keine direkte Restenergieangabe in kWh.</p>
+<p>Der Solar-Ladestrom gehört zum Solarregler. Die <a href="https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_75-10_up_to_100-20/en/monitoring.html">SmartSolar-Dokumentation</a> beschreibt Solarleistung, Batteriespannung und Ladestrom sowie den Tagesertrag. PV-Leistung und batterieseitige Ladeleistung sind durch Umwandlungsverluste nicht identisch. Die Beispieldaten verwenden einen SmartSolar MPPT 100/30.</p>
+<p>Gerätefähigkeiten, VictronConnect-Anzeige und tatsächlich über ein bestimmtes Protokoll verfügbare Daten sind zu unterscheiden. Der vorhandene goldi-BLE-Decoder liest bei Batteriemonitoren aktuell Spannung, Strom und SOC; er wird durch diese Dokumentationsänderung nicht um weitere Victron-Datensatzfelder erweitert. Die lokale Web-UI kann die zusätzlichen, ausdrücklich gelieferten Energiefelder anzeigen. Die Vorführantworten stellen sie bereit; Berechnungen und sonstige Felder werden nicht automatisch durch neue Firmwaretreiber erzeugt.</p>
+<h2>Gemeinsames Beispiel für Portal und lokale Zentrale</h2>
+<p>Fiktiver Sommernachmittag, 18.06.2026 um 14:30 MESZ. Aufbaubatterie als vereinfachtes LiFePO4-Modell mit 200 Ah und 12,8 V Nennspannung. Im gezeigten Bilanzzeitpunkt ist Solar die einzige Ladequelle; keine zusätzliche Landstrom- oder DC/DC-Ladung.</p>
+<table>
+<thead>
+<tr>
+<th>Größe</th>
+<th style="text-align: right;">Beispiel</th>
+<th>Herkunft / Rechnung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Solar-Ladestrom, batterieseitig</td>
+<td style="text-align: right;">18,6 A</td>
+<td>SmartSolar-Demo</td>
+</tr>
+<tr>
+<td>Fahrzeugbatterie</td>
+<td style="text-align: right;">12,68 V</td>
+<td>BMV-712 AUX-Demo</td>
+</tr>
+<tr>
+<td>Aufbaubatterie</td>
+<td style="text-align: right;">13,42 V</td>
+<td>BMV-712 Hauptbatterie-Demo</td>
+</tr>
+<tr>
+<td>Nettostrom Aufbaubatterie</td>
+<td style="text-align: right;">+11,2 A</td>
+<td>BMV-712-Demo, Laden</td>
+</tr>
+<tr>
+<td>Entnahmestrom</td>
+<td style="text-align: right;">7,4 A</td>
+<td>berechnet: 18,6 − 11,2</td>
+</tr>
+<tr>
+<td>Ladezustand</td>
+<td style="text-align: right;">73,5 %</td>
+<td>BMV-712-Demo</td>
+</tr>
+<tr>
+<td>Verbleibende Kapazität</td>
+<td style="text-align: right;">147 Ah</td>
+<td>vereinfachte Rechnung: 200 × 0,735</td>
+</tr>
+<tr>
+<td>Rechnerische Restenergie</td>
+<td style="text-align: right;">1,88 kWh</td>
+<td>200 Ah × 12,8 V × 0,735 / 1000</td>
+</tr>
+<tr>
+<td>Verbrauchte Kapazität</td>
+<td style="text-align: right;">−53 Ah</td>
+<td>vereinfachter Bezug auf 200 Ah voll</td>
+</tr>
+<tr>
+<td>Nettoleistung Batterie</td>
+<td style="text-align: right;">+150,3 W</td>
+<td>13,42 V × 11,2 A</td>
+</tr>
+<tr>
+<td>PV-Leistung</td>
+<td style="text-align: right;">263 W</td>
+<td>Demo, mit rund 5 % Umwandlungsverlust gegenüber 249,6 W Ladeleistung</td>
+</tr>
+</tbody>
+</table>
+<p>Die Energieabschätzung verwendet Nennspannung und SOC. Sie ist weder eine direkte BMV-Messung noch eine Garantie nutzbarer Energie bis zu einer bestimmten Abschaltgrenze. Batteriealterung, Temperatur, BMS, Wirkungsgrade und Verbraucher-Abschaltgrenzen sind im vereinfachten Modell nicht berücksichtigt. Entnahmestrom ist nur unter der genannten Systemgrenze aus den beiden Strömen bestimmbar.</p>
+<h2>Messreihen und Aufnahme</h2>
+<p>97 Werte im 15-Minuten-Raster über 24 Stunden zeigen Tageslicht, wechselnde Solarleistung, Nachtverbrauch und Lade-/Entladephasen. SOC wird rückwärts aus dem integrierten Nettostrom und der angenommenen Kapazität gebildet. Der Solar-Tagesertrag wird aus der PV-Leistungsreihe integriert. Fahrzeugbatteriespannung steigt während der fiktiven Fahrt auf Alternatorniveau und fällt anschließend auf Ruhespannung. Die Tracking-Karte verwendet einen schematischen Demoverlauf bei Friedrichshafen und Meersburg; keine real aufgezeichnete oder straßengenau geprüfte Fahrt.</p>
+<p>Alle Zahlen und Reihen stehen in <a href="readme-demo-data.json"><code>../readme-demo-data.json</code></a>. Bilder und Messdaten sind ausschließlich Demonstrationsmaterial.</p>
+<pre><code class="language-powershell">npm --prefix frontend run build
+npm --prefix frontend run build:device
+node tools/capture_readme_demo.cjs
+</code></pre></html>

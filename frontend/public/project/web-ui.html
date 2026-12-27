@@ -1,5 +1,34 @@
-<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>goldi_v1 · web-ui</title><style>body{font:17px/1.7 system-ui;max-width:1000px;margin:40px auto;padding:0 20px;background:#fff9ed;color:#29241c}a{color:#694000}pre{padding:1rem;background:#f1e7d3;overflow:auto}code{overflow-wrap:anywhere}table{border-collapse:collapse;display:block;overflow:auto}td,th{padding:8px;border:1px solid #aa9268}img{max-width:100%}</style><p><a href="./">Projektunterlagen</a> · <a href="https://github.com/harzmann/goldi_v1">Quellen (GitHub)</a></p><h1>Web-UI und Quellen</h1>
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>goldi_v1 · web-ui</title><style>body{font:17px/1.7 system-ui;max-width:1000px;margin:40px auto;padding:0 20px;background:#fff9ed;color:#29241c}a{color:#694000}pre{padding:1rem;background:#f1e7d3;overflow:auto}code{overflow-wrap:anywhere}table{border-collapse:collapse;display:block;overflow:auto}td,th{padding:8px;border:1px solid #aa9268}img{max-width:100%}.screenshot-grid{display:table;width:100%;table-layout:fixed;border-collapse:collapse;margin:24px 0}.screenshot-grid th,.screenshot-grid td{width:50%;padding:10px;border:1px solid #aa9268;vertical-align:top;overflow-wrap:anywhere}.screenshot-grid img{display:block;width:100%;max-width:100%;height:auto}.screenshot-grid a:focus-visible{outline:3px solid #694000;outline-offset:3px}@media(max-width:600px){.screenshot-grid th,.screenshot-grid td{padding:5px;font-size:12px}}</style><p><a href="./">Projektunterlagen</a> · <a href="https://github.com/harzmann/goldi_v1">Quellen (GitHub)</a></p><h1>Web-UI und Quellen</h1>
 <p>Das React-/TypeScript-Portal bietet Passwort und verpflichtende TOTP-Zweitbestätigung, Fahrzeugübersicht, Positionskarte und Tracking, Sensorhistorie, Energieanzeige, persönliche Widgets, Kunden-/Fahrzeugverwaltung, Bluetooth-Konfiguration und Zentralenwartung. Suche und kombinierbare Widgetfilter erleichtern größere Sensorlisten. Kunden- und Fahrzeugrechte werden zusätzlich in der API geprüft.</p>
+<h2>Vier Ansichten mit realistischen Demodaten</h2>
+<!-- screenshot-gallery:start -->
+<p>Vier Ansichten mit fiktiven, realitätsnahen Energiedaten und variierenden Messreihen. Portal und lokale Zentrale zeigen dasselbe Beispiel: <strong>18,6 A Solarstrom</strong>, <strong>12,68 V Fahrzeugbatterie</strong>, <strong>13,42 V Aufbaubatterie</strong>, <strong>7,4 A berechneter Entnahmestrom</strong> und <strong>1,88 kWh geschätzte Restenergie</strong>. Bilder anklicken, um sie in voller Größe zu öffnen.</p>
+<table class="screenshot-grid">
+<thead>
+<tr>
+<th>Übersicht: Fahrzeug, Solarstrom und Messwertverlauf</th>
+<th>Tracking: fiktive Fahrt mit Positionsverlauf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="screenshots/readme-overview.png"><img alt="Übersicht mit plausiblen Energiewerten und Solarstromverlauf aus 97 Messpunkten" src="screenshots/readme-overview.png" /></a></td>
+<td><a href="screenshots/readme-tracking.png"><img alt="Tracking mit fiktiver Fahrt zwischen Friedrichshafen und Meersburg" src="screenshots/readme-tracking.png" /></a></td>
+</tr>
+<tr>
+<td><strong>Energie: Batterie- und Solardaten, Lade-/Entladeverlauf</strong></td>
+<td><strong>Lokale Web-UI: äquivalente Werte direkt an der Zentrale</strong></td>
+</tr>
+<tr>
+<td><a href="screenshots/readme-energy.png"><img alt="Energieseite mit Solarstrom, Batteriespannungen, Verbrauch und variierendem Nettostrom" src="screenshots/readme-energy.png" /></a></td>
+<td><a href="screenshots/readme-local.png"><img alt="Lokale Zentrale mit BMV-712-, SmartSolar- und berechneten Energiewerten" src="screenshots/readme-local.png" /></a></td>
+</tr>
+</tbody>
+</table>
+<p>Die Berechnungen und die Abgrenzung zwischen BMV-712-Messwerten, Solarreglerdaten und eigener Energieabschätzung sind unter <a href="demo-energie.html">Demodaten und Victron-Quellen</a> dokumentiert. Die Screenshots verwenden simulierte Antworten; sie sind kein Nachweis einer vollständigen Geräteanbindung für alle dargestellten Felder.</p>
+<!-- screenshot-gallery:end -->
+
+<h2>Quellen und Build</h2>
 <table>
 <thead>
 <tr>
