@@ -12,6 +12,7 @@ SD-/Flash-Zwischenspeicher hält Messungen für die bestätigte HTTPS-Übertragu
 
 - [Zentrale: Beschreibung, Layout, Stromlaufplan, Gehäuse und Firmware](docs/zentrale.md)
 - [Bebilderter Breadboardaufbau für die eigene Zentrale](docs/breadboard.md)
+- [Vorhandener C8-Verdrahtungsplan: 8 Seiten A3 quer](docs/verdrahtung/Verdrahtungsplan_C8_Schraubklemmenboard.pdf)
 - [Interaktive 3D-Ansicht mit Explosionsregler](hardware/zentrale_gehaeuse_g9/release/GOLDI_Zentrale_G9_Interaktiv.html) – herunterladen und im Browser öffnen; GitHub führt HTML nicht aus.
 - [Explosionszeichnung A3](hardware/zentrale_gehaeuse_g9/release/G9_Explosionszeichnung_A3.pdf)
 - [Web-UI und Quellen](docs/web-ui.md)

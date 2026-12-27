@@ -2,6 +2,16 @@
 
 Diese Anleitung beschreibt einen modularen Tischaufbau für DIY-Anwender: zuerst ESP32-S3 mit USB, WLAN und Bluetooth, danach microSD als dauerhafter Messdatenspeicher. Er verwendet das vorhandene **Standard-Firmwareziel `central`**. C8-Platine, Akku-Lader und G9-Gehäuse werden dafür nicht benötigt. Der Aufbau ist eine dokumentierte Verdrahtungsvariante, noch kein physisch erprobter Referenzaufbau. Die Bilder sind eigene schematische Illustrationen, keine Fotos eines getesteten Geräts.
 
+## Vorhandener A3-Verdrahtungsplan
+
+[Original-Verdrahtungsplan C8 / Schraubklemmenboard als PDF herunterladen](verdrahtung/Verdrahtungsplan_C8_Schraubklemmenboard.pdf) – **8 Seiten, A3 quer (420 × 297 mm)**, unverändert aus dem bisherigen Projekt übernommen, Stand G1 vom 26.12.2026. Für A3-Ausgabe im Druckdialog das tatsächliche Papierformat wählen; verkleinerter A4-Druck ist nur eine Übersicht.
+
+![Vorhandene grafische USB-/SD-Verdrahtung des C8-Testaufbaus](verdrahtung/Verdrahtung_USB_SD.png)
+
+Der Plan enthält auf Seite 1 den USB-/SD-Aufbau am Schraubklemmenadapter, auf Seite 2 die vollständige C8-Signalverdrahtung, auf Seiten 3–7 die Detailgruppen und auf Seite 8 den ursprünglichen Stromlaufplan. [Gesamtanschluss als Grafik](verdrahtung/Verdrahtung_C8_Gesamtanschluss.png) und [alle Pinverbindungen als CSV](verdrahtung/C8_alle_Pinverbindungen.csv) liegen ebenfalls bei. Die unveränderten Dateiprüfsummen stehen im [Quellenvermerk](verdrahtung/source-manifest.json).
+
+**Die Varianten getrennt aufbauen:** Der A3-Plan zeigt den C8-gerechten SD-Zweig mit U3/TPS22919, Pull-ups, Serienwiderständen und geschalteter Versorgung über GPIO14. Die unten beschriebene vereinfachte Variante verwendet dagegen ein geeignetes, fertig beschaltetes 3,3-V-SD-Breakout direkt an 3V3; GPIO14 bleibt dabei frei. Die vollständige C8-Versorgung einschließlich Lader und Akkuwahl gehört auf geeignete gelötete Platinen. Die Pläne sind keine Freigabe für lose Verdrahtung der Leistungsschaltungen auf dem Breadboard. Angaben zur unveränderten damaligen Firmware 0.5.0 sind historische Funktionsgrenzen, kein Testnachweis der späteren 0.6.0-Firmware.
+
 ## Teile und Vorbereitung
 
 | Teil | Auswahl / Zweck |
@@ -65,7 +75,7 @@ Die Belegung stammt aus [`firmware/central/SDHardware.cpp`](../firmware/central/
 | Verdrahteter Kontakt, etwa Türschalter | Beispielsweise GPIO1 für einen eigenen Eingang vorsehen. Nur potentialfreien Kontakt mit geeigneter 3,3-V-Beschaltung und definiertem Pegel verwenden; Treiber, Entprellung und Messwertzuordnung müssen ergänzt werden. Die Standardfirmware liest diesen GPIO nicht automatisch als Kontaktsensor. |
 | Füllstandsgeber | Gebertyp zuerst festlegen: Widerstand, 0–10 V, 4–20 mA oder digital benötigen unterschiedliche Eingangsschaltungen und Auswertung. Keine universelle Direktverdrahtung zum GPIO; eigene Anpassung und Kalibrierung erforderlich. |
 | Relais / Schalter, etwa Licht | Beispielsweise GPIO2 als Logikausgang für ein geeignetes, 3,3-V-kompatibles Treiberinterface planen. Relaisversorgung, Freilauf-/Überspannungsschutz und abgesicherter Lastkreis gehören in eine dafür geeignete Schaltung außerhalb des Steckbretts. Eigene Firmwaretreiber, sicherer AUS-Zustand beim Start und Portal-/UI-Bedienung fehlen für eine allgemeine Relaissteuerung noch. |
-| OLED / RTC über I²C | GPIO8/SDA und GPIO9/SCL entsprechen der C8-Schnittstelle. Geräte nur mit passenden Logikpegeln und Pull-ups planen. Die Standardvariante initialisiert diese Erweiterungen derzeit nicht wie das abweichende Mini-Profil; eigene Treiberintegration ist nötig. |
+| OLED / RTC über I²C | System-I²C/RTC liegt bei C8 auf GPIO8/SDA und GPIO9/SCL; OLED hat GPIO17/SDA, GPIO18/SCL und GPIO15/OLED_EN. Geräte nur mit passenden Logikpegeln und Pull-ups planen. Die Standardvariante initialisiert diese Erweiterungen derzeit nicht wie das abweichende Mini-Profil; eigene Treiberintegration ist nötig. |
 
 Das Mini-Ziel hat eine andere Belegung und erwartet weitere B5-Hardware. Es ist kein Ersatzimage für diesen Standardaufbau. GPIO35–37 sind beim hier vorgesehenen OPI-Speicherprofil für Flash/PSRAM reserviert und bleiben unbenutzt. USB-, Boot- und sonstige intern verwendete Pins ebenfalls nicht ungeprüft umwidmen.
 

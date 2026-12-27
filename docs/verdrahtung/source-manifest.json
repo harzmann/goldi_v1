@@ -1,0 +1,47 @@
+{
+  "source_directory": "goldi/output/pdf/c8_verdrahtung_grafisch",
+  "source_revision": "G1, 26.12.2026",
+  "copied_without_modification": true,
+  "files": {
+    "Verdrahtungsplan_C8_Schraubklemmenboard.pdf": "a59f91253c31794fb04104ab75db537f3ef43de65df363752a2f7a762edd6c0d",
+    "Verdrahtung_USB_SD.png": "65cc2c1d74946c64ab279a27814a8adb170113e468858f45244009b01c8b6e5a",
+    "Verdrahtung_C8_Gesamtanschluss.png": "2d0391df49a184e26b321ce0993001ab7c346b202bf67afff212feb4086873ca",
+    "C8_alle_Pinverbindungen.csv": "8c56a4123e8e687999dc7c3b67db7dc239610dd65569e5e0a1bbd566aca615be",
+    "Pruefvermerk_G1.json": "f73c4d8f5d1866836d38a6d56a9411ede50d428db4b0193c862b92d155506ff4"
+  },
+  "pdf_pages": 8,
+  "page_sizes_mm": [
+    [
+      420.0,
+      297.0
+    ],
+    [
+      420.0,
+      297.0
+    ],
+    [
+      420.0,
+      297.0
+    ],
+    [
+      420.0,
+      297.0
+    ],
+    [
+      420.0,
+      297.0
+    ],
+    [
+      420.0,
+      297.0
+    ],
+    [
+      420.0,
+      297.0
+    ],
+    [
+      420.0,
+      297.0
+    ]
+  ]
+}

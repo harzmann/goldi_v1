@@ -1,4 +1,4 @@
-<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>goldi_v1 · installation</title><style>body{font:17px/1.7 system-ui;max-width:1000px;margin:40px auto;padding:0 20px;background:#fff9ed;color:#29241c}a{color:#694000}pre{padding:1rem;background:#f1e7d3;overflow:auto}code{overflow-wrap:anywhere}table{border-collapse:collapse;display:block;overflow:auto}td,th{padding:8px;border:1px solid #aa9268}img{max-width:100%}</style><p><a href="./">Projektunterlagen</a> · <a href="https://github.com/harzmann/goldi_v1">Quellen (privat)</a></p><h1>Installation und Docker</h1>
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>goldi_v1 · installation</title><style>body{font:17px/1.7 system-ui;max-width:1000px;margin:40px auto;padding:0 20px;background:#fff9ed;color:#29241c}a{color:#694000}pre{padding:1rem;background:#f1e7d3;overflow:auto}code{overflow-wrap:anywhere}table{border-collapse:collapse;display:block;overflow:auto}td,th{padding:8px;border:1px solid #aa9268}img{max-width:100%}</style><p><a href="./">Projektunterlagen</a> · <a href="https://github.com/harzmann/goldi_v1">Quellen (GitHub)</a></p><h1>Installation und Docker</h1>
 <p>Voraussetzungen: Git, Node.js mit npm, Python 3 für die Umgebungsdatei und Docker mit Compose. Befehle im Repositoryverzeichnis ausführen. Für lokale API-Entwicklung Python 3.13 passend zum vorhandenen Containerbasisimage verwenden; Abhängigkeiten stehen in <code>backend/requirements.lock.txt</code>.</p>
 <h2>Eigene lokale Installation</h2>
 <pre><code class="language-powershell">git clone https://github.com/harzmann/goldi_v1.git
@@ -10,7 +10,7 @@ cd ..
 python deploy/init_local.py
 docker compose --env-file .env -f deploy/compose.yaml up -d --build
 </code></pre>
-<p>Das private Repository erfordert eine GitHub-Zugriffsberechtigung. <code>init_local.py</code> erstellt einmalig <code>.env</code> mit zufälligem Datenbankpasswort und Fernet-Schlüssel; vorhandene Dateien werden nicht überschrieben. Datei nicht committen. Docker enthält Backend und fertiges Portal. PostgreSQL hat keinen veröffentlichten Port; das Portal bindet ausschließlich <code>127.0.0.1:8097</code>.</p>
+<p>Das Repository ist öffentlich zugänglich. <code>init_local.py</code> erstellt einmalig <code>.env</code> mit zufälligem Datenbankpasswort und Fernet-Schlüssel; vorhandene Dateien werden nicht überschrieben. Datei nicht committen. Docker enthält Backend und fertiges Portal. PostgreSQL hat keinen veröffentlichten Port; das Portal bindet ausschließlich <code>127.0.0.1:8097</code>.</p>
 <p>Ersten Administrator ohne Pilotfahrzeuge anlegen:</p>
 <pre><code class="language-powershell">docker compose --env-file .env -f deploy/compose.yaml exec api python /app/bootstrap_admin.py --email dein-konto@example.org
 docker compose --env-file .env -f deploy/compose.yaml exec api cat /data/initial-access.json

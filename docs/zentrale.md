@@ -6,6 +6,8 @@ Standardaufbau: C8-Träger (100 × 90 × 1,6 mm, zwei Kupferlagen), gestecktes E
 
 Die [bebilderte Breadboardanleitung](breadboard.md) führt vom USB-versorgten ESP32-S3-Grundaufbau zur Zentrale mit microSD. Sie enthält eine Teileliste, Verdrahtungsbilder, eine GPIO-Tabelle und Prüfungen für jede Aufbaustufe. Eigene Sensor- und Relaiserweiterungen werden mit ihren noch erforderlichen Treibern und Schutzschaltungen beschrieben.
 
+Der bereits vorhandene [C8-Verdrahtungsplan für das Schraubklemmenboard](verdrahtung/Verdrahtungsplan_C8_Schraubklemmenboard.pdf) ist mit acht Seiten in A3 quer unverändert übernommen. Er zeigt USB-/SD-Testaufbau, vollständige Signalverdrahtung, Detailgruppen und den C8-Stromlaufplan. Ergänzend stehen die [grafische USB-/SD-Verdrahtung](verdrahtung/Verdrahtung_USB_SD.png), der [Gesamtanschluss](verdrahtung/Verdrahtung_C8_Gesamtanschluss.png) und die [Pinverbindungsliste als CSV](verdrahtung/C8_alle_Pinverbindungen.csv) zur Verfügung. Originalstand G1 vom 26.12.2026; Varianten und damalige Firmwaregrenzen beachten.
+
 ## Elektronik und Layout
 
 - [C8-Hardwarebeschreibung und Anschlussbelegung](../hardware/esp32_s3_akku_c8/README.md)

@@ -23,8 +23,10 @@ const {chromium}=require(path.join(process.env.LOCALAPPDATA,'goldi-dev/browser/n
   const portal=await page.request.get(base+'/');assert.equal(portal.headers()['x-frame-options'],'DENY');
   await page.goto(base+'/project/breadboard.html');
   await page.getByRole('heading',{name:'Eigene Zentrale auf dem Breadboard',exact:true}).waitFor();
-  assert.equal(await page.locator('img').count(),3);
+  assert.equal(await page.locator('img').count(),4);
   await page.waitForFunction(()=>[...document.images].every(img=>img.complete&&img.naturalWidth>0));
+  const plan=await page.request.get(base+'/project/verdrahtung/Verdrahtungsplan_C8_Schraubklemmenboard.pdf');
+  assert.equal(plan.status(),200);assert((await plan.body()).subarray(0,5).toString()==='%PDF-');
   for(const viewport of [{width:1440,height:1000},{width:390,height:844}]){
    await page.setViewportSize(viewport);assert(!await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth));
    await page.screenshot({path:`docs/screenshots/breadboard-${viewport.width===390?'mobile':'desktop'}.png`,fullPage:true});

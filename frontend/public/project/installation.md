@@ -15,7 +15,7 @@ python deploy/init_local.py
 docker compose --env-file .env -f deploy/compose.yaml up -d --build
 ```
 
-Das private Repository erfordert eine GitHub-Zugriffsberechtigung. `init_local.py` erstellt einmalig `.env` mit zufälligem Datenbankpasswort und Fernet-Schlüssel; vorhandene Dateien werden nicht überschrieben. Datei nicht committen. Docker enthält Backend und fertiges Portal. PostgreSQL hat keinen veröffentlichten Port; das Portal bindet ausschließlich `127.0.0.1:8097`.
+Das Repository ist öffentlich zugänglich. `init_local.py` erstellt einmalig `.env` mit zufälligem Datenbankpasswort und Fernet-Schlüssel; vorhandene Dateien werden nicht überschrieben. Datei nicht committen. Docker enthält Backend und fertiges Portal. PostgreSQL hat keinen veröffentlichten Port; das Portal bindet ausschließlich `127.0.0.1:8097`.
 
 Ersten Administrator ohne Pilotfahrzeuge anlegen:
 

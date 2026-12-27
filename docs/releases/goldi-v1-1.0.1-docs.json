@@ -1,0 +1,35 @@
+{
+  "release": "goldi_v1 documentation 1.0.1",
+  "source_commit": "b427b91",
+  "scope": "README target audience and final usage section; illustrated standard breadboard guide",
+  "application_source_files_unchanged": 92,
+  "checks": [
+    "README usage section last",
+    "Markdown links resolve",
+    "SVG XML valid",
+    "TypeScript and portal build passed",
+    "Local actual-API browser test: 3D viewer and three breadboard images, desktop/mobile"
+  ],
+  "documentation_sha256": {
+    "README.md": "1cecdb0c4a7a15d1fd74463fc4c82f8632ae8166236313684ef18ad0acf8c034",
+    "docs/zentrale.md": "046b4ab09ab9fad03bbf84c1420bd07e9fb0d61f1acec566b210a9a10a0b7a48",
+    "docs/breadboard.md": "e242b3320119958c11c34b0701451d0f4146061303a7271c67a2887580fd23c2",
+    "docs/images/breadboard-01-basis.svg": "f7a655e7db46b82ef65340a504b5fc678ee5c7dd7916764c1ef4d5fb0be745bd",
+    "docs/images/breadboard-02-sd.svg": "dfbd0b1e81ffb77ceb0d45e017eef03ce6fa9cd46ce2bf21c20a90f00216f7e3",
+    "docs/images/breadboard-03-erweiterungen.svg": "d9e8f8af1d506c44e2c5d3e80090f9d719229556d5f3efd854b7268419d1fa4e"
+  },
+  "hardware_assembly_performed": false,
+  "deployment": {
+    "image": "goldi:v1-1.0.1-docs",
+    "image_id": "sha256:a036377b3a91865e79a0055b3405675d088c5e3209aca2eca5754ba6f7179f3e",
+    "local_image_config_id": "sha256:5b14640b18ad263aa94cbc4638481cc9ae56533d411feee08901fc0e192b434d",
+    "image_layers_and_config_verified": true,
+    "backup_verified": true,
+    "rollback_container": "goldi-api-before-v1-20261227T061711Z",
+    "files_verified": 53,
+    "public_files_verified": true,
+    "unauthenticated_api": 401,
+    "elena_http": 200,
+    "archive_sha256": "cc012ff408f37ef2196bd3034bf162b2473f9df4d21612877357d143943b3189"
+  }
+}

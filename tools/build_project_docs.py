@@ -12,6 +12,9 @@ DOC_NAMES=['zentrale','breadboard','web-ui','installation','nutzung','release-st
 (PUBLIC/'images').mkdir(exist_ok=True)
 for path in (ROOT/'docs/images').glob('breadboard-*.svg'):
     shutil.copyfile(path,PUBLIC/'images'/path.name)
+(PUBLIC/'verdrahtung').mkdir(exist_ok=True)
+for path in (ROOT/'docs/verdrahtung').iterdir():
+    if path.is_file():shutil.copyfile(path,PUBLIC/'verdrahtung'/path.name)
 for name in DOC_NAMES:
     text=(ROOT/'docs'/f'{name}.md').read_text(encoding='utf-8')
     shutil.copyfile(ROOT/'docs'/f'{name}.md',PUBLIC/f'{name}.md')
@@ -20,13 +23,14 @@ for name in DOC_NAMES:
         value=html.unescape(match[1])
         if value.startswith(('https:','http:','#')):return match[0]
         filename=Path(value).name
-        if (PUBLIC/filename).is_file() and not filename.endswith('.md'):target=filename
+        if not value.startswith('..') and (PUBLIC/value).is_file() and not filename.endswith('.md'):target=value
+        elif (PUBLIC/filename).is_file() and not filename.endswith('.md'):target=filename
         elif filename in [n+'.md' for n in DOC_NAMES]:target=filename[:-3]+'.html'
         elif filename=='LICENSE':target='LICENSE.txt'
         else:target=urljoin('https://github.com/harzmann/goldi_v1/blob/main/docs/',value)
         return 'href="'+html.escape(target,quote=True)+'"'
     body=re.sub(r'href="([^"]+)"',link,body)
-    page='<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>goldi_v1 · '+name+'</title><style>'+STYLE+'</style><p><a href="./">Projektunterlagen</a> · <a href="https://github.com/harzmann/goldi_v1">Quellen (privat)</a></p>'+body+'</html>'
+    page='<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>goldi_v1 · '+name+'</title><style>'+STYLE+'</style><p><a href="./">Projektunterlagen</a> · <a href="https://github.com/harzmann/goldi_v1">Quellen (GitHub)</a></p>'+body+'</html>'
     (PUBLIC/f'{name}.html').write_text(page,encoding='utf-8')
 for name in ['LICENSE','COPYRIGHT.md','THIRD_PARTY_NOTICES.md']:
     shutil.copyfile(ROOT/name,PUBLIC/('LICENSE.txt' if name=='LICENSE' else name))

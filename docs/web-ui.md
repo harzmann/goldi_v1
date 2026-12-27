@@ -13,4 +13,4 @@ Das React-/TypeScript-Portal bietet Passwort und verpflichtende TOTP-Zweitbestä
 
 Die lokale Geräteoberfläche wird komprimiert in die Firmware eingebettet. Das Portal liefert der Python-Dienst aus. Der Docker-Container enthält Portal und Backend; ein Browser braucht keine Node-Installation.
 
-[Installation](installation.md), [Nutzung](nutzung.md). Projektunterlagen sind im ausgelieferten Portal unter `/project/` erreichbar; Copyright und Nutzungsbedingungen sind im Portal-Fußbereich verlinkt. Die vollständigen Quellen liegen im privaten GitHub-Repository `harzmann/goldi_v1`.
+[Installation](installation.md), [Nutzung](nutzung.md). Projektunterlagen sind im ausgelieferten Portal unter `/project/` erreichbar; Copyright und Nutzungsbedingungen sind im Portal-Fußbereich verlinkt. Die vollständigen Quellen liegen im öffentlichen GitHub-Repository `harzmann/goldi_v1`.
