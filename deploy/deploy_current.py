@@ -3,12 +3,13 @@ import hashlib,json,os,subprocess,sys,tarfile,time,urllib.request,urllib.error
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
-IMAGE='goldi:v1-1.0.0'
+IMAGE=os.environ.get('GOLDI_DEPLOY_IMAGE','goldi:v1-1.0.0')
 
 def run(args,**kw):
     return subprocess.run(args,check=True,**kw)
 
 def main():
+    if not IMAGE.startswith('goldi:'):raise SystemExit('Expected a goldi image tag')
     config=os.environ.get('GOLDI_SSH_CONFIG')
     if not config:raise SystemExit('Set GOLDI_SSH_CONFIG to your existing SSH configuration')
     host=os.environ.get('GOLDI_SSH_HOST','elena-pilot')

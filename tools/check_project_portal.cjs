@@ -21,6 +21,14 @@ const {chromium}=require(path.join(process.env.LOCALAPPDATA,'goldi-dev/browser/n
   }
   const response=await page.request.get(base+'/api/vehicles');assert.equal(response.status(),401);
   const portal=await page.request.get(base+'/');assert.equal(portal.headers()['x-frame-options'],'DENY');
+  await page.goto(base+'/project/breadboard.html');
+  await page.getByRole('heading',{name:'Eigene Zentrale auf dem Breadboard',exact:true}).waitFor();
+  assert.equal(await page.locator('img').count(),3);
+  await page.waitForFunction(()=>[...document.images].every(img=>img.complete&&img.naturalWidth>0));
+  for(const viewport of [{width:1440,height:1000},{width:390,height:844}]){
+   await page.setViewportSize(viewport);assert(!await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth));
+   await page.screenshot({path:`docs/screenshots/breadboard-${viewport.width===390?'mobile':'desktop'}.png`,fullPage:true});
+  }
   assert.deepEqual(errors,[]);console.log('Project links, 3D explosion controls, CSP, responsive layouts and authentication verified');
  }finally{await browser.close()}
 })().catch(error=>{console.error(error);process.exit(1)});

@@ -8,15 +8,20 @@ ROOT=Path(__file__).resolve().parents[1]
 PUBLIC=ROOT/'frontend/public/project'
 PUBLIC.mkdir(parents=True,exist_ok=True)
 STYLE="body{font:17px/1.7 system-ui;max-width:1000px;margin:40px auto;padding:0 20px;background:#fff9ed;color:#29241c}a{color:#694000}pre{padding:1rem;background:#f1e7d3;overflow:auto}code{overflow-wrap:anywhere}table{border-collapse:collapse;display:block;overflow:auto}td,th{padding:8px;border:1px solid #aa9268}img{max-width:100%}"
-for name in ['zentrale','web-ui','installation','nutzung','release-status']:
+DOC_NAMES=['zentrale','breadboard','web-ui','installation','nutzung','release-status']
+(PUBLIC/'images').mkdir(exist_ok=True)
+for path in (ROOT/'docs/images').glob('breadboard-*.svg'):
+    shutil.copyfile(path,PUBLIC/'images'/path.name)
+for name in DOC_NAMES:
     text=(ROOT/'docs'/f'{name}.md').read_text(encoding='utf-8')
+    shutil.copyfile(ROOT/'docs'/f'{name}.md',PUBLIC/f'{name}.md')
     body=markdown.markdown(text,extensions=['tables','fenced_code'])
     def link(match):
         value=html.unescape(match[1])
         if value.startswith(('https:','http:','#')):return match[0]
         filename=Path(value).name
         if (PUBLIC/filename).is_file() and not filename.endswith('.md'):target=filename
-        elif filename in ['zentrale.md','web-ui.md','installation.md','nutzung.md','release-status.md']:target=filename[:-3]+'.html'
+        elif filename in [n+'.md' for n in DOC_NAMES]:target=filename[:-3]+'.html'
         elif filename=='LICENSE':target='LICENSE.txt'
         else:target=urljoin('https://github.com/harzmann/goldi_v1/blob/main/docs/',value)
         return 'href="'+html.escape(target,quote=True)+'"'

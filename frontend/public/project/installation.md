@@ -34,6 +34,10 @@ In `.env` `GOLDI_ENV=production` und `GOLDI_PUBLIC_URL=https://dein-host.example
 
 `GPS_SERVER_KEY` ist optional; ohne gültigen Anbieterzugang keine GPS-Server-Daten. Geräte für direkten Transport getrennt provisionieren. OTA benötigt den passenden öffentlichen Vertrauensanker und separat verwahrte private Signaturschlüssel. Die mitgelieferten öffentlichen Schlüssel gehören zum übernommenen Pilotstand und müssen bei einer unabhängigen eigenen Installation durch eigene Vertrauensanker ersetzt werden.
 
+## Dokumentation neu erzeugen
+
+Nach Änderungen an Projekttexten `python -m pip install -r tools/requirements-docs.txt` und `python tools/build_project_docs.py` ausführen, anschließend den Portalbuild erneuern. Der Gerätebuild übernimmt keine öffentlichen Projektdateien.
+
 ## Betrieb und Aktualisierung
 
 Datenbank und `/data` liegen in benannten Docker-Volumes. `.env` mit dem Verschlüsselungsschlüssel zusammen mit Datenbank und Gerätedaten sichern. `docker compose ... down` erhält Volumes; `down -v` würde sie löschen. Vor Updates PostgreSQL-Dump und Wiederherstellbarkeit prüfen. Anschließend Portal neu bauen und `up -d --build` ausführen. Additive Datenbankinitialisierung erfolgt beim API-Start. Bei Fehlern vor Schreibbetrieb zum gesicherten Stand zurückkehren.

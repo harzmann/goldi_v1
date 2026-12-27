@@ -2,6 +2,10 @@
 
 Standardaufbau: C8-Träger (100 × 90 × 1,6 mm, zwei Kupferlagen), gestecktes ESP32-S3-DevKit mit 16 MiB Flash / 8 MiB OPI-PSRAM, OLED, microSD, RTC, Fuel-Gauge und G9-Gehäuse (113 × 110 × 35,4 mm). Bluetooth erfasst freigegebene Sensoren; WLAN verbindet lokale Bedienung und HTTPS-Portaltransport.
 
+## Individueller Aufbau auf dem Breadboard
+
+Die [bebilderte Breadboardanleitung](breadboard.md) führt vom USB-versorgten ESP32-S3-Grundaufbau zur Zentrale mit microSD. Sie enthält eine Teileliste, Verdrahtungsbilder, eine GPIO-Tabelle und Prüfungen für jede Aufbaustufe. Eigene Sensor- und Relaiserweiterungen werden mit ihren noch erforderlichen Treibern und Schutzschaltungen beschrieben.
+
 ## Elektronik und Layout
 
 - [C8-Hardwarebeschreibung und Anschlussbelegung](../hardware/esp32_s3_akku_c8/README.md)

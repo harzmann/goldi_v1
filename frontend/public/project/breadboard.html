@@ -1,0 +1,162 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>goldi_v1 · breadboard</title><style>body{font:17px/1.7 system-ui;max-width:1000px;margin:40px auto;padding:0 20px;background:#fff9ed;color:#29241c}a{color:#694000}pre{padding:1rem;background:#f1e7d3;overflow:auto}code{overflow-wrap:anywhere}table{border-collapse:collapse;display:block;overflow:auto}td,th{padding:8px;border:1px solid #aa9268}img{max-width:100%}</style><p><a href="./">Projektunterlagen</a> · <a href="https://github.com/harzmann/goldi_v1">Quellen (privat)</a></p><h1>Eigene Zentrale auf dem Breadboard</h1>
+<p>Diese Anleitung beschreibt einen modularen Tischaufbau für DIY-Anwender: zuerst ESP32-S3 mit USB, WLAN und Bluetooth, danach microSD als dauerhafter Messdatenspeicher. Er verwendet das vorhandene <strong>Standard-Firmwareziel <code>central</code></strong>. C8-Platine, Akku-Lader und G9-Gehäuse werden dafür nicht benötigt. Der Aufbau ist eine dokumentierte Verdrahtungsvariante, noch kein physisch erprobter Referenzaufbau. Die Bilder sind eigene schematische Illustrationen, keine Fotos eines getesteten Geräts.</p>
+<h2>Teile und Vorbereitung</h2>
+<table>
+<thead>
+<tr>
+<th>Teil</th>
+<th>Auswahl / Zweck</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ESP32-S3-DevKitC-1 mit Stiftleisten</td>
+<td>N16R8: 16 MiB Flash, 8 MiB OPI-PSRAM, passend zum Standardziel</td>
+</tr>
+<tr>
+<td>Zwei seitlich angeordnete Breadboards oder geeigneter Breakout-Adapter</td>
+<td>Beide Pinreihen müssen erreichbar sein; ein breites DevKit verdeckt auf einem einzelnen Steckbrett oft die Anschlusslöcher</td>
+</tr>
+<tr>
+<td>USB-Datenkabel und USB-Versorgung</td>
+<td>Für Programmierung und Betrieb am Tisch; zum tatsächlichen Board passende Buchse wählen</td>
+</tr>
+<tr>
+<td>Kurze Jumperleitungen und Multimeter</td>
+<td>Verbindungen und Versorgung vor dem Einschalten prüfen</td>
+</tr>
+<tr>
+<td>Optional: microSD-SPI-Breakout und microSD-Karte</td>
+<td>Ausdrücklich für <strong>3,3 V Versorgung und 3,3 V Logik</strong> geeignet; keine ungeprüfte 5-V-Adapterplatine mit vorgeschaltetem Spannungsregler verwenden</td>
+</tr>
+<tr>
+<td>Optional: 100 nF keramisch und etwa 47–100 µF Stützkondensator</td>
+<td>Nahe am SD-Modul zwischen 3V3 und GND, sofern nicht bereits ausreichend vorhanden; beim Elko Polarität beachten</td>
+</tr>
+<tr>
+<td>Optional: unterstützte Bluetooth-Sensoren</td>
+<td>Ohne zusätzliche GPIO-Verdrahtung, nach Gerätevorlage einrichten</td>
+</tr>
+</tbody>
+</table>
+<p>Board-Aufdruck, Modulvariante und tatsächliche Pinbelegung prüfen. Ein ESP32, ESP32-C3 oder ESP32-S3 mit anderem Speicherprofil ist kein austauschbarer Ersatz. Die nachfolgenden Zahlen sind <strong>GPIO-Nummern</strong>, keine Breadboard-Reihen und keine fortlaufenden Stiftleistennummern. Hersteller und Clones können abweichende Geometrien und USB-Buchsen besitzen.</p>
+<h2>1. Grundaufbau mit USB</h2>
+<p><img alt="Grundaufbau mit zwei Steckbrettern und USB-versorgtem ESP32-S3" src="images/breadboard-01-basis.svg" /></p>
+<ol>
+<li>USB abziehen. Beide Breadboards stabil nebeneinander befestigen. Das DevKit so einsetzen beziehungsweise über einen Breakout anschließen, dass seine Pinreihen elektrisch getrennt und erreichbar sind. Nicht beide Reihen auf dieselbe intern verbundene Kontaktgruppe setzen. Antennenbereich freihalten.</li>
+<li>Noch keine externen Module anschließen. USB ist in dieser Aufbaustufe die einzige Einspeisung. 5V- und 3V3-Stiftleistenpins nicht zusätzlich speisen. Plus-/Minus-Markierungen auf Breadboards legen keine Spannung fest; manche Stromschienen sind in der Mitte unterbrochen. Verbindungen mit dem Multimeter prüfen.</li>
+<li>Standard-Firmware nach <a href="https://github.com/harzmann/goldi_v1/blob/main/docs/zentrale.md#firmware-und-build">Zentralenbeschreibung</a> bauen. Beim Flashen die zum Build gehörenden Bootloader-, Partitions- und Anwendungsdateien mit ihren tatsächlichen Build-Offsets verwenden; die Anwendungs-BIN nicht als vollständiges Image ab Adresse 0 schreiben. Das Buildskript selbst führt keinen Upload aus. Flashen erst nach Prüfung der Modulvariante mit Arduino IDE/CLI oder dem zum Build passenden ESP-Flashtool.</li>
+<li>USB anschließen und die Ersteinrichtung gemäß Geräteoberfläche durchführen: WLAN-Zugang, individuelles lokales Passwort und Zweitfaktor, optional Portalzuordnung. Geheimnisse außerhalb von Git sichern. Details: <a href="nutzung.html">Nutzung</a>.</li>
+<li>Lokale Anmeldung und Erkennung eines unterstützten BLE-Sensors prüfen. Ohne SD ist die SD-Historie nicht verfügbar; die Firmware meldet den fehlenden primären Speicher und verwendet bei funktionsfähigem internen Dateisystem ihren begrenzten Flash-Rückfallpuffer. Das ist keine SD-Vollfunktion.</li>
+</ol>
+<p><strong>Prüfpunkt:</strong> Das Board startet ohne Neustartschleife, die lokale Oberfläche ist erreichbar, 3V3 gegen GND ist plausibel und vorhandene Messwerte sind nachvollziehbar. Eine Firmwarekompilierung beweist noch keinen funktionierenden Aufbau.</p>
+<h2>2. microSD nach Standard-Firmwarebelegung</h2>
+<p><img alt="Breadboard-Erweiterung mit den sechs Verbindungen zum 3,3-V-microSD-SPI-Modul" src="images/breadboard-02-sd.svg" /></p>
+<p>Die farbigen Leitungen zeigen elektrische Netze. Die SD-Pinreihenfolge ist symbolisch: <strong>immer die Beschriftung des konkreten Breakouts verwenden</strong>, nicht seine Position im Bild übernehmen. Die durchgezogenen Linien innerhalb des Steckbretts stellen keine intern verbundenen Breadboard-Kontaktgruppen dar; maßgeblich sind Tabelle und Durchgangsmessung.</p>
+<table>
+<thead>
+<tr>
+<th>ESP32-S3-Anschluss</th>
+<th>SD-Breakout</th>
+<th>Farbe im Bild</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3V3</td>
+<td>VCC / 3V3</td>
+<td>Rot</td>
+<td>Versorgung vom DevKit-Regler</td>
+</tr>
+<tr>
+<td>GND</td>
+<td>GND</td>
+<td>Dunkelgrau</td>
+<td>Gemeinsame Masse</td>
+</tr>
+<tr>
+<td>GPIO10</td>
+<td>CS / SS</td>
+<td>Orange</td>
+<td>Chip-Auswahl</td>
+</tr>
+<tr>
+<td>GPIO11</td>
+<td>MOSI / DI / CMD</td>
+<td>Grün</td>
+<td>Daten vom ESP zur Karte</td>
+</tr>
+<tr>
+<td>GPIO12</td>
+<td>SCK / CLK</td>
+<td>Blau</td>
+<td>SPI-Takt</td>
+</tr>
+<tr>
+<td>GPIO13</td>
+<td>MISO / DO / DAT0</td>
+<td>Violett</td>
+<td>Daten von der Karte zum ESP</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>USB abziehen. Zuerst Masse, danach 3V3 und die vier SPI-Leitungen verbinden. Leitungen kurz halten und neben den GPIO-Nummern die Modulsignale markieren. Bei Verwendung von Stromschienen deren Unterbrechungen berücksichtigen.</li>
+<li>Falls nötig die Stützkondensatoren direkt am SD-Modul einsetzen. Den maximalen Ausgangsstrom des tatsächlichen DevKit-Reglers und die Stromspitzen von Funk und SD berücksichtigen. Keine beliebige zusätzliche Last aus 3V3 versorgen. Bei unzureichender Versorgung zuerst den Aufbau korrigieren, nicht mehrere Reglerausgänge miteinander verbinden.</li>
+<li>Falls das gewählte SD-Breakout keine geeignete Beschaltung besitzt, erforderliche Pull-ups anhand seiner Schaltung und der Karten-/ESP-Dokumentation ergänzen. Ein nackter microSD-Sockel ohne passende Beschaltung ist nicht die hier beschriebene Modulvariante.</li>
+<li>Eine vorbereitete, vom verwendeten ESP32-SD-Treiber unterstützte FAT-formatierte Karte einsetzen und USB wieder verbinden. Die Firmware formatiert keine fehlende oder unlesbare Karte automatisch.</li>
+<li>In der lokalen Oberfläche SD-Bereitschaft, Messaufzeichnung und Historie prüfen. Nach einem geordneten Neustart müssen dauerhaft geschriebene Messungen weiter vorhanden sein. Erst danach die Übertragung zum Portal und deren Bestätigungen kontrollieren.</li>
+</ol>
+<p>Die Belegung stammt aus <a href="https://github.com/harzmann/goldi_v1/blob/main/firmware/central/SDHardware.cpp"><code>firmware/central/SDHardware.cpp</code></a>: <code>setupSDInterface(12,13,11,10,true)</code>, SPI-Start mit SCK, MISO, MOSI, CS; der SD-Treiber startet mit 4 MHz. <strong>GPIO14</strong> schaltet auf C8 den TPS22919 für die SD-Versorgung. Beim hier gezeigten direkt mit 3V3 versorgten Breakout bleibt GPIO14 unbeschaltet. Damit gibt es keine softwaregesteuerte SD-Stromabschaltung. GPIO14 niemals direkt als Stromversorgung für die Karte benutzen.</p>
+<p><strong>Prüfpunkt:</strong> Keine Kurzschlüsse, stabile Versorgung unter WLAN/BLE/SD-Last, Status „SD bereit“, neue Historieneinträge und erfolgreicher Wiederanlauf. Karte über die lokale Speicherbedienung geordnet auswerfen; Verdrahtung ausschließlich bei abgezogenem USB ändern.</p>
+<h2>3. Eigene Sensoren und Schaltausgänge planen</h2>
+<p><img alt="Erweiterungsübersicht: Bluetooth sofort konfigurierbar, verdrahtete Eingänge und Relais mit zusätzlicher Hard- und Software" src="images/breadboard-03-erweiterungen.svg" /></p>
+<table>
+<thead>
+<tr>
+<th>Erweiterung</th>
+<th>Aufbau und aktueller Softwarestand</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Temperatur / Luftfeuchtigkeit / Kontakt über Bluetooth</td>
+<td>Unterstützte Gerätevorlage, MAC-Adresse und gegebenenfalls Schlüssel einrichten. Kein Draht an die Zentrale nötig; nicht jedes beliebige BLE-Gerät wird automatisch unterstützt.</td>
+</tr>
+<tr>
+<td>Victron-Energiemonitoring</td>
+<td>Unterstützte Gerätetypen und Datensätze verwenden. Verfügbarkeit von Batterie-, Lade- und Solarwerten am jeweiligen Gerät prüfen. Kein direkter Batterieanschluss am Breadboard.</td>
+</tr>
+<tr>
+<td>Tracking mit Teltonika</td>
+<td>Separater Tracker mit geeigneter eigener Versorgung und konfiguriertem Telematik-/Serverzugang. Die Zentrale allein erhält durch den Breadboardaufbau keinen GNSS-Empfänger oder Mobilfunkanschluss.</td>
+</tr>
+<tr>
+<td>Verdrahteter Kontakt, etwa Türschalter</td>
+<td>Beispielsweise GPIO1 für einen eigenen Eingang vorsehen. Nur potentialfreien Kontakt mit geeigneter 3,3-V-Beschaltung und definiertem Pegel verwenden; Treiber, Entprellung und Messwertzuordnung müssen ergänzt werden. Die Standardfirmware liest diesen GPIO nicht automatisch als Kontaktsensor.</td>
+</tr>
+<tr>
+<td>Füllstandsgeber</td>
+<td>Gebertyp zuerst festlegen: Widerstand, 0–10 V, 4–20 mA oder digital benötigen unterschiedliche Eingangsschaltungen und Auswertung. Keine universelle Direktverdrahtung zum GPIO; eigene Anpassung und Kalibrierung erforderlich.</td>
+</tr>
+<tr>
+<td>Relais / Schalter, etwa Licht</td>
+<td>Beispielsweise GPIO2 als Logikausgang für ein geeignetes, 3,3-V-kompatibles Treiberinterface planen. Relaisversorgung, Freilauf-/Überspannungsschutz und abgesicherter Lastkreis gehören in eine dafür geeignete Schaltung außerhalb des Steckbretts. Eigene Firmwaretreiber, sicherer AUS-Zustand beim Start und Portal-/UI-Bedienung fehlen für eine allgemeine Relaissteuerung noch.</td>
+</tr>
+<tr>
+<td>OLED / RTC über I²C</td>
+<td>GPIO8/SDA und GPIO9/SCL entsprechen der C8-Schnittstelle. Geräte nur mit passenden Logikpegeln und Pull-ups planen. Die Standardvariante initialisiert diese Erweiterungen derzeit nicht wie das abweichende Mini-Profil; eigene Treiberintegration ist nötig.</td>
+</tr>
+</tbody>
+</table>
+<p>Das Mini-Ziel hat eine andere Belegung und erwartet weitere B5-Hardware. Es ist kein Ersatzimage für diesen Standardaufbau. GPIO35–37 sind beim hier vorgesehenen OPI-Speicherprofil für Flash/PSRAM reserviert und bleiben unbenutzt. USB-, Boot- und sonstige intern verwendete Pins ebenfalls nicht ungeprüft umwidmen.</p>
+<h2>Vom Tischaufbau zum Fahrzeug</h2>
+<p>Das Breadboard dient der Entwicklung am Tisch. Lose Jumper und Steckkontakte sind kein dauerhaft vibrationsfester Fahrzeugeinbau. Für den Einsatz im Wohnmobil oder Wohnwagen eine gelötete oder gefertigte Platine, befestigte Steckverbinder, Zugentlastung und ein geeignetes Gehäuse vorsehen. Fahrzeug- und Aufbaubatterie, Solarleitungen, Relais-Laststrom sowie Akku-Ladeschaltungen gehören nicht auf die Steckbrett-Stromschienen. Eine spätere Bordnetzversorgung benötigt eine abgesicherte, für die tatsächlichen Bordnetzbedingungen ausgelegte Versorgung und separate Erprobung. Das C8-Ladekonzept wird durch den USB-Breadboardaufbau nicht nachgebildet.</p>
+<h2>Quellen und Bilddateien</h2>
+<ul>
+<li><a href="https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html">Espressif: ESP32-S3-DevKitC-1 v1.1, Speicherprofile, Stiftleisten und Versorgung</a>. Maßgeblich für die Variante N16R8 und die benannten Anschlüsse; bei Clones deren eigene Unterlagen zusätzlich prüfen.</li>
+<li><a href="https://github.com/harzmann/goldi_v1/blob/main/firmware/central/SDHardware.cpp">Eigene Standard-SD-Anbindung</a>, <a href="https://github.com/harzmann/goldi_v1/blob/main/docs/firmware-flash-fallback-050.md">Speicherverhalten</a>, <a href="https://github.com/harzmann/goldi_v1/blob/main/firmware/mini/MiniPins.h">Mini-Pins zum Vergleich</a>.</li>
+<li>Die drei SVG-Illustrationen liegen unter <code>docs/images/breadboard-*.svg</code>. Sie lassen sich im Browser öffnen und drucken. Der Generator <code>tools/draw_breadboard.py</code> erhält die Bilder als bearbeitbare Projektquellen.</li>
+<li>Es wurde kein physischer Aufbau durchgeführt. Alle offenen Hardwareprüfungen bleiben Bestandteil der eigenen Inbetriebnahme. Für Texte und eigene Bilder gelten <a href="LICENSE.txt">Copyright und Nutzungsbedingungen</a>.</li>
+</ul></html>
