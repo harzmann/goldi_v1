@@ -1,0 +1,42 @@
+{
+  "release": "goldi_v1 documentation 1.0.2",
+  "source_commit": "019e19b",
+  "repository_visibility": "public",
+  "anonymous_github_access_verified": true,
+  "scope": "Original unchanged eight-page A3 wiring plan, supporting diagrams and pin list; public source links; README and breadboard guide",
+  "application_source_files_unchanged": 92,
+  "checks": [
+    "PDF all eight pages rendered and reviewed",
+    "All PDF pages A3 landscape 420 x 297 mm",
+    "Copied original file hashes verified",
+    "README usage section last",
+    "Markdown links resolve",
+    "TypeScript and portal build passed",
+    "Local and public HTTPS actual-API browser test, four guide images, A3 PDF download, desktop/mobile"
+  ],
+  "documentation_sha256": {
+    "README.md": "990d34f23219bf4418ab301cd24390effeb0517fa31a8edf8759e98866761b55",
+    "docs/zentrale.md": "385c087a6baffb749fbca7034f051931f8dc52703d9935b7555d99762c9a9c2c",
+    "docs/breadboard.md": "ed194eaf36ba046b4bd9e9b2065eb83120ef0dcba5c95936ee33644ad9c40213",
+    "docs/verdrahtung/C8_alle_Pinverbindungen.csv": "8c56a4123e8e687999dc7c3b67db7dc239610dd65569e5e0a1bbd566aca615be",
+    "docs/verdrahtung/Pruefvermerk_G1.json": "f73c4d8f5d1866836d38a6d56a9411ede50d428db4b0193c862b92d155506ff4",
+    "docs/verdrahtung/source-manifest.json": "11cbabebdf606ac71d87e3294e21294dbb40f865ce058e3f8c54c2743ad8c6de",
+    "docs/verdrahtung/Verdrahtungsplan_C8_Schraubklemmenboard.pdf": "a59f91253c31794fb04104ab75db537f3ef43de65df363752a2f7a762edd6c0d",
+    "docs/verdrahtung/Verdrahtung_C8_Gesamtanschluss.png": "2d0391df49a184e26b321ce0993001ab7c346b202bf67afff212feb4086873ca",
+    "docs/verdrahtung/Verdrahtung_USB_SD.png": "65cc2c1d74946c64ab279a27814a8adb170113e468858f45244009b01c8b6e5a"
+  },
+  "hardware_assembly_performed": false,
+  "deployment": {
+    "image": "goldi:v1-1.0.2-docs",
+    "image_id": "sha256:f2c1ceaab0c607c2f4058867fc5817ad76dd64c2c6a3020d483fe50770d4451d",
+    "local_image_config_id": "sha256:5ee07fd3421825b09c3b912c501e09344fca01d6f75d2b80fb66bfed16c92863",
+    "image_layers_and_config_verified": true,
+    "backup_verified": true,
+    "rollback_container": "goldi-api-before-v1-20261227T062132Z",
+    "files_verified": 59,
+    "public_files_verified": true,
+    "unauthenticated_api": 401,
+    "elena_http": 200,
+    "archive_sha256": "967f1da5f0b2b9eb273e3b7ba45e267525985b355b9ca6ba098644d54b4455e4"
+  }
+}

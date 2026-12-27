@@ -1,6 +1,6 @@
 # Prüfungen und Deployment goldi_v1
 
-Der private Projektstand enthält C8/G9, die vollständigen übernommenen Firmware-/Portalquellen, eine neue Projektdokumentation und Nutzungsbedingungen nach dem bereitgestellten ELENA-Muster. Kommerzielle Nutzung, kommerzielle Weiterentwicklung und Vermarktung sind ohne vorherige schriftliche Zustimmung untersagt. Private Änderungen und Weitergabe unterliegen LICENSE.
+Der Projektstand enthält C8/G9, die vollständigen übernommenen Firmware-/Portalquellen, eine neue Projektdokumentation und Nutzungsbedingungen nach dem bereitgestellten ELENA-Muster. Kommerzielle Nutzung, kommerzielle Weiterentwicklung und Vermarktung sind ohne vorherige schriftliche Zustimmung untersagt. Private Änderungen und Weitergabe unterliegen LICENSE.
 
 Erneut geprüft: 100 Backendtests; konkurrierende Konfigurationsrevisionen in PostgreSQL; native Ersteinrichtungs-, Flash-, SD- und LittleFS-Prüfungen einschließlich simulierter Schreibabbrüche; TypeScript, Portal- und Geräte-Webbuild; Ersteinrichtung und lokale Oberfläche im Browser; Konfliktauflösung und Mini-/Standard-OTA-Zielauswahl gegen die echte lokale API. Die neue Compose-Installation mit PostgreSQL, nicht privilegiertem API-Container, schreibgeschütztem Root-Dateisystem und einem ersten Administrator wurde separat gestartet und geprüft. Die temporären Testcontainer und Testvolumes wurden danach entfernt.
 
