@@ -1,0 +1,55 @@
+{
+  "release": "goldi_v1 documentation 1.0.3",
+  "source_commit": "2ba2cbb",
+  "scope": "Realistic Victron-based synthetic energy data; 2x2 overview/tracking/energy/local gallery; local energy field display; unchanged commissioning PDF",
+  "demo_data": {
+    "synthetic": true,
+    "samples": 97,
+    "image_dimensions": [
+      1600,
+      1480
+    ],
+    "current_balance_verified": true,
+    "all_energy_series_vary": true,
+    "remaining_energy_is_estimate": true,
+    "victron_decoder_extended": false
+  },
+  "checks": {
+    "typescript_portal_build": true,
+    "device_web_build": true,
+    "device_browser_regression": true,
+    "four_demo_screenshots_rendered_and_reviewed": true,
+    "readme_2x2_layout": true,
+    "commissioning_pdf_14_pages_rendered_and_reviewed": true,
+    "local_and_https_project_browser": true,
+    "known_secret_scan": true
+  },
+  "firmware_binary_rebuilt": false,
+  "device_uploaded": false,
+  "files_sha256": {
+    "README.md": "af37b593eaa285ca4be551ae246b7d904bc72d511d32960749fa6d2002d339df",
+    "frontend/src/device.tsx": "2ba74e026ce1dc1853aaf942a6d82e421a3d8893a1257394b8698fea8e325c86",
+    "frontend/src/style.css": "688d6f59e8516d98db814e5b2341b67e77f31d926918616c1cf99836e74a94b9",
+    "tools/capture_readme_demo.cjs": "63385fe6f5a083dc0e23055875f0d6e719027d1a23566eb0ae5a4217a1085534",
+    "docs/screenshots/README.md": "2314c0d6e037e6325906a5d07a72e314508a0a3b5dfc11bf613fe2a6c25b9f1a",
+    "docs/readme-demo-data.json": "11fd78418d264fe57e1df771baff7e162756c44563e5e4089823cc4e6b350306",
+    "docs/inbetriebnahme/goldi_flashen_erstinbetriebnahme_060.pdf": "e3cd7873d27cf8bdd6ec7070f74781952ff7e3a1d8b53928de2760e1d20d9f5c",
+    "docs/screenshots/readme-overview.png": "bd153acf6307474ad826f2128e164769b90134d2a47c5e7002961b190910706b",
+    "docs/screenshots/readme-tracking.png": "49536689689c2f0fba58f386eb4f6aa54141053c5310192cd945853cb1a3f2a3",
+    "docs/screenshots/readme-energy.png": "fa8a5d8b6fb43105143f8e1f78f7eda2800dadfa0ff014573aade26b0d19f38c",
+    "docs/screenshots/readme-local.png": "d449f7df25e9c9a043a1664e68cac7a711e975c86d1d8c32fb9b31b36df1b48d"
+  },
+  "deployment": {
+    "image": "goldi:v1-1.0.3-docs",
+    "image_id": "sha256:fb59443d31f9090cffc5d44348e1b80d446249147c1fcc22763a1c5235ab117a",
+    "local_image_config_id": "sha256:ea66b39452a3a7a565e6f96d2ffedf114e7789c280fcc42e55e34f17729cb5b4",
+    "image_layers_and_config_verified": true,
+    "backup_verified": true,
+    "rollback_container": "goldi-api-before-v1-20261227T065811Z",
+    "files_verified": 61,
+    "public_files_verified": true,
+    "unauthenticated_api": 401,
+    "elena_http": 200,
+    "archive_sha256": "7e0df3f860941cffa8037e3e270d5ced33acdb7fec4528cc10b18c8c62483a85"
+  }
+}
