@@ -8,6 +8,40 @@ Der vorhandene Stand umfasst Bluetooth-Empfang für unterstützte Sensortypen un
 
 SD-/Flash-Zwischenspeicher hält Messungen für die bestätigte HTTPS-Übertragung vor. React/TypeScript und eine mandantengetrennte FastAPI-Anwendung verbinden Fahrzeugansicht, Tracking, Sensorhistorie und Geräteverwaltung.
 
+## Einblicke ins Projekt
+
+### Zentrale C8 / G9
+
+CAD-Ansichten der Zentrale mit Gehäuse, Display und Anschlüssen sowie ihrer Baugruppen. Die Darstellungen zeigen den Konstruktionsstand; eine physische Erprobung steht noch aus. Bilder anklicken, um sie in voller Größe zu öffnen.
+
+| Zusammengebautes Gehäuse | Explosionsansicht |
+| --- | --- |
+| [![Zentrale G9 mit Display, Tastern, Statusanzeigen und Anschlüssen](hardware/zentrale_gehaeuse_g9/release/Zentrale_G9_Zusammenbau.png)](hardware/zentrale_gehaeuse_g9/release/Zentrale_G9_Zusammenbau.png) | [![Explosionsansicht mit Deckel, Akku, Elektronik und Unterschale](hardware/zentrale_gehaeuse_g9/release/Zentrale_G9_Explosionsansicht.png)](hardware/zentrale_gehaeuse_g9/release/Zentrale_G9_Explosionsansicht.png) |
+
+[Interaktive 3D-Ansicht](https://goldi.fleeton.info/project/GOLDI_Zentrale_G9_Interaktiv.html) · [Hardware- und Montageunterlagen](docs/zentrale.md)
+
+### Vorschau des A3-Verdrahtungsplans
+
+Die Vorschau zeigt den USB-/SD-Testaufbau am Schraubklemmenboard. Ein Klick öffnet den vollständigen **Verdrahtungsplan mit acht Seiten in A3 quer**, einschließlich der übrigen C8-Signalgruppen und des Stromlaufplans.
+
+[![Vorschau des C8-Verdrahtungsplans: ESP32-S3, SD-Lastschalter, Widerstände und microSD-Anschlüsse](docs/verdrahtung/Verdrahtung_USB_SD.png)](docs/verdrahtung/Verdrahtungsplan_C8_Schraubklemmenboard.pdf)
+
+[A3-Verdrahtungsplan als PDF](docs/verdrahtung/Verdrahtungsplan_C8_Schraubklemmenboard.pdf) · [Bebilderte Breadboardanleitung](docs/breadboard.md)
+
+### Web-UI im Überblick
+
+Aufnahmen aus Entwicklungsprüfungen mit synthetischen Testdaten. Die Ansichten zeigen das Webportal und die lokale Oberfläche der Zentrale; eingeblendete Versionsstände beziehen sich auf den jeweiligen Aufnahmezeitpunkt.
+
+| Fahrzeugübersicht, Positionskarte und Messwertverlauf | Geräte, Zentralen und Telematikverbindungen |
+| --- | --- |
+| [![Webportal mit Testcamper, Positionskarte, Sensordaten und Messwertverlauf](docs/screenshots/telemetry-overview.png)](docs/screenshots/telemetry-overview.png) | [![Webportal zur Verwaltung von Zentralen und Telematikverbindungen](docs/screenshots/telemetry-devices.png)](docs/screenshots/telemetry-devices.png) |
+
+**Direkt an der Zentrale:** Die lokale Web-UI zeigt beispielsweise Spannung, Strom und Ladezustand eines Shunts sowie Speicher- und Verbindungszustände.
+
+[![Lokale Web-UI mit Test-Shunt, Energiewerten und SD-/Flash-Speicherdiagnose](docs/screenshots/device-pilot-live.png)](docs/screenshots/device-pilot-live.png)
+
+[Beschreibung der Web-UI](docs/web-ui.md) · [Installationsanleitung](docs/installation.md)
+
 ## Einstieg
 
 - [Zentrale: Beschreibung, Layout, Stromlaufplan, Gehäuse und Firmware](docs/zentrale.md)
